@@ -1,0 +1,191 @@
+{
+    "clima_general": "TENSION",
+    "resumen_ejecutivo": "Jornada de doble mensaje: mientras gobernadores periféricos como Passalacqua (Misiones) y Ziliotto (La Pampa) denuncian el desfinanciamiento nacional y avanzan con recursos propios, los mandatarios de provincias energéticas (Frigerio, Weretilneck) consolidan su integración con Vaca Muerta. El oficialismo nacional enfrenta críticas por omisión, pero cosecha apoyos tácticos en la gestión de recursos estratégicos.",
+    "analisis_profundo": "Acto 1 — El Conflicto Central: La tensión fiscal entre Nación y provincias se manifiesta en dos frentes. Por un lado, Passalacqua (Misiones) y Ziliotto (La Pampa) explicitan que la inacción o el recorte nacional los obliga a financiar obras con recursos propios. Passalacqua lo dice sin eufemismos: 'Comencé obras que debía hacer la Nación, pero ante la quietud, decidimos avanzar los misioneros nomás'. Ziliotto, en el Día del Agente Público, denuncia que 'Nación ha dejado de financiar' servicios esenciales. Ambos convierten la queja en acción, marcando autonomía forzada. \n\nActo 2 — Los Alineamientos: En el otro extremo, Frigerio (Entre Ríos) y Weretilneck (Río Negro) refuerzan su vínculo con Vaca Muerta. Frigerio habilita un gasoducto que conecta el noreste entrerriano con la formación neuquina, mientras Weretilneck promociona el oleoducto Vaca Muerta Oil Sur y el proyecto Argentina LNG. No mencionan a Nación, pero su silencio sugiere que la agenda energética corre por carriles paralelos al conflicto fiscal. Vidal (Santa Cruz) aprovecha para atacar al kirchnerismo con la recuperación de tierras, alineándose con el relato anticorrupción oficial. \n\nActo 3 — La Micro-política: El resto de los gobernadores se refugia en la gestión local. Llaryora (Córdoba) acumula inauguraciones de gas, salud y universidad sin una sola mención a Nación. Pullaro (Santa Fe) estrena rutas. Poggi (San Luis) entrega viviendas y escrituras. Jaldo (Tucumán) inaugura una rotonda. Son gestos de supervivencia: muestran obra pública para compensar el ajuste, pero evitan el choque directo. Kicillof (Buenos Aires) se limita a un RT de una obra vial, sin confrontar. Torres (Chubut) es la excepción: agradece a Nación por un programa de anteojos, sugiriendo que la colaboración aún existe en nichos de gestión social. \n\nActo 4 — Saldo Presidencial: La Casa Rosada enfrenta un escenario de desgaste controlado. Las críticas más duras vienen de provincias periféricas (Misiones, La Pampa) que no son centrales en la estrategia electoral de Milei. En cambio, las provincias energéticas (Neuquén, Río Negro, Entre Ríos) avanzan en una agenda de desarrollo que no requiere del visto bueno nacional. El federalismo de facto se redefine: los gobernadores que pueden, se financian solos; los que no, protestan. El riesgo para Nación es que la acumulación de silencios y críticas termine configurando un frente opositor difuso pero persistente.",
+    "temas_calientes": [
+        {
+            "tema": "Denuncia de desfinanciamiento nacional y acción provincial autónoma",
+            "gobernadores_involucrados": [
+                "@passalacquaok",
+                "@ZiliottoSergio"
+            ]
+        },
+        {
+            "tema": "Integración energética con Vaca Muerta como eje de desarrollo",
+            "gobernadores_involucrados": [
+                "@frigeriorogelio",
+                "@Weretilneck"
+            ]
+        },
+        {
+            "tema": "Recuperación de bienes de corrupción como bandera anticorrupción",
+            "gobernadores_involucrados": [
+                "@ClaudioVidalSer"
+            ]
+        },
+        {
+            "tema": "Refugio en gestión local de obra pública sin confrontación nacional",
+            "gobernadores_involucrados": [
+                "@MartinLlaryora",
+                "@maxipullaro",
+                "@claudiojpoggi",
+                "@OsvaldoJaldo",
+                "@LeandroZdero"
+            ]
+        },
+        {
+            "tema": "Colaboración puntual con Nación en programas sociales",
+            "gobernadores_involucrados": [
+                "@NachoTorresCH"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@passalacquaok",
+        "texto": "Comencé obras y acciones que debía hacer la Nación, pero ante la quietud, decidimos avanzar los misioneros nomás.",
+        "por_que_es_clave": "Passalacqua explicita la estrategia de autonomía forzada: ante la inacción nacional, el gobernador asume competencias que no le corresponden, redefiniendo el federalismo en los hechos. Es un mensaje directo a la Casa Rosada: si no gobiernan, gobernamos nosotros.",
+        "pregunta_openarg": "¿Hasta qué punto la inacción nacional está forzando a los gobernadores a asumir competencias que no les corresponden, redefiniendo el federalismo de facto?"
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Kicillofok (Buenos Aires)",
+            "temas_mencionados": [
+                "Obra pública vial"
+            ],
+            "postura_politica": "Se limita a un RT de una obra de gestión provincial. Sin confrontación directa, pero la mera exhibición de obra pública en un contexto de ajuste es una marca de autonomía. Peso medio.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@LeandroZdero (Chaco)",
+            "temas_mencionados": [
+                "Educación rural"
+            ],
+            "postura_politica": "Gestión local sin impacto federal. Agenda de cabotaje. Peso bajo.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@NachoTorresCH (Chubut)",
+            "temas_mencionados": [
+                "Salud visual",
+                "Cooperación con Nación"
+            ],
+            "postura_politica": "Agradece a Nación por un programa de anteojos. Es una señal de colaboración en un área social, lo que contrasta con las críticas de otros gobernadores. Posible alineamiento táctico. Peso medio.",
+            "frase_fuerte": "Gracias al trabajo conjunto con @mincaphum_ar, que encabeza @SPettovelloOK, y los municipios de la provincia, pudimos acercar la atención oftalmológica a chicos de distintas localidades."
+        },
+        {
+            "gobernador": "@MartinLlaryora (Córdoba)",
+            "temas_mencionados": [
+                "Gas natural",
+                "Recorridas",
+                "Salud",
+                "Universidad",
+                "Incentivos fiscales"
+            ],
+            "postura_politica": "Acumula anuncios de gestión sin mencionar a Nación. La medida de cero impuesto de sellos para maquinaria cordobesa es un gesto de autonomía productiva. Peso medio.",
+            "frase_fuerte": "CERO IMPUESTO DE SELLOS PARA LA COMPRA DE MAQUINARIA FABRICADA EN CÓRDOBA"
+        },
+        {
+            "gobernador": "@frigeriorogelio (Entre Ríos)",
+            "temas_mencionados": [
+                "Gasoducto",
+                "Vaca Muerta",
+                "Desarrollo energético"
+            ],
+            "postura_politica": "Habilita un gasoducto que conecta su provincia con Vaca Muerta. Es un movimiento estratégico que lo alinea con el polo energético, sin necesidad de confrontar con Nación. Peso alto.",
+            "frase_fuerte": "HABILITAMOS EL GASODUCTO QUE CONECTA EL NORESTE ENTRERRIANO CON VACA MUERTA"
+        },
+        {
+            "gobernador": "@ZiliottoSergio (La Pampa)",
+            "temas_mencionados": [
+                "Agentes públicos",
+                "Desfinanciamiento nacional"
+            ],
+            "postura_politica": "Crítica directa a Nación por dejar de financiar servicios. Se posiciona como defensor del empleo público y la inversión provincial. Peso alto.",
+            "frase_fuerte": "Su tarea adquiere especial importancia en estos tiempos difíciles, cuando la situación económica nacional golpea a miles de familias pampeanas y debemos sostener con recursos propios servicios y prestaciones que Nación ha dejado de financiar."
+        },
+        {
+            "gobernador": "@QuintelaRicardo (La Rioja)",
+            "temas_mencionados": [
+                "Soberanía",
+                "Unidad peronista",
+                "Recursos estratégicos"
+            ],
+            "postura_politica": "Reunión con la Corriente Nacional Martín Fierro para debatir un programa popular. Es un posicionamiento ideológico fuerte, en la línea del peronismo más ortodoxo. Peso medio-alto.",
+            "frase_fuerte": "Coincidimos en que la salida exige unidad sin exclusiones, defensa irrestricta de nuestra soberanía sobre los bienes comunes, industria nacional y trabajo con derechos en cada rincón de la Patria."
+        },
+        {
+            "gobernador": "@passalacquaok (Misiones)",
+            "temas_mencionados": [
+                "Obras hídricas",
+                "Autonomía provincial",
+                "Crítica a Nación"
+            ],
+            "postura_politica": "Explicita que avanza con obras que Nación debería hacer. Es una declaración de autonomía forzada y una crítica directa a la inacción nacional. Peso alto.",
+            "frase_fuerte": "Comencé obras y acciones que debía hacer la Nación, pero ante la quietud, decidimos avanzar los misioneros nomás."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa (Neuquén)",
+            "temas_mencionados": [
+                "Políticas para adultos mayores",
+                "Clubes sociales"
+            ],
+            "postura_politica": "Gestión local sin impacto federal. Peso bajo.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@Weretilneck (Río Negro)",
+            "temas_mencionados": [
+                "Salud visual",
+                "Cine municipal",
+                "Trámites digitales",
+                "Lotes con servicios",
+                "Tren del Valle",
+                "Energía",
+                "Vaca Muerta Oil Sur"
+            ],
+            "postura_politica": "Combina gestión social con anuncios estratégicos en energía. La promoción de Vaca Muerta Oil Sur y Argentina LNG lo posiciona como un actor clave en la agenda energética, sin confrontar con Nación. Peso alto.",
+            "frase_fuerte": "Neuquén produce. Río Negro exporta. Queremos a los rionegrinos adentro, con trabajo para nuestra gente y oportunidades para nuestras empresas."
+        },
+        {
+            "gobernador": "@claudiojpoggi (San Luis)",
+            "temas_mencionados": [
+                "Boxeo",
+                "Viviendas",
+                "Organizaciones",
+                "Escrituras",
+                "Centros de salud"
+            ],
+            "postura_politica": "Agenda puramente local. Peso bajo.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@ClaudioVidalSer (Santa Cruz)",
+            "temas_mencionados": [
+                "Recuperación de tierras",
+                "Corrupción K",
+                "Producción"
+            ],
+            "postura_politica": "Ataque directo al kirchnerismo con la recuperación de 52 mil hectáreas. Se alinea con el relato anticorrupción oficial. Peso alto.",
+            "frase_fuerte": "52 MIL HECTÁREAS QUE ANTES ERAN PARA LA CORRUPCIÓN K, AHORA TIENEN QUE PRODUCIR PARA SANTA CRUZ"
+        },
+        {
+            "gobernador": "@maxipullaro (Santa Fe)",
+            "temas_mencionados": [
+                "Ruta provincial",
+                "Obra pública"
+            ],
+            "postura_politica": "Inauguración de ruta. Gestión local sin impacto federal. Peso bajo.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@OsvaldoJaldo (Tucumán)",
+            "temas_mencionados": [
+                "Aniversario municipal",
+                "Rotonda",
+                "Obra pública"
+            ],
+            "postura_politica": "Obra local. Peso bajo.",
+            "frase_fuerte": null
+        }
+    ]
+}
