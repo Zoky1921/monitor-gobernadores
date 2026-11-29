@@ -1,0 +1,182 @@
+{
+    "clima_general": "TENSION",
+    "resumen_ejecutivo": "La jornada estuvo marcada por la denuncia de Kicillof sobre la caída de la coparticipación, que expone la asfixia fiscal a las provincias. En paralelo, Frigerio y Figueroa celebran la integración energética entre Neuquén y Entre Ríos, mientras Valdés consolida su liderazgo partidario y Passalacqua oficializa su ruptura política. El resto de los gobernadores se refugia en agenda local o gestos protocolares.",
+    "analisis_profundo": "Acto 1 — El Conflicto Central: La denuncia de Kicillof sobre la pérdida interanual del -5% real de los fondos coparticipados en noviembre constituye el misil del día. No es un dato técnico; es la punta de lanza de la estrategia bonaerense para instalar que el modelo recesivo de Milei destruye las finanzas provinciales. El retweet del diputado Pablo López funciona como aval técnico, pero la jugada es política: Kicillof se posiciona como el defensor del federalismo fiscal frente a un ajuste que, según su relato, no discrimina entre provincias pero golpea más a las que tienen mayor peso del gasto público.\n\nActo 2 — Los Alineamientos: Frigerio y Figueroa muestran la otra cara de la moneda: la cooperación energética. La habilitación del gasoducto que lleva gas de Vaca Muerta al noreste entrerriano es un gesto de federalismo productivo que contrasta con el conflicto fiscal. Figueroa lo explicita: 'Si le va bien a Neuquén, le va bien a la Argentina'. Es una alianza entre provincias productoras que busca construir un relato de desarrollo autónomo, al margen de las disputas con Nación. Valdés, por su parte, consolida su poder interno en la UCR correntina, lo que sugiere que su prioridad es la reelección o la proyección nacional, no el conflicto inmediato con la Casa Rosada.\n\nActo 3 — La Micro-política: Passalacqua oficializa su ruptura con el partido que lo llevó al poder y lanza su propio movimiento. Es un gesto de supervivencia política en Misiones, donde la interna peronista se recrudece. Sáenz, en cambio, elige el terreno de la soberanía nacional para marcar perfil: su repudio al fallo del Tribunal del Mar sobre Malvinas es un clásico de la política exterior argentina, pero también un guiño a los sectores nacionalistas que el oficialismo nacional descuida. El resto de los gobernadores (Zdero, Torres, Poggi, Pullaro, Weretilneck) se refugian en la gestión local: inauguraciones, entregas de viviendas, equipamiento. Es un repliegue táctico: evitan posicionarse sobre la macroeconomía para no quedar atrapados en el fuego cruzado.\n\nActo 4 — Saldo Presidencial: Para la Casa Rosada, la jornada deja señales mixtas. La denuncia de Kicillof es previsible y no genera daño inmediato, pero instala un tema que puede escalar si la recaudación sigue cayendo. La alianza Frigerio-Figueroa, en cambio, es una buena noticia: muestra que el desarrollo energético puede articular provincias sin necesidad de la Nación. Sin embargo, el silencio de los gobernadores periféricos sobre el ajuste nacional sugiere que el malestar fiscal es real, pero aún no encuentra cauce político. El riesgo para Milei es que la suma de estos silencios se convierta en un coro de reclamos cuando la coparticipación vuelva a caer en diciembre.",
+    "temas_calientes": [
+        {
+            "tema": "Caída de la coparticipación y crítica al modelo recesivo nacional",
+            "gobernadores_involucrados": [
+                "@Kicillofok"
+            ]
+        },
+        {
+            "tema": "Integración energética entre provincias (gasoducto Neuquén-Entre Ríos)",
+            "gobernadores_involucrados": [
+                "@frigeriorogelio",
+                "@Rolo_Figueroa"
+            ]
+        },
+        {
+            "tema": "Consolidación de liderazgo partidario (UCR Corrientes)",
+            "gobernadores_involucrados": [
+                "@gustavovaldesok"
+            ]
+        },
+        {
+            "tema": "Ruptura política y nuevo movimiento en Misiones",
+            "gobernadores_involucrados": [
+                "@passalacquaok"
+            ]
+        },
+        {
+            "tema": "Defensa de la soberanía sobre Malvinas",
+            "gobernadores_involucrados": [
+                "@GustavoSaenzOK"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@Kicillofok (RT de @PabloJ_LopezOK)",
+        "texto": "La recesión golpea la recaudación nacional y la coparticipación a las provincias. El mes de noviembre se encamina a finalizar con una nueva pérdida interanual de -5% real de los fondos coparticipados. Con este modelo recesivo, no hay desarrollo posible para ninguna provincia.",
+        "por_que_es_clave": "Kicillof utiliza datos concretos para instalar el eje de la asfixia fiscal como crítica central al modelo de Milei, posicionándose como el principal vocero del descontento provincial. La omisión de cualquier mención a la gestión nacional es deliberada: el mensaje es que el ajuste no discrimina y que todas las provincias pierden.",
+        "pregunta_openarg": "¿Puede el gobierno nacional sostener el ajuste fiscal sin que la caída de la coparticipación genere una rebelión de gobernadores peronistas y radicales por igual?"
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Kicillofok (Buenos Aires)",
+            "temas_mencionados": [
+                "coparticipación",
+                "recesión",
+                "gestión provincial"
+            ],
+            "postura_politica": "Oposición frontal al modelo nacional. Denuncia la caída de fondos coparticipados como prueba del fracaso del ajuste, mientras muestra gestión propia (centro universitario) para marcar contraste.",
+            "frase_fuerte": "Con este modelo recesivo, no hay desarrollo posible para ninguna provincia."
+        },
+        {
+            "gobernador": "@RaulJalil_ok (Catamarca)",
+            "temas_mencionados": [
+                "diplomacia",
+                "Venezuela",
+                "derechos humanos"
+            ],
+            "postura_politica": "Perfil internacionalista y bajo conflicto. Se posiciona en temas de derechos humanos sin confrontar con Nación.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@LeandroZdero (Chaco)",
+            "temas_mencionados": [
+                "aniversario local",
+                "gestión municipal"
+            ],
+            "postura_politica": "Agenda local sin impacto federal. Evita cualquier posicionamiento nacional.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@NachoTorresCH (Chubut)",
+            "temas_mencionados": [
+                "aniversario local",
+                "infraestructura",
+                "becas"
+            ],
+            "postura_politica": "Gestión local focalizada en obras y oportunidades. Sin señales de conflicto con Nación.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@gustavovaldesok (Corrientes)",
+            "temas_mencionados": [
+                "reelección partidaria",
+                "unidad interna"
+            ],
+            "postura_politica": "Consolidación de liderazgo en la UCR provincial. Prioriza la política interna sobre la agenda federal.",
+            "frase_fuerte": "Con una profunda vocación constructiva, en la @UCRCorrientesok consensuamos una lista de unidad."
+        },
+        {
+            "gobernador": "@frigeriorogelio (Entre Ríos)",
+            "temas_mencionados": [
+                "gasoducto",
+                "Vaca Muerta",
+                "desarrollo energético"
+            ],
+            "postura_politica": "Cooperación interprovincial y apuesta al desarrollo productivo. Muestra gestión concreta que no depende de Nación.",
+            "frase_fuerte": "Sin energía no hay desarrollo posible."
+        },
+        {
+            "gobernador": "@QuintelaRicardo (La Rioja)",
+            "temas_mencionados": [
+                "formación política",
+                "juventud",
+                "unidad"
+            ],
+            "postura_politica": "Construcción de alternativa política. Se reúne con juventudes del Frente Renovador en CABA, tejiendo redes opositoras.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@passalacquaok (Misiones)",
+            "temas_mencionados": [
+                "ruptura política",
+                "nuevo movimiento",
+                "candidatura"
+            ],
+            "postura_politica": "Reconfiguración del mapa político provincial. Anuncia su candidatura a gobernador por un nuevo espacio, rompiendo con su partido anterior.",
+            "frase_fuerte": "Di un paso al frente sin vuelta atrás, para cambiar las cosas desde un gobierno en marcha."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa (Neuquén)",
+            "temas_mencionados": [
+                "gasoducto",
+                "federalismo energético",
+                "cooperación"
+            ],
+            "postura_politica": "Alianza con otras provincias productoras. Celebra la integración energética como ejemplo de federalismo real.",
+            "frase_fuerte": "Si le va bien a Neuquén, le va bien a la Argentina."
+        },
+        {
+            "gobernador": "@Weretilneck (Río Negro)",
+            "temas_mencionados": [
+                "salud",
+                "educación",
+                "gestión local"
+            ],
+            "postura_politica": "Agenda local sin conflicto. Muestra inversiones en salud y educación, evitando temas nacionales.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@GustavoSaenzOK (Salta)",
+            "temas_mencionados": [
+                "Malvinas",
+                "soberanía",
+                "unidad nacional"
+            ],
+            "postura_politica": "Posicionamiento patriótico y de unidad. Repudia el fallo del Tribunal del Mar, buscando consenso transversal.",
+            "frase_fuerte": "Las Malvinas fueron, son y serán argentinas."
+        },
+        {
+            "gobernador": "@claudiojpoggi (San Luis)",
+            "temas_mencionados": [
+                "saludo dominical",
+                "formación política"
+            ],
+            "postura_politica": "Agenda local y protocolar. Sin contenido federal relevante.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@maxipullaro (Santa Fe)",
+            "temas_mencionados": [
+                "ruta",
+                "salud",
+                "gestión local"
+            ],
+            "postura_politica": "Gestión local en obras y salud. Evita posicionamiento nacional.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@gustavomelella (Tierra del Fuego)",
+            "temas_mencionados": [
+                "militancia",
+                "construcción política"
+            ],
+            "postura_politica": "Movilización opositora. Se reúne con militancia en Río Grande, tejiendo redes de cara a 2027.",
+            "frase_fuerte": null
+        }
+    ]
+}

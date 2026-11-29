@@ -1,0 +1,218 @@
+{
+    "clima_general": "TENSO",
+    "resumen_ejecutivo": "La jornada federal estuvo marcada por una combinación de críticas a la política económica nacional y una fuerte agenda de gestión local e institucional. Gobernadores como Axel Kicillof (Buenos Aires) y Gustavo Sáenz (Salta) adoptaron posturas contundentes, el primero denunciando el impacto de la recesión en la coparticipación y el segundo repudiando un fallo internacional sobre Malvinas. Paralelamente, hubo un intenso foco en obras de infraestructura y servicios públicos, así como en el fortalecimiento de las estructuras partidarias locales, destacando la reelección de Gustavo Valdés (Corrientes) en la UCR y denuncias de corrupción en Santa Cruz. La cooperación interprovincial en proyectos estratégicos como gasoductos también se hizo presente.",
+    "analisis_profundo": "La dinámica federal de la jornada del 29 de noviembre de 2026 revela un panorama de polarización y activismo provincial. El gobernador Axel Kicillof (Buenos Aires) lanzó una crítica directa al modelo económico nacional, proyectando una pérdida significativa en la coparticipación y alertando sobre la inviabilidad del desarrollo provincial bajo la recesión actual. Esta postura, combinada con la defensa de la inversión estatal en educación local, subraya una tensión creciente entre la Provincia de Buenos Aires y el Ejecutivo nacional. \n\nEn un flanco diplomático y de soberanía, Gustavo Sáenz (Salta) emitió un enérgico repudio al fallo del Tribunal del Mar sobre Malvinas, utilizando el incidente para convocar a la unidad nacional en la defensa de los derechos soberanos argentinos, una declaración de gran calado político y simbolismo federal. \n\nPor otro lado, la actividad partidaria interna también cobró relevancia con la reelección de Gustavo Valdés (Corrientes) al frente de la UCR provincial, destacando la unidad y el protagonismo de su partido. Ricardo Quintela (La Rioja) también apostó al fortalecimiento interno con un encuentro con la juventud del Frente Renovador en CABA, buscando consolidar un proyecto nacional y federal. En un tono confrontativo, Claudio Vidal (Santa Cruz) reiteró denuncias de corrupción vinculadas a la administración anterior, anunciando la recuperación de bienes para la provincia, lo que intensifica la agenda de transparencia y rendición de cuentas. \n\nLa gestión local fue un pilar transversal, con Alberto Weretilneck (Río Negro) y Maximiliano Pullaro (Santa Fe) destacando inversiones en salud pública, infraestructura educativa y vial, reflejando el esfuerzo de las provincias por sostener servicios esenciales y promover el desarrollo regional. Leandro Zdero (Chaco) e Ignacio Torres (Chubut) también enfatizaron el compromiso con la educación rural, obras en el interior y becas para jóvenes. La cooperación interprovincial fue visible a través de Rolando Figueroa (Neuquén) y Rogelio Frigerio (Entre Ríos), quienes celebraron la habilitación del gasoducto que lleva gas de Vaca Muerta, demostrando la capacidad de articulación entre jurisdicciones para el desarrollo energético nacional. Este conjunto de acciones y declaraciones configura un escenario federal 'tenso', donde la gestión autónoma convive con la crítica abierta a las políticas nacionales y la defensa de agendas provinciales.",
+    "temas_calientes": [
+        {
+            "tema": "Impacto Económico Nacional y Coparticipación Federal",
+            "gobernadores_involucrados": [
+                "@Kicillofok"
+            ]
+        },
+        {
+            "tema": "Defensa de la Soberanía Nacional y Asuntos Internacionales",
+            "gobernadores_involucrados": [
+                "@GustavoSaenzOK",
+                "@gustavomelella",
+                "@RaulJalil_ok"
+            ]
+        },
+        {
+            "tema": "Desarrollo de Infraestructura y Servicios Públicos Provinciales",
+            "gobernadores_involucrados": [
+                "@Kicillofok",
+                "@LeandroZdero",
+                "@NachoTorresCH",
+                "@frigeriorogelio",
+                "@Rolo_Figueroa",
+                "@Weretilneck",
+                "@maxipullaro",
+                "@OsvaldoJaldo"
+            ]
+        },
+        {
+            "tema": "Fortalecimiento Político Partidario y Transparencia",
+            "gobernadores_involucrados": [
+                "@gustavovaldesok",
+                "@QuintelaRicardo",
+                "@claudiojpoggi",
+                "@ClaudioVidalSer"
+            ]
+        },
+        {
+            "tema": "Inversión Social y Oportunidades para Jóvenes",
+            "gobernadores_involucrados": [
+                "@Kicillofok",
+                "@LeandroZdero",
+                "@NachoTorresCH",
+                "@claudiojpoggi"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@GustavoSaenzOK",
+        "texto": "Mi más enérgico repudio al fallo del Tribunal del Mar. Ninguna resolución judicial puede borrar la historia ni extinguir nuestros legítimos derechos soberanos sobre el territorio de Malvinas. Que el Reino Unido lo celebre no sorprende. Basta recorrer su historia: mientras otros pueblos reclaman la devolución de lo que les fue arrebatado, el Reino Unido sigue exhibiendo como símbolo de grandeza aquello que nunca le perteneció. Hoy más que nunca, Malvinas nos tiene que encontrar unidos. Debatamos, perfeccionemos y construyamos los consensos necesarios para que la Ley de Defensa de la Soberanía Nacional sea un punto de encuentro entre todas las fuerzas políticas y el pueblo argentino. Discutamos una ley y encontraremos siempre los consensos, pero jamás renunciaremos a nuestros derechos. Los gobiernos pasan; la soberanía y los intereses de nuestra Patria permanecen y nos trascenderán. Las Malvinas fueron, son y serán argentinas.",
+        "por_que_es_clave": "El gobernador de Salta emite un mensaje contundente sobre la soberanía de Malvinas, repudiando un fallo internacional y apelando a la unidad nacional en un tema de trascendencia histórica y geopolítica para el país. Su llamado a consensuar una Ley de Defensa de la Soberanía Nacional es una movida política importante que busca aglutinar fuerzas más allá de las diferencias partidarias.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Kicillofok (Buenos Aires)",
+            "temas_mencionados": [
+                "Política económica nacional",
+                "Coparticipación",
+                "Educación pública",
+                "Inversión social"
+            ],
+            "postura_politica": "Adopta una postura crítica hacia el modelo económico del Gobierno nacional, denunciando el impacto negativo en la recaudación provincial y el desarrollo. Refuerza el rol del Estado provincial como garante de derechos y promotor de la igualdad de oportunidades en su territorio.",
+            "frase_fuerte": "Con este modelo recesivo, no hay desarrollo posible para ninguna provincia."
+        },
+        {
+            "gobernador": "@RaulJalil_ok (Catamarca)",
+            "temas_mencionados": [
+                "Diplomacia internacional",
+                "Derechos humanos",
+                "Crisis humanitarias"
+            ],
+            "postura_politica": "A través del retweet, se alinea con una agenda internacional que enfatiza la diplomacia comprometida en la protección de personas y la defensa de derechos humanos en contextos de crisis. Su adhesión a este mensaje lo posiciona en un perfil de preocupación global y multilateral.",
+            "frase_fuerte": "Venezuela me enseñó lo que significa ejercer la diplomacia en medio de una crisis humanitaria y de una deriva autoritaria."
+        },
+        {
+            "gobernador": "@LeandroZdero (Chaco)",
+            "temas_mencionados": [
+                "Educación rural",
+                "Producción local",
+                "Arraigo",
+                "Infraestructura local"
+            ],
+            "postura_politica": "Enfocado en el desarrollo territorial y el arraigo, subraya la importancia de fortalecer la educación y la producción en zonas rurales. Su gestión se orienta a la mejora de condiciones de vida y oportunidades para las familias del interior de la provincia.",
+            "frase_fuerte": "Seguimos cerca de la educación rural."
+        },
+        {
+            "gobernador": "@NachoTorresCH (Chubut)",
+            "temas_mencionados": [
+                "Infraestructura",
+                "Viviendas",
+                "Educación",
+                "Desarrollo local"
+            ],
+            "postura_politica": "Demuestra un fuerte compromiso con el desarrollo del interior provincial, anunciando obras y programas que buscan equiparar oportunidades para los jóvenes y las comunidades, evitando la migración y fortaleciendo el arraigo.",
+            "frase_fuerte": "continuar el legado de los pioneros que fundaron esta comunidad, también es garantizar que las nuevas generaciones tengan esas oportunidades que hasta hace poco parecían impensadas en el interior de nuestra provincia."
+        },
+        {
+            "gobernador": "@gustavovaldesok (Corrientes)",
+            "temas_mencionados": [
+                "Política partidaria",
+                "Unidad interna",
+                "Federalismo"
+            ],
+            "postura_politica": "Consolida su liderazgo dentro de la UCR provincial a través de la reelección por consenso. Su discurso enfatiza la unidad y la participación activa como pilares para proyectar al partido como actor central en la agenda provincial y nacional, desde una perspectiva federal.",
+            "frase_fuerte": "Nuestro partido se alista para ser protagonista de los desafíos y las discusiones que se vienen tanto en la provincia como en el país."
+        },
+        {
+            "gobernador": "@frigeriorogelio (Entre Ríos)",
+            "temas_mencionados": [
+                "Infraestructura energética",
+                "Desarrollo productivo",
+                "Cooperación interprovincial"
+            ],
+            "postura_politica": "Destaca la importancia de la infraestructura energética, especialmente la conexión con Vaca Muerta, para el desarrollo productivo provincial. Su retuit de Figueroa enfatiza la colaboración interprovincial como motor del desarrollo nacional.",
+            "frase_fuerte": "Es la mejor prueba de que la energía que producimos en Neuquén impulsa el desarrollo de toda la Argentina."
+        },
+        {
+            "gobernador": "@QuintelaRicardo (La Rioja)",
+            "temas_mencionados": [
+                "Formación política",
+                "Federalismo",
+                "Juventud",
+                "Unidad política"
+            ],
+            "postura_politica": "Busca fortalecer su espacio político a través de la formación de jóvenes y el diálogo. Propone un proyecto de país federal que abrace a todos los sectores, priorizando la industria nacional, el mercado interno y el trabajo con derechos.",
+            "frase_fuerte": "Es fundamental fortalecer estos espacios de diálogo, construir en unidad y dar protagonismo a las nuevas generaciones en la construcción del país que queremos."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa (Neuquén)",
+            "temas_mencionados": [
+                "Infraestructura energética",
+                "Desarrollo productivo",
+                "Federalismo"
+            ],
+            "postura_politica": "Se posiciona como un actor clave en la política energética nacional, destacando el aporte de Neuquén a través de Vaca Muerta para el desarrollo de otras provincias. Promueve un modelo de federalismo basado en la cooperación y el crecimiento compartido.",
+            "frase_fuerte": "Es la mejor prueba de que la energía que producimos en Neuquén impulsa el desarrollo de toda la Argentina."
+        },
+        {
+            "gobernador": "@Weretilneck (Río Negro)",
+            "temas_mencionados": [
+                "Salud pública",
+                "Educación",
+                "Infraestructura local",
+                "Acceso a servicios"
+            ],
+            "postura_politica": "Prioriza la inversión en salud y educación pública, buscando garantizar el acceso a servicios de calidad para todos los rionegrinos, sin importar su ubicación geográfica. Se enfoca en modernizar la infraestructura y equipar a los profesionales para atender las necesidades de la población.",
+            "frase_fuerte": "Queremos que cada rionegrino y rionegrina tenga acceso a la salud sin importar dónde viva."
+        },
+        {
+            "gobernador": "@GustavoSaenzOK (Salta)",
+            "temas_mencionados": [
+                "Soberanía nacional",
+                "Cuestión Malvinas",
+                "Unidad política"
+            ],
+            "postura_politica": "Asume una postura firme y patriótica en la defensa de la soberanía sobre Malvinas, repudiando un fallo internacional. Hace un llamado a la unidad de todas las fuerzas políticas para fortalecer la posición argentina, reafirmando que los derechos soberanos son innegociables.",
+            "frase_fuerte": "Los gobiernos pasan; la soberanía y los intereses de nuestra Patria permanecen y nos trascenderán. Las Malvinas fueron, son y serán argentinas."
+        },
+        {
+            "gobernador": "@claudiojpoggi (San Luis)",
+            "temas_mencionados": [
+                "Formación política",
+                "Juventud",
+                "Gestión pública"
+            ],
+            "postura_politica": "Centra su agenda en el fortalecimiento institucional y la capacitación de nuevas generaciones en política y gestión. Busca involucrar a los jóvenes en el desarrollo de la provincia, apostando por la renovación y la profesionalización del ámbito político.",
+            "frase_fuerte": "Felicitaciones para estas nuevas generaciones que se involucran en la política partidaria. San Luis, tiene futuro 👏"
+        },
+        {
+            "gobernador": "@ClaudioVidalSer (Santa Cruz)",
+            "temas_mencionados": [
+                "Corrupción",
+                "Recuperación de bienes",
+                "Transparencia",
+                "Patrimonio público"
+            ],
+            "postura_politica": "Mantiene una línea de denuncia contra la corrupción de gestiones anteriores, enfocándose en la recuperación de bienes vinculados a causas judiciales para el beneficio de los santacruceños. Su discurso es de cambio y transparencia en la administración de recursos públicos.",
+            "frase_fuerte": "Los tiempos cambiaron. Lo que pertenece a los santacruceños tiene que volver a los santacruceños."
+        },
+        {
+            "gobernador": "@maxipullaro (Santa Fe)",
+            "temas_mencionados": [
+                "Infraestructura vial",
+                "Salud pública",
+                "Desarrollo regional"
+            ],
+            "postura_politica": "Enfocado en la mejora de la infraestructura provincial, con énfasis en la red vial y los servicios de salud en el interior. Su gestión busca impactar directamente en la calidad de vida de los ciudadanos y en la capacidad productiva de la provincia.",
+            "frase_fuerte": "Son obras para que los vecinos del sur tengan una salud de calidad cerca de casa. Así seguimos presentes en cada pueblo de la provincia."
+        },
+        {
+            "gobernador": "@gustavomelella (Tierra del Fuego)",
+            "temas_mencionados": [
+                "Unidad provincial",
+                "Trabajo",
+                "Soberanía",
+                "Juventud"
+            ],
+            "postura_politica": "Convoca a la militancia a trabajar por el futuro de la provincia, enfatizando la unidad y el diálogo como herramientas para generar trabajo y mejorar la vida de los fueguinos. Vincula el desarrollo provincial con la defensa de la soberanía, especialmente en su territorio.",
+            "frase_fuerte": "Podemos pensar distinto y querer lo mismo para nuestros pibes y nuestras pibas: que tengan trabajo, que puedan hacer su vida acá y vivir mejor. Eso también es defender la soberanía, que en este rincón de la Argentina haya un futuro para todos."
+        },
+        {
+            "gobernador": "@OsvaldoJaldo (Tucumán)",
+            "temas_mencionados": [
+                "Infraestructura vial",
+                "Urbanismo",
+                "Desarrollo municipal"
+            ],
+            "postura_politica": "Se enfoca en la inversión en infraestructura y el fortalecimiento de la gestión municipal. Destaca la finalización de obras largamente esperadas para mejorar la conectividad y los servicios urbanos en el interior de la provincia, promoviendo el desarrollo local.",
+            "frase_fuerte": "Recuperamos el acceso principal a la ciudad desde la Ruta Nacional 38."
+        }
+    ]
+}
