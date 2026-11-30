@@ -1,0 +1,103 @@
+{
+    "clima_general": "MIXTO",
+    "resumen_ejecutivo": "La jornada federal se caracterizó por una activa agenda de gestión provincial y proyección estratégica. Sobresale el fuerte impulso a la inversión energética en la Patagonia, con los gobernadores de Neuquén y Río Negro anunciando avances en el megaproyecto Argentina LNG que busca posicionar al país como exportador global. Complementariamente, Chubut puso en marcha una importante obra hídrica. La política provincial también reflejó un foco en la atracción de inversiones internacionales, la cohesión partidaria y las políticas de vivienda social, marcando un tono de reafirmación del federalismo y la autonomía para impulsar el desarrollo local frente a un contexto nacional complejo.",
+    "analisis_profundo": "La agenda de los gobernadores en las últimas horas se concentró en la consolidación de proyectos estratégicos y la reafirmación de la gestión local, con un énfasis particular en el sector energético y la infraestructura. El gobernador Rolando Figueroa (Neuquén) destacó la inminencia de la firma de la decisión final de inversión de Argentina LNG, un proyecto de YPF, Eni y XRG que considera la mayor inversión en la historia del país, con un epicentro clave en Vaca Muerta. Esta iniciativa proyecta a la Argentina como un actor relevante en el mercado global de energía, generando desarrollo y empleo para la provincia. En una clara sintonía, el gobernador Alberto Weretilneck (Río Negro) se sumó a este anuncio, resaltando el rol de su provincia en la cadena de exportación de gas y petróleo, y enfatizando cómo esta riqueza patagónica debe traducirse en oportunidades para las futuras generaciones. Esta convergencia subraya un alineamiento federal en torno a la explotación de recursos energéticos bajo un esquema de inversiones a gran escala, como el RIGI, que promete transformar las economías regionales. \n\nMás allá de la energía, otros gobernadores priorizaron la infraestructura y la gestión social. Ignacio Torres (Chubut) puso en marcha una obra fundamental de conducto pluvial en Comodoro Rivadavia, una inversión significativa destinada a prevenir futuras catástrofes y garantizar la seguridad de los ciudadanos. Su mensaje enfatiza la importancia de cumplir con los proyectos iniciados y la transparencia en su ejecución. Por su parte, Alberto Weretilneck (Río Negro) también mostró un compromiso con políticas de vivienda social, anunciando la entrega de casas recuperadas en El Bolsón, como parte de una estrategia para responder a la demanda habitacional. \n\nEn el ámbito de las relaciones internacionales, Gerardo Zamora (Santiago del Estero) anunció su participación en el Foro de Inversiones y Negocios de la Unión Europea, buscando atraer capital y fortalecer los lazos comerciales para su provincia. Finalmente, Gustavo Melella (Tierra del Fuego) mantuvo un discurso más enfocado en la cohesión interna y la militancia, apelando a la unidad para construir un futuro provincial con empleo y soberanía, lo que demuestra un frente político interno activo en la defensa de los intereses territoriales. La jornada exhibe una estrategia proactiva de las provincias para impulsar el crecimiento económico y social desde sus realidades particulares.",
+    "temas_calientes": [
+        {
+            "tema": "Desarrollo Energético y Exportación (LNG y Vaca Muerta)",
+            "gobernadores_involucrados": [
+                "@Rolo_Figueroa",
+                "@Weretilneck"
+            ]
+        },
+        {
+            "tema": "Infraestructura Provincial y Gestión de Obras",
+            "gobernadores_involucrados": [
+                "@NachoTorresCH",
+                "@Weretilneck"
+            ]
+        },
+        {
+            "tema": "Atracción de Inversiones y Vínculos Internacionales",
+            "gobernadores_involucrados": [
+                "@EliasSuarezSDE"
+            ]
+        },
+        {
+            "tema": "Políticas de Vivienda y Desarrollo Social",
+            "gobernadores_involucrados": [
+                "@Weretilneck"
+            ]
+        },
+        {
+            "tema": "Cohesión Política y Militancia Provincial",
+            "gobernadores_involucrados": [
+                "@gustavomelella"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@Weretilneck",
+        "texto": "ARGENTINA LNG: EN VÍSPERAS DE LA FIRMA DE LA MAYOR INVERSIÓN PRIVADA DEL PAÍS \n\nEn Buenos Aires, compartimos un encuentro con el gobernador de Neuquén, @Rolo_Figueroa; el presidente de YPF, @HoracioMarin_ok; el CEO de Eni, Claudio Descalzi, y otros referentes del sector energético, a pocas horas de la firma de la decisión final de inversión de Argentina LNG.\n\nEste proyecto, impulsado por @YPFoficial, @eni y @XRG_official, posicionará a nuestro país entre los grandes exportadores de energía del mundo y transformará definitivamente la economía de Río Negro.\n\nComo patagónicos, sentimos un enorme orgullo de que el gas y el petróleo de Neuquén y Río Negro sean protagonistas de esta transformación.\n\nPero, fundamentalmente, queremos que esa riqueza se traduzca en empleo, desarrollo económico y nuevas oportunidades para nuestra gente y para las próximas generaciones.\n\nRío Negro tiene rumbo, Río Negro tiene futuro.",
+        "por_que_es_clave": "El tweet destaca la inminente concreción de un proyecto de inversión energética de magnitud histórica, con un impacto transformador proyectado para la economía de Río Negro y el posicionamiento de Argentina como exportador global de energía, evidenciando una visión estratégica a largo plazo y una fuerte articulación público-privada e interprovincial.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@NachoTorresCH (Chubut)",
+            "temas_mencionados": [
+                "Infraestructura hídrica",
+                "Prevención de desastres",
+                "Cumplimiento de obras"
+            ],
+            "postura_politica": "Su postura se centra en la ejecución de obras provinciales de gran envergadura para solucionar problemas estructurales y mejorar la seguridad ciudadana. Enfatiza la transparencia y la rendición de cuentas, asegurando que los proyectos iniciados serán finalizados.",
+            "frase_fuerte": "Después de tantos años de espera, nuestro compromiso es terminar esta obra y que sean los propios vecinos quienes puedan seguir y auditar cada avance. Porque ahora las obras que se empiezan, se terminan como corresponde."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa (Neuquén)",
+            "temas_mencionados": [
+                "Desarrollo energético",
+                "Exportación de GNL",
+                "Vaca Muerta",
+                "RIGI",
+                "Crecimiento económico"
+            ],
+            "postura_politica": "Lidera la promoción de megaproyectos energéticos de alcance nacional e internacional, vinculando directamente la producción de Vaca Muerta con el desarrollo económico y la generación de empleo local. Destaca el papel del Régimen de Incentivo a Grandes Inversiones (RIGI) para atraer estas inversiones transformadoras.",
+            "frase_fuerte": "Estamos en la víspera de la firma de la decisión final de inversión de Argentina LNG, el proyecto de YPF, Eni y XRG que ingresó al RIGI y tiene como epicentro a la provincia del Neuquén."
+        },
+        {
+            "gobernador": "@Weretilneck (Río Negro)",
+            "temas_mencionados": [
+                "Desarrollo energético",
+                "Exportación de petróleo y gas",
+                "Vaca Muerta",
+                "Infraestructura social",
+                "Vivienda"
+            ],
+            "postura_politica": "Su gestión se enfoca en la articulación interprovincial para impulsar grandes proyectos energéticos que impacten positivamente en la economía y el empleo de Río Negro. Complementariamente, promueve políticas de vivienda social a través de la recuperación de unidades habitacionales existentes.",
+            "frase_fuerte": "Este proyecto, impulsado por YPF, Eni y XRG, posicionará a nuestro país entre los grandes exportadores de energía del mundo y transformará definitivamente la economía de Río Negro."
+        },
+        {
+            "gobernador": "@EliasSuarezSDE (Santiago del Estero)",
+            "temas_mencionados": [
+                "Relaciones internacionales",
+                "Atracción de inversiones"
+            ],
+            "postura_politica": "Demuestra una activa búsqueda de oportunidades de inversión extranjera y el fortalecimiento de vínculos internacionales. Su participación en foros de negocios subraya el interés en posicionar a la provincia como destino de capitales foráneos para impulsar el desarrollo económico.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@gustavomelella (Tierra del Fuego)",
+            "temas_mencionados": [
+                "Cohesión política",
+                "Militancia",
+                "Desarrollo local",
+                "Empleo",
+                "Soberanía"
+            ],
+            "postura_politica": "Apela a la unidad y la movilización ciudadana (militancia) como motor para construir un futuro provincial con empleo y autonomía. Su mensaje busca fortalecer el sentido de pertenencia y la defensa de la soberanía territorial, vinculándola con las oportunidades laborales y el bienestar local.",
+            "frase_fuerte": "La militancia es la fuerza que nos mueve a seguir soñando y trabajando por una Tierra del Fuego para todos y todas."
+        }
+    ]
+}

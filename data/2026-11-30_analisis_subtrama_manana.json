@@ -1,0 +1,99 @@
+{
+    "clima_general": "ALIANZA",
+    "resumen_ejecutivo": "La jornada estuvo dominada por el anuncio de la inversión final de Argentina LNG, con los gobernadores de Neuquén y Río Negro alineados en una estrategia de desarrollo energético. Otros mandatarios se refugiaron en agendas locales de obra pública o militancia partidaria, sin confrontación con Nación.",
+    "analisis_profundo": "Acto 1 — El Conflicto Central: La decisión final de inversión de Argentina LNG, con epicentro en Vaca Muerta, marca un hito de cooperación entre Nación y las provincias productoras. No hay tensión fiscal visible; el RIGI y la promesa de exportación energética unifican a Neuquén y Río Negro en un frente común que busca capitalizar el recurso como motor de desarrollo. El silencio de otras provincias centrales sugiere una aceptación táctica del liderazgo patagónico en esta agenda.\n\nActo 2 — Los Alineamientos: Rolando Figueroa y Alberto Weretilneck se posicionan como socios estratégicos del Gobierno nacional, celebrando la inversión como un logro colectivo. En contraste, gobernadores como Leandro Zdero y Nacho Torres optan por la gestión local de obras, evitando pronunciarse sobre la macroeconomía. Gustavo Melella, por su parte, se refugia en la militancia peronista, marcando distancia de la agenda oficialista.\n\nActo 3 — La Micro-política: En Chaco y Chubut, los mandatarios apuestan a la obra pública como herramienta de supervivencia política, mostrando capacidad de gestión en un contexto de ajuste. Santiago del Estero, con Elías Suárez, busca inserción internacional a través de foros de inversión, mientras Tierra del Fuego se repliega en la interna partidaria. Son gestos de autonomía calculada, sin desafío directo a la Casa Rosada.\n\nActo 4 — Saldo Presidencial: El capital político de la Nación se fortalece con el anuncio de LNG, que consolida la narrativa de atracción de inversiones. La ausencia de críticas abiertas y el alineamiento de los gobernadores patagónicos sugieren una tregua en la disputa fiscal, al menos en el corto plazo. Sin embargo, la falta de pronunciamiento de provincias centrales como Buenos Aires o Córdoba deja abierta la posibilidad de futuros roces.",
+    "temas_calientes": [
+        {
+            "tema": "Argentina LNG y la apuesta energética",
+            "gobernadores_involucrados": [
+                "@Rolo_Figueroa",
+                "@Weretilneck"
+            ]
+        },
+        {
+            "tema": "Obra pública provincial como refugio político",
+            "gobernadores_involucrados": [
+                "@NachoTorresCH",
+                "@LeandroZdero"
+            ]
+        },
+        {
+            "tema": "Interna partidaria y militancia",
+            "gobernadores_involucrados": [
+                "@gustavomelella"
+            ]
+        },
+        {
+            "tema": "Inserción internacional y búsqueda de inversiones",
+            "gobernadores_involucrados": [
+                "@EliasSuarezSDE"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@Rolo_Figueroa",
+        "texto": "DE NEUQUÉN PARA EL MUNDO\n\nEstamos en la víspera de la firma de la decisión final de inversión de Argentina LNG, el proyecto de YPF, Eni y XRG que ingresó al RIGI y tiene como epicentro a la provincia del Neuquén. Es el proyecto más importante de la historia del país y marca un antes y un después para el desarrollo de nuestra energía.\n\nTrabajamos mucho para llegar a este momento: posicionar a la Argentina como exportadora global de energía y agregar valor en origen a nuestros recursos, recuperando el protagonismo de la Comarca Petrolera. Vaca Muerta es lo que es gracias al trabajo de los neuquinos, y estamos convencidos de que ese es el camino para que la Argentina se ponga de pie y vuelva a crecer.",
+        "por_que_es_clave": "Figueroa se posiciona como el gobernador que capitaliza la mayor inversión privada del país, alineándose con la estrategia nacional de RIGI y marcando el rumbo energético federal. El mensaje refuerza su liderazgo en Vaca Muerta y envía una señal de confianza a los mercados.",
+        "pregunta_openarg": "¿La megainversión en LNG consolidará un nuevo ciclo de dependencia extractiva o logrará una diversificación productiva real para las provincias?"
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@LeandroZdero (Chaco)",
+            "temas_mencionados": [
+                "Aniversario local",
+                "Gestión de cabotaje"
+            ],
+            "postura_politica": "Agenda local sin impacto federal. El gobernador se limita a saludar a una localidad en su aniversario, evitando cualquier posicionamiento sobre la coyuntura nacional o fiscal.",
+            "frase_fuerte": "¡Felices 114 años de historia, querida Quitilipi!"
+        },
+        {
+            "gobernador": "@NachoTorresCH (Chubut)",
+            "temas_mencionados": [
+                "Obra pública provincial",
+                "Plan Galina"
+            ],
+            "postura_politica": "Gestión provincial autónoma. Torres muestra capacidad de inversión en infraestructura sin mencionar a Nación, marcando independencia en un contexto de ajuste.",
+            "frase_fuerte": "Después de tantos años de espera, nuestro compromiso es terminar esta obra y que sean los propios vecinos quienes puedan seguir y auditar cada avance."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa (Neuquén)",
+            "temas_mencionados": [
+                "Argentina LNG",
+                "Vaca Muerta",
+                "RIGI",
+                "Inversión energética"
+            ],
+            "postura_politica": "Alineamiento estratégico con Nación. Figueroa se erige como el anfitrión de la mayor inversión privada, reforzando su perfil de gestor eficiente y su centralidad en la agenda energética federal.",
+            "frase_fuerte": "Es el proyecto más importante de la historia del país y marca un antes y un después para el desarrollo de nuestra energía."
+        },
+        {
+            "gobernador": "@Weretilneck (Río Negro)",
+            "temas_mencionados": [
+                "Argentina LNG",
+                "Inversión privada",
+                "Desarrollo energético"
+            ],
+            "postura_politica": "Alineamiento con Neuquén y Nación. Weretilneck celebra la inversión como un logro compartido, destacando el rol de Río Negro en la exportación y el empleo local.",
+            "frase_fuerte": "Como patagónicos, sentimos un enorme orgullo de que el gas y el petróleo de Neuquén y Río Negro sean protagonistas de esta transformación."
+        },
+        {
+            "gobernador": "@EliasSuarezSDE (Santiago del Estero)",
+            "temas_mencionados": [
+                "Foro de inversiones",
+                "Unión Europea",
+                "Relaciones internacionales"
+            ],
+            "postura_politica": "Perfil internacional y búsqueda de inversiones. Suárez se posiciona como un gobernador que mira hacia afuera, sin confrontar con Nación, buscando oportunidades para su provincia.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@gustavomelella (Tierra del Fuego)",
+            "temas_mencionados": [
+                "Militancia",
+                "Unidad partidaria"
+            ],
+            "postura_politica": "Interna partidaria sin impacto federal. Melella se enfoca en la movilización de su espacio político, evitando temas de gestión o relación con Nación.",
+            "frase_fuerte": "La militancia es la fuerza que nos mueve a seguir soñando y trabajando por una Tierra del Fuego para todos y todas."
+        }
+    ]
+}
