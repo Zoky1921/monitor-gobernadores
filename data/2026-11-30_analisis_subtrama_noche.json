@@ -1,0 +1,258 @@
+{
+    "clima_general": "ALIANZA",
+    "resumen_ejecutivo": "La firma de la decisión final de inversión de Argentina LNG por US$50.750 millones domina la jornada, con Neuquén y Río Negro como protagonistas. Kicillof marca distancia con un tuit sobre la CTA y la recesión, mientras la mayoría de los gobernadores se refugian en la gestión local o en gestos de alineamiento con la Casa Rosada.",
+    "analisis_profundo": "Acto 1 — El Conflicto Central: La jornada estuvo marcada por la materialización del proyecto Argentina LNG, la mayor inversión privada de la historia argentina, que consolida a Vaca Muerta como eje de la política energética. Mientras Rolo Figueroa y Alberto Weretilneck celebraron el hito, Axel Kicillof optó por un tuit de felicitación a la CTA que, leído en clave, es un recordatorio de que el ajuste nacional golpea a los trabajadores. La tensión fiscal subyace: la coparticipación cae y los gobernadores periféricos callan.\n\nActo 2 — Los Alineamientos: Figueroa y Weretilneck se posicionan como los socios estratégicos del Gobierno nacional, capitalizando el RIGI y las leyes provinciales que atrajeron la inversión. En la vereda opuesta, Kicillof refuerza su perfil opositor, mientras que gobernadores como Jalil, Zdero o Llaryora se mantienen en una ambigüedad calculada, priorizando la agenda local y evitando pronunciarse sobre el conflicto central.\n\nActo 3 — La Micro-política: Gobernadores de provincias periféricas como Leandro Zdero (Chaco), Claudio Poggi (San Luis) o Gustavo Melella (Tierra del Fuego) se refugian en la gestión de cabotaje: viviendas, escuelas, salud. Es un repliegue táctico que busca mostrar eficiencia mientras la Nación reduce transferencias. El silencio sobre la macroeconomía es ensordecedor y revela una estrategia de supervivencia.\n\nActo 4 — Saldo Presidencial: La Casa Rosada capitaliza el anuncio de Argentina LNG como un triunfo de su política de incentivos a la inversión. Sin embargo, la ausencia de un respaldo explícito de la mayoría de los gobernadores y la persistente crítica de Kicillof indican que el capital político obtenido es frágil. El federalismo sigue siendo una promesa incumplida para muchos.",
+    "temas_calientes": [
+        {
+            "tema": "Argentina LNG: inversión histórica en Vaca Muerta",
+            "gobernadores_involucrados": [
+                "@Rolo_Figueroa",
+                "@Weretilneck"
+            ]
+        },
+        {
+            "tema": "Tensión fiscal y crítica al ajuste nacional",
+            "gobernadores_involucrados": [
+                "@Kicillofok"
+            ]
+        },
+        {
+            "tema": "Reelección partidaria y posicionamiento político",
+            "gobernadores_involucrados": [
+                "@gustavovaldesok"
+            ]
+        },
+        {
+            "tema": "Gestión local como refugio ante la crisis",
+            "gobernadores_involucrados": [
+                "@LeandroZdero",
+                "@claudiojpoggi",
+                "@NachoTorresCH"
+            ]
+        },
+        {
+            "tema": "Federalismo y autonomía provincial",
+            "gobernadores_involucrados": [
+                "@GustavoSaenzOK",
+                "@passalacquaok"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@Rolo_Figueroa",
+        "texto": "UN DÍA HISTÓRICO PARA NEUQUÉN Y EL PAÍS\n\nSe acaba de firmar la decisión final de inversión de Argentina LNG, el proyecto de YPF, ENI y XRG que ingresó al RIGI con una inversión anunciada de US$ 50.750 millones.\n\nEstamos muy felices porque es la culminación de dos largos años de trabajo, donde muchos hemos trabajado para hacerlo posible, con @HoracioMarínOk a la cabeza.\n\nGracias al trabajo de los neuquinos que hace posible la exportación de petróleo de Vaca Muerta y el proyecto Argentina LNG, pasamos de ser un país con petróleo a ser un país petrolero. \n\nArgentina LNG va a generar empleo en la provincia, inversiones, desarrollo para las economías locales y nuevas oportunidades para miles de neuquinos.\n\nEsto fue posible porque cada uno hizo su parte para llevar adelante este proyecto: YPF, Nación, Neuquén y Río Negro. Esta es la forma de trabajar para poner nuevamente de pie a la Argentina.",
+        "por_que_es_clave": "El gobernador de Neuquén capitaliza el anuncio como un logro personal y provincial, alineándose con la Casa Rosada y posicionando a su provincia como el motor energético del país. La omisión de cualquier crítica al modelo económico nacional es deliberada.",
+        "pregunta_openarg": "¿La megainversión en Vaca Muerta se traducirá en desarrollo federal o profundizará la asimetría entre provincias productoras y las que dependen de la coparticipación?"
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Kicillofok (Buenos Aires)",
+            "temas_mencionados": [
+                "CTA",
+                "ajuste nacional",
+                "trabajadores"
+            ],
+            "postura_politica": "Marca territorio opositor al felicitar a la CTA y denunciar el ajuste. Es un gesto de alineamiento con el sindicalismo combativo y un recordatorio de que la recesión golpea a los bonaerenses.",
+            "frase_fuerte": "Felicitaciones a las nuevas autoridades nacionales, provinciales y porteñas de la @CTAok que asumieron hoy con la enorme responsabilidad de seguir representando a los trabajadores que son víctima de uno de los ajustes más fuertes de la historia de nuestro país."
+        },
+        {
+            "gobernador": "@jorgemacri (CABA)",
+            "temas_mencionados": [
+                "recuperación de propiedades",
+                "seguridad",
+                "gestión urbana"
+            ],
+            "postura_politica": "Refuerza su perfil de gestión eficiente y orden público, con énfasis en la recuperación de inmuebles usurpados. Evita cualquier mención a la Nación, mostrando autonomía.",
+            "frase_fuerte": "Recuperamos y le devolvimos a sus dueños este edificio de Once que estaba usurpado hace 20 años. Propiedad recuperada número 1.050."
+        },
+        {
+            "gobernador": "@LeandroZdero (Chaco)",
+            "temas_mencionados": [
+                "viviendas",
+                "educación",
+                "aniversarios locales"
+            ],
+            "postura_politica": "Agenda local sin impacto federal. Se refugia en la gestión de obras y efemérides, evitando posicionarse sobre la coyuntura nacional.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@NachoTorresCH (Chubut)",
+            "temas_mencionados": [
+                "alivio financiero",
+                "Plan Galina",
+                "salud"
+            ],
+            "postura_politica": "Muestra gestión con recursos provinciales y convenios con Nación (Banco Nación). Busca equilibrar la autonomía con la necesidad de financiamiento externo.",
+            "frase_fuerte": "SUMAMOS AL BANCO NACIÓN Y AMPLIAMOS EL ALIVIO FINANCIERO PARA MÁS DE 35.000 FAMILIAS CHUBUTENSES"
+        },
+        {
+            "gobernador": "@MartinLlaryora (Córdoba)",
+            "temas_mencionados": [
+                "baja de impuestos",
+                "gestión local",
+                "infraestructura"
+            ],
+            "postura_politica": "Anuncia una baja de impuestos provinciales, posicionándose como gestor eficiente en contraste con el ajuste nacional. Es un gesto de autonomía fiscal y de búsqueda de rédito político.",
+            "frase_fuerte": "EN 2027 LOS IMPUESTOS BAJAN. Reduciremos un 30% el Impuesto Inmobiliario Urbano para el 97% de las propiedades."
+        },
+        {
+            "gobernador": "@gustavovaldesok (Corrientes)",
+            "temas_mencionados": [
+                "reelección partidaria",
+                "UCR"
+            ],
+            "postura_politica": "Consolida su liderazgo interno en la UCR correntina, sin pronunciarse sobre la agenda nacional. Es un movimiento de poder partidario.",
+            "frase_fuerte": "Con una profunda vocación constructiva, en la @UCRCorrientesok consensuamos una lista de unidad para las elecciones internas."
+        },
+        {
+            "gobernador": "@frigeriorogelio (Entre Ríos)",
+            "temas_mencionados": [
+                "narcotráfico",
+                "gasoducto",
+                "inversiones"
+            ],
+            "postura_politica": "Combina lucha contra el narcotráfico con obras de infraestructura energética. Se alinea con el discurso de seguridad y desarrollo, sin confrontar con Nación.",
+            "frase_fuerte": "260 KILOS DE COCAÍNA DESTRUIDOS EN ENTRE RÍOS. Droga que secuestramos, droga que destruimos."
+        },
+        {
+            "gobernador": "@gildoinsfran (Formosa)",
+            "temas_mencionados": [
+                "deportistas",
+                "educación",
+                "militancia peronista"
+            ],
+            "postura_politica": "Agenda local y efemérides peronistas. Sin señales de conflicto con Nación, se refugia en la gestión simbólica y el reconocimiento a figuras locales.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@ZiliottoSergio (La Pampa)",
+            "temas_mencionados": [
+                "viviendas",
+                "agentes públicos",
+                "presupuesto"
+            ],
+            "postura_politica": "Crítica velada al ajuste nacional al destacar que La Pampa sostiene servicios que Nación abandonó. Se posiciona como defensor del Estado provincial.",
+            "frase_fuerte": "Su tarea adquiere especial importancia en estos tiempos difíciles, cuando la situación económica nacional golpea a miles de familias pampeanas y debemos sostener con recursos propios servicios y prestaciones que Nación ha dejado de financiar."
+        },
+        {
+            "gobernador": "@QuintelaRicardo (La Rioja)",
+            "temas_mencionados": [
+                "minería",
+                "encuentros políticos",
+                "federalismo"
+            ],
+            "postura_politica": "Activo en la construcción de una alternativa opositora al gobierno nacional. Sus encuentros con dirigentes peronistas y críticas al modelo de Milei lo posicionan como un armador político.",
+            "frase_fuerte": "La recesión es la frutilla del postre con la que el gobierno de Milei termina de aniquilar a dos terceras partes de los argentinos."
+        },
+        {
+            "gobernador": "@alfredocornejo (Mendoza)",
+            "temas_mencionados": [
+                "salud",
+                "minería",
+                "cultura"
+            ],
+            "postura_politica": "Gestión diversa: salud pública, recuperación de patrimonio y promoción minera. Se alinea con el discurso de desarrollo productivo y orden fiscal.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@passalacquaok (Misiones)",
+            "temas_mencionados": [
+                "ruptura política",
+                "candidatura",
+                "gestión"
+            ],
+            "postura_politica": "Anuncia su candidatura a gobernador por un nuevo movimiento, rompiendo con su partido. Es un movimiento de realineamiento político que busca capitalizar el descontento.",
+            "frase_fuerte": "Di un paso al frente sin vuelta atrás, para cambiar las cosas desde un gobierno en marcha."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa (Neuquén)",
+            "temas_mencionados": [
+                "Argentina LNG",
+                "inversión",
+                "empleo"
+            ],
+            "postura_politica": "Celebra el mayor hito de su gestión, alineándose con la Casa Rosada y posicionando a Neuquén como eje energético. Omite cualquier crítica al gobierno nacional.",
+            "frase_fuerte": "UN DÍA HISTÓRICO PARA NEUQUÉN Y EL PAÍS. Se acaba de firmar la decisión final de inversión de Argentina LNG."
+        },
+        {
+            "gobernador": "@Weretilneck (Río Negro)",
+            "temas_mencionados": [
+                "Argentina LNG",
+                "energía",
+                "trabajo"
+            ],
+            "postura_politica": "Similar a Figueroa, capitaliza la inversión y destaca el rol de su provincia. Enfatiza que el desarrollo debe incluir a los rionegrinos.",
+            "frase_fuerte": "RÍO NEGRO PASÓ DE SER UNA PROVINCIA POSTERGADA A UNA PROVINCIA ESTRATÉGICA."
+        },
+        {
+            "gobernador": "@GustavoSaenzOK (Salta)",
+            "temas_mencionados": [
+                "ferrocarriles",
+                "Malvinas",
+                "gestión"
+            ],
+            "postura_politica": "Combina reclamos federales (ramales C-14 y C-15) con un fuerte posicionamiento soberanista (Malvinas). Busca visibilidad nacional sin confrontar directamente.",
+            "frase_fuerte": "Hoy dimos otro paso fundamental para el futuro de Salta. Con el jefe de Gabinete y el ministro de Economía firmamos un memorándum para avanzar en la recuperación de los ramales ferroviarios C-14 y C-15."
+        },
+        {
+            "gobernador": "@claudiojpoggi (San Luis)",
+            "temas_mencionados": [
+                "tecnología",
+                "educación",
+                "gestión local"
+            ],
+            "postura_politica": "Agenda de modernización del Estado y formación. Sin posicionamiento federal, se refugia en la gestión de cabotaje.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@ClaudioVidalSer (Santa Cruz)",
+            "temas_mencionados": [
+                "corrupción kirchnerista",
+                "producción",
+                "justicia"
+            ],
+            "postura_politica": "Fuerte crítica al kirchnerismo, mostrando avances judiciales contra la corrupción. Se alinea con el relato de transparencia del gobierno nacional.",
+            "frase_fuerte": "MIENTRAS EL KIRCHNERISMO HABLABA DE JUSTICIA SOCIAL, UNOS POCOS VIVÍAN ENTRE LUJOS Y PRIVILEGIOS."
+        },
+        {
+            "gobernador": "@maxipullaro (Santa Fe)",
+            "temas_mencionados": [
+                "educación",
+                "salud",
+                "infraestructura"
+            ],
+            "postura_politica": "Gestión intensa en obras y servicios. Evita confrontación con Nación, pero su énfasis en la inversión provincial sugiere autonomía.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@EliasSuarezSDE (Santiago del Estero)",
+            "temas_mencionados": [
+                "comercio exterior",
+                "inversiones",
+                "cultura"
+            ],
+            "postura_politica": "Promueve la inserción internacional de su provincia y la cooperación con la UE. Sin críticas al gobierno nacional, se enfoca en oportunidades.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@gustavomelella (Tierra del Fuego)",
+            "temas_mencionados": [
+                "educación",
+                "militancia",
+                "puerto"
+            ],
+            "postura_politica": "Defiende la autonomía provincial frente a la intervención nacional del puerto de Ushuaia. Se posiciona como defensor de los recursos fueguinos.",
+            "frase_fuerte": "EL PUERTO ES DE TIERRA DEL FUEGO. Recibí a representantes de la CGT para dialogar sobre la continuidad de la intervención nacional del Puerto de Ushuaia."
+        },
+        {
+            "gobernador": "@OsvaldoJaldo (Tucumán)",
+            "temas_mencionados": [
+                "obras",
+                "gestión",
+                "seguridad"
+            ],
+            "postura_politica": "Anuncia la reactivación de obras paralizadas y firma acuerdos con Nación para compensar deudas. Busca equilibrar la relación con la Casa Rosada sin confrontar.",
+            "frase_fuerte": "Firmamos con el Gobierno nacional un acuerdo para compensar deudas y acreencias históricas entre la Nación y Tucumán."
+        }
+    ]
+}
