@@ -1,0 +1,86 @@
+{
+    "clima_general": "TENSO",
+    "resumen_ejecutivo": "La agenda federal estuvo dominada por la consolidación de proyectos estratégicos de infraestructura y energía, destacados por la concreción de acuerdos para el desarrollo del gas de Vaca Muerta y tensiones fiscales con la Nación. Gobernadores como Alberto Weretilneck (Río Negro) y Rolando Figueroa (Neuquén) celebraron avances clave en el sector hidrocarburífero, mientras otros mandatarios focalizaron sus intervenciones en gestión local y reclamos por fondos paralizados.",
+    "analisis_profundo": "El escenario político federal muestra una marcada polarización entre los gobernadores alineados con la ejecución de grandes proyectos de inversión bajo marcos regulatorios como el RIGI y aquellos que profundizan los reclamos por la caída de la coparticipación y la paralización de la obra pública nacional. En el sur patagónico, la formalización de acuerdos energéticos de gran escala posiciona a Río Negro (Río Negro) y Neuquén (Neuquén) en el centro de la escena económica. Paralelamente, mandatarios provinciales intensifican la administración de recursos propios para mitigar el impacto del ajuste fiscal nacional, priorizando la culminación de viviendas y la asistencia social. La tensión con la administración central persiste en torno a la distribución asimétrica de subsidios y la transferencia demorada de fondos fiduciarios, obligando a los ejecutivos provinciales a rediseñar alianzas estratégicas regionales.",
+    "temas_calientes": [
+        {
+            "tema": "Megaproyectos energéticos y desarrollo de Vaca Muerta",
+            "gobernadores_involucrados": [
+                "@Weretilneck",
+                "@Rolo_Figueroa"
+            ]
+        },
+        {
+            "tema": "Inversión en infraestructura vial y sanitaria con fondos provinciales",
+            "gobernadores_involucrados": [
+                "@maxipullaro",
+                "@OsvaldoJaldo",
+                "@ZiliottoSergio"
+            ]
+        },
+        {
+            "tema": "Gestión local y entrega de viviendas ante la paralización de fondos nacionales",
+            "gobernadores_involucrados": [
+                "@Kicillofok",
+                "@QuintelaRicardo",
+                "@ZiliottoSergio"
+            ]
+        },
+        {
+            "tema": "Fortalecimiento de la seguridad y el sistema procesal penal federal",
+            "gobernadores_involucrados": [
+                "@frigeriorogelio",
+                "@jorgemacri"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@Weretilneck",
+        "texto": "USD 51.000 MILLONES PARA LA MAYOR INVERSIÓN PRIVADA DE LA HISTORIA ARGENTINA\n\nHoy dimos un paso histórico para el país. Con #ArgentinaLNG, el gas de Vaca Muerta va a salir al mundo desde la costa rionegrina.",
+        "por_que_es_clave": "Marca el hito político y económico de la jornada con impacto directo en el reordenamiento geopolítico regional y la inserción exportadora del país.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Energía",
+                "Infraestructura",
+                "Inversiones"
+            ],
+            "postura_politica": "Estrategia enfocada en posicionar a la provincia como nodo exportador energético nacional, capitalizando el RIGI y articulando con la región patagónica.",
+            "frase_fuerte": "Río Negro pasó de ser una provincia postergada a una provincia estratégica."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa",
+            "temas_mencionados": [
+                "Vaca Muerta",
+                "Empleo local",
+                "Inversión privada"
+            ],
+            "postura_politica": "Defensa intransigente del compre local y la priorización de la mano de obra neuquina frente a los grandes desembolsos de capital extranjero.",
+            "frase_fuerte": "Si le va bien a Neuquén, le va bien a la Argentina."
+        },
+        {
+            "gobernador": "@jorgemacri",
+            "temas_mencionados": [
+                "Seguridad",
+                "Propiedad privada",
+                "Desalojos"
+            ],
+            "postura_politica": "Consolidación de un perfil de gestión basado en el orden público, la recuperación de inmuebles tomados y la lucha contra el narcotráfico.",
+            "frase_fuerte": "En la Ciudad la propiedad privada se respeta y se defiende."
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Salud pública",
+                "Tecnología",
+                "Gestión provincial"
+            ],
+            "postura_politica": "Foco en la modernización de la infraestructura sanitaria y la autosuficiencia provincial en insumos esenciales.",
+            "frase_fuerte": "Río Negro tiene rumbo y tiene futuro."
+        }
+    ]
+}

@@ -1,0 +1,76 @@
+{
+    "clima_general": "SILENCIO",
+    "resumen_ejecutivo": "Jornada de bajo perfil federal. Solo seis gobernadores publicaron tweets en el período de análisis. Weretilneck celebró la inversión de Argentina LNG, Llaryora anunció medidas impositivas provinciales, y el resto se refugió en agenda local o simbólica. Sin conflictos directos con Nación.",
+    "analisis_profundo": "Acto 1 — El Conflicto Central: La jornada no presenta un conflicto central dominante. La ausencia de menciones a la coparticipación, la deuda o los recortes nacionales sugiere una tregua tácita o un repliegue estratégico de los gobernadores. La única señal de agenda federal es el tuit de Weretilneck sobre Argentina LNG, que alinea a Río Negro con el discurso de inversiones del Gobierno nacional.\n\nActo 2 — Los Alineamientos: Weretilneck se posiciona como aliado de la Casa Rosada en materia energética, mientras que Llaryora refuerza su perfil de gestor autónomo, evitando confrontar. Macri (CABA) se enfoca en la interna del PRO, sin roce con Nación. Zdero se ocupa de un caso de bullying, y Quintela e Insfran apelan a lo simbólico.\n\nActo 3 — La Micro-política: En Chaco, Zdero busca capitalizar un caso sensible con promesas de justicia. Llaryora muestra gestión económica local. La Rioja y Formosa se refugian en la agenda cultural y de enlace sin contenido, evidenciando un repliegue hacia lo protocolar.\n\nActo 4 — Saldo Presidencial: El saldo para el Gobierno nacional es neutro. No hay embestidas ni apoyos explícitos de peso. La ausencia de los gobernadores peronistas en el timeline es llamativa y podría interpretarse como un silencio calculado ante un día sin tensión.",
+    "temas_calientes": [
+        {
+            "tema": "Argentina LNG y la nueva frontera energética",
+            "gobernadores_involucrados": [
+                "@Weretilneck"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@Weretilneck",
+        "texto": "Gracias @majulluis, @lanacionmas. Río Negro tiene rumbo y tiene futuro. #ArgentinaGNL🇦🇷 https://t.co/lsoJNOwsJb",
+        "por_que_es_clave": "Es la primera reacción de un gobernador tras la firma de la inversión de Argentina LNG, un hito que posiciona a Río Negro como actor central en la política energética nacional.",
+        "pregunta_openarg": "¿Podrá Río Negro transformar el boom del gas en desarrollo local sostenible o repetirá la historia de enclaves extractivos?"
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@jorgemacri (CABA)",
+            "temas_mencionados": [
+                "Homenaje a Mauricio Macri",
+                "Historia política del PRO"
+            ],
+            "postura_politica": "Reivindicación del legado de Macri y posicionamiento dentro del PRO. El tuit refuerza su liderazgo en el espacio, pero no tiene impacto federal directo.",
+            "frase_fuerte": "Mauricio se animó a dar esas batallas y marcó un rumbo que hoy seguimos recorriendo."
+        },
+        {
+            "gobernador": "@LeandroZdero (Chaco)",
+            "temas_mencionados": [
+                "Bullying",
+                "Justicia",
+                "Muerte de Denisse"
+            ],
+            "postura_politica": "Muestra gestión y empatía ante un caso sensible, buscando capitalizar políticamente. Sin embargo, es un tema local sin proyección federal.",
+            "frase_fuerte": "No hay dolor más grande que el de una madre que pierde a su hija."
+        },
+        {
+            "gobernador": "@MartinLlaryora (Córdoba)",
+            "temas_mencionados": [
+                "Medidas económicas provinciales",
+                "Alivio impositivo",
+                "Reunión con intendente"
+            ],
+            "postura_politica": "Se presenta como gestor sensato en contraste con la crisis nacional, reforzando su perfil de gobernador que actúa sin esperar a Nación.",
+            "frase_fuerte": "Gobernar es tener sentido común y tomar decisiones que acompañen a quienes trabajan."
+        },
+        {
+            "gobernador": "@gildoinsfran (Formosa)",
+            "temas_mencionados": [
+                "Enlace sin contenido"
+            ],
+            "postura_politica": "Agenda local sin impacto federal. El tuit es solo un enlace, probablemente a una foto o video, sin posicionamiento político.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@QuintelaRicardo (La Rioja)",
+            "temas_mencionados": [
+                "Cultura e identidad"
+            ],
+            "postura_politica": "Reivindicación de la identidad riojana, pero sin confrontación. Es un tuit protocolar sin contenido federal.",
+            "frase_fuerte": "La cultura y la identidad de La Rioja se construyen también preservando nuestra historia."
+        },
+        {
+            "gobernador": "@Weretilneck (Río Negro)",
+            "temas_mencionados": [
+                "Argentina LNG",
+                "Inversión energética",
+                "Futuro provincial"
+            ],
+            "postura_politica": "Celebra el proyecto Argentina LNG y se alinea con el Gobierno nacional en un tema estratégico. Posiciona a Río Negro como actor clave en la política energética.",
+            "frase_fuerte": "Río Negro tiene rumbo y tiene futuro. #ArgentinaGNL"
+        }
+    ]
+}
