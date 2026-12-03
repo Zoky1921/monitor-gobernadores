@@ -1,0 +1,180 @@
+{
+    "clima_general": "NEGOCIACION",
+    "resumen_ejecutivo": "La jornada estuvo marcada por la ofensiva de Axel Kicillof contra el modelo económico de Milei desde Santa Fe, mientras gobernadores de provincias productivas como San Juan y Neuquén promocionan inversiones en minería y energía. La mayoría de los mandatarios se refugió en la gestión local, evitando posicionamientos nacionales.",
+    "analisis_profundo": "Acto 1 — El Conflicto Central: La jornada tuvo como eje la avanzada de Axel Kicillof en territorio santafesino, donde combinó la crítica al modelo de ajuste con la construcción de una alternativa política. Su denuncia de una 'catástrofe económica' bajo la gestión Milei no es solo un diagnóstico, sino una declaración de candidatura. El gobernador bonaerense busca capitalizar el descontento social y la asfixia fiscal de las provincias para posicionarse como el líder de la oposición, mientras tiende puentes con el peronismo federal y sectores sindicales e industriales.\n\nActo 2 — Los Alineamientos: En el otro extremo, gobernadores como Marcelo Orrego (San Juan) y Rolando Figueroa (Neuquén) refuerzan su alianza con la Casa Rosada a través de la promoción de inversiones en minería e hidrocarburos. Orrego celebró la inversión de Vicuña por US$ 8.700 millones, mientras Figueroa detalla su plan de obras y la expansión energética. Son los socios estratégicos del modelo RIGI, que ven en el desarrollo de Vaca Muerta y el cobre una oportunidad para sus provincias, aunque el costo político sea alinearse con un gobierno que ajusta.\n\nActo 3 — La Micro-política: La mayoría de los gobernadores optó por el repliegue territorial. Desde Río Negro, Alberto Weretilneck inauguró obras viales y de vivienda, mientras que Hugo Passalacqua en Misiones recibió a una comunidad musulmana y celebró la entrega de hogares. En Formosa, Gildo Insfrán se limitó a efemérides. Este silencio sobre la macroeconomía es una estrategia de supervivencia: evitar el desgaste de confrontar con Nación o de defender un ajuste impopular.\n\nActo 4 — Saldo Presidencial: Para Javier Milei, el balance es mixto. Por un lado, consolida el apoyo de las provincias mineras y energéticas, que ven en su gestión un marco favorable para las inversiones. Por otro, la ofensiva de Kicillof anticipa una campaña electoral centrada en el costo social del ajuste. La pregunta que queda flotando es si los gobernadores periféricos, hoy en silencio, se sumarán al coro opositor cuando la coparticipación siga cayendo.",
+    "temas_calientes": [
+        {
+            "tema": "Crítica al modelo económico nacional",
+            "gobernadores_involucrados": [
+                "@Kicillofok"
+            ]
+        },
+        {
+            "tema": "Inversiones en minería y energía (RIGI)",
+            "gobernadores_involucrados": [
+                "@DrMarceloOrrego",
+                "@Rolo_Figueroa"
+            ]
+        },
+        {
+            "tema": "Gestión de obras públicas provinciales",
+            "gobernadores_involucrados": [
+                "@Weretilneck",
+                "@NachoTorresCH",
+                "@MartinLlaryora",
+                "@Rolo_Figueroa",
+                "@QuintelaRicardo",
+                "@OsvaldoJaldo"
+            ]
+        },
+        {
+            "tema": "Efemérides y fechas simbólicas",
+            "gobernadores_involucrados": [
+                "@gildoinsfran",
+                "@claudiojpoggi"
+            ]
+        },
+        {
+            "tema": "Reformas institucionales (Ficha Limpia)",
+            "gobernadores_involucrados": [
+                "@frigeriorogelio"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@Kicillofok",
+        "texto": "A pesar de las promesas, Milei está generando una catástrofe económica que solo puede revertirse cambiando el modelo de primarización por una verdadera política industrial que defienda el interés nacional. Ese es el camino que vinimos a construir en la Unión Industrial de Santa Fe.",
+        "por_que_es_clave": "Kicillof utiliza su gira por Santa Fe para articular un relato opositor sólido, vinculando la crisis económica con la falta de federalismo y la desindustrialización. El mensaje apunta a consolidar su liderazgo en el peronismo y a marcar el terreno de cara a 2027, presentándose como la alternativa al ajuste de Milei.",
+        "pregunta_openarg": "¿Puede el gobernador bonaerense capitalizar el descontento con Milei para construir una alternativa electoral en 2027 sin el respaldo explícito de los gobernadores periféricos?"
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Kicillofok (Buenos Aires)",
+            "temas_mencionados": [
+                "crítica al gobierno nacional",
+                "federalismo",
+                "movilización política",
+                "industria"
+            ],
+            "postura_politica": "Oposición frontal a Milei. Construcción de una alternativa política desde el peronismo, con énfasis en la defensa de la industria y el federalismo. Busca posicionarse como líder opositor de cara a 2027.",
+            "frase_fuerte": "Milei está generando una catástrofe económica"
+        },
+        {
+            "gobernador": "@NachoTorresCH (Chubut)",
+            "temas_mencionados": [
+                "vivienda",
+                "gestión provincial"
+            ],
+            "postura_politica": "Agenda local sin impacto federal. Entrega de viviendas en Cerro Hermitte, mostrando gestión territorial sin mencionar a Nación.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@MartinLlaryora (Córdoba)",
+            "temas_mencionados": [
+                "emprendedurismo",
+                "gestión provincial",
+                "desarrollo económico"
+            ],
+            "postura_politica": "Gestión local con enfoque en el desarrollo productivo. Evita confrontar con Nación y se centra en políticas de apoyo a emprendedores.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@frigeriorogelio (Entre Ríos)",
+            "temas_mencionados": [
+                "transparencia",
+                "reforma política",
+                "Ficha Limpia"
+            ],
+            "postura_politica": "Impulso a reformas institucionales como la Ley de Ficha Limpia, alineándose con la agenda de transparencia que pregona el gobierno nacional, pero sin mencionarlo explícitamente.",
+            "frase_fuerte": "FICHA LIMPIA YA ES LEY EN ENTRE RÍOS"
+        },
+        {
+            "gobernador": "@gildoinsfran (Formosa)",
+            "temas_mencionados": [
+                "efemérides",
+                "reconocimiento"
+            ],
+            "postura_politica": "Agenda protocolar aislada. Se limita a saludar en días conmemorativos sin posicionamiento político.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@QuintelaRicardo (La Rioja)",
+            "temas_mencionados": [
+                "gestión local",
+                "regularización de tierras"
+            ],
+            "postura_politica": "Gestión local sin impacto federal. Acompañamiento al Consejo de abogados en procesos de regularización.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@passalacquaok (Misiones)",
+            "temas_mencionados": [
+                "diálogo interreligioso",
+                "gestión provincial",
+                "vivienda"
+            ],
+            "postura_politica": "Apertura y gestión. Recibe a comunidad musulmana y promociona obras de vivienda. Evita temas nacionales y se enfoca en la cohesión social local.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@Rolo_Figueroa (Neuquén)",
+            "temas_mencionados": [
+                "inversiones",
+                "energía",
+                "gestión provincial",
+                "plan de obras"
+            ],
+            "postura_politica": "Alineamiento con el modelo de desarrollo energético. Promueve inversiones en Vaca Muerta y obras de infraestructura, mostrando una provincia pujante y en sintonía con las políticas de Nación en materia energética.",
+            "frase_fuerte": "VAMOS A PROFUNDIZAR EL PLAN DE OBRAS"
+        },
+        {
+            "gobernador": "@Weretilneck (Río Negro)",
+            "temas_mencionados": [
+                "infraestructura",
+                "vivienda",
+                "salud",
+                "gestión provincial"
+            ],
+            "postura_politica": "Gestión provincial intensa. Inaugura obras viales, sortea terrenos y refuerza la salud pública. Sin mención a Nación, busca mostrar capacidad de gestión propia.",
+            "frase_fuerte": "Río Negro tiene rumbo, Río Negro tiene futuro."
+        },
+        {
+            "gobernador": "@DrMarceloOrrego (San Juan)",
+            "temas_mencionados": [
+                "minería",
+                "inversiones",
+                "desarrollo productivo"
+            ],
+            "postura_politica": "Fuerte promoción de inversiones mineras. Celebra la aprobación de US$ 8.700 millones de Vicuña, alineándose con la estrategia nacional de atracción de capitales para el sector.",
+            "frase_fuerte": "Estamos construyendo el futuro de San Juan"
+        },
+        {
+            "gobernador": "@claudiojpoggi (San Luis)",
+            "temas_mencionados": [
+                "efeméride",
+                "inclusión"
+            ],
+            "postura_politica": "Agenda protocolar aislada. Se limita a conmemorar el Día de las Personas con Discapacidad sin posicionamiento político.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@EliasSuarezSDE (Santiago del Estero)",
+            "temas_mencionados": [
+                "deporte",
+                "turismo",
+                "eventos"
+            ],
+            "postura_politica": "Promoción de la provincia como sede de eventos. La final de la Copa Argentina es una vidriera para el turismo y la economía local, sin connotaciones políticas nacionales.",
+            "frase_fuerte": "Santiago del Estero, tierra de pasiones."
+        },
+        {
+            "gobernador": "@OsvaldoJaldo (Tucumán)",
+            "temas_mencionados": [
+                "gestión legislativa",
+                "agenda institucional"
+            ],
+            "postura_politica": "Gestión local sin impacto federal. Reunión con legislador para coordinar agenda, mostrando actividad institucional rutinaria.",
+            "frase_fuerte": null
+        }
+    ]
+}

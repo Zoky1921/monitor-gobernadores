@@ -1,0 +1,123 @@
+{
+    "clima_general": "ESTABLE",
+    "resumen_ejecutivo": "Los gobernadores provinciales concentraron su agenda de hoy en la gestión local, la firma de convenios de cooperación institucional y la inauguración de obras de infraestructura pública, infraestructura vial y servicios básicos. Destacan las actividades vinculadas al desarrollo productivo regional, el fortalecimiento de la salud pública con la incorporación de equipamiento médico y la entrega de viviendas sociales en distintos puntos del país. En paralelo, varios mandatarios remarcaron la importancia de sostener el diálogo institucional y las autonomías provinciales frente al contexto económico nacional.",
+    "analisis_profundo": "La jornada del 3 de diciembre de 2026 muestra a los mandatarios provinciales volcados de lleno a la gestión territorial y la inauguración de obras concretas, priorizando respuestas a demandas históricas en materia habitacional, vial y sanitaria. En las provincias del norte y la Patagonia se observa un fuerte énfasis en la conectividad, la infraestructura energética y el desarrollo productivo vinculado a la minería y los hidrocarburos. Asimismo, varios gobernadores destacaron la importancia de articular políticas públicas locales para mitigar los efectos del escenario macroeconómico actual, consolidando un perfil de gestión enfocado en la cercanía con la ciudadanía y la defensa de los recursos regionales. La agenda federal transcurre en un clima de cooperación interjurisdiccional y priorización de la obra pública con recursos propios y nacionales.",
+    "temas_calientes": [
+        {
+            "tema": "Inauguración y mejora de infraestructura vial y urbana",
+            "gobernadores_involucrados": [
+                "@Weretilneck",
+                "@maxipullaro"
+            ]
+        },
+        {
+            "tema": "Fortalecimiento de la salud pública y equipamiento sanitario",
+            "gobernadores_involucrados": [
+                "@QuintelaRicardo",
+                "@Weretilneck",
+                "@maxipullaro"
+            ]
+        },
+        {
+            "tema": "Entrega de viviendas sociales y soluciones habitacionales",
+            "gobernadores_involucrados": [
+                "@NachoTorresCH",
+                "@Weretilneck"
+            ]
+        },
+        {
+            "tema": "Desarrollo productivo y federalismo fiscal",
+            "gobernadores_involucrados": [
+                "@MartinLlaryora",
+                "@ZiliottoSergio"
+            ]
+        },
+        {
+            "tema": "Políticas de inclusión y atención a personas con discapacidad",
+            "gobernadores_involucrados": [
+                "@gildoinsfran",
+                "@claudiojpoggi",
+                "@Weretilneck"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@Weretilneck",
+        "texto": "LA RECUPERACIÓN DE LA RUTA 151 YA ESTÁ EN MARCHA. Comenzamos a recuperar 41 kilómetros de la Ruta Nacional 151, entre Medanito y el límite con La Pampa, con una inversión superior a los $3.945 millones y un plazo de obra de 90 días.",
+        "por_que_es_clave": "Muestra la asunción de responsabilidades viales nacionales por parte de las provincias para garantizar la seguridad y el desarrollo productivo.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@gildoinsfran",
+            "temas_mencionados": [
+                "Salud",
+                "Discapacidad",
+                "Formosa"
+            ],
+            "postura_politica": "Enfatiza el rol de un Estado presente y conmemora fechas clave para la salud pública y la inclusión social.",
+            "frase_fuerte": "En Formosa sostenemos la importancia de un Estado presente, con políticas que promueven la igualdad de oportunidades, la participación y el bienestar de las personas con discapacidad y sus familias."
+        },
+        {
+            "gobernador": "@MartinLlaryora",
+            "temas_mencionados": [
+                "Emprendedores",
+                "Córdoba",
+                "Economía"
+            ],
+            "postura_politica": "Promueve el apoyo al ecosistema emprendedor y la articulación público-privada como motor de la economía provincial.",
+            "frase_fuerte": "En Córdoba estamos convencidos de que gobernar es generar trabajo, y los emprendedores son nuestros socios naturales en esa tarea."
+        },
+        {
+            "gobernador": "@QuintelaRicardo",
+            "temas_mencionados": [
+                "Vivienda",
+                "La Rioja",
+                "Infraestructura"
+            ],
+            "postura_politica": "Destaca la regularización de tierras y el apoyo a jóvenes profesionales para el acceso a la vivienda propia.",
+            "frase_fuerte": "Acompañamos al Consejo de abogados en un proceso para regularizar la situación de sus terrenos y, en el futuro, acompañar a jóvenes profesionales que quieran construir su primera vivienda."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa",
+            "temas_mencionados": [
+                "Emprendimientos",
+                "Neuquén",
+                "Empleo"
+            ],
+            "postura_politica": "Incentiva el desarrollo local mediante aportes no reintegrables y capacitación para emprendedores neuquinos.",
+            "frase_fuerte": "Así transformamos el esfuerzo de cada emprendedor en trabajo genuino y desarrollo para nuestras comunidades."
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Infraestructura vial",
+                "Viedma",
+                "Río Negro"
+            ],
+            "postura_politica": "Reafirma el plan de obras provinciales en rutas y la ampliación del acceso al suelo urbano y habitacional.",
+            "frase_fuerte": "Río Negro tiene rumbo, Río Negro tiene futuro."
+        },
+        {
+            "gobernador": "@claudiojpoggi",
+            "temas_mencionados": [
+                "Discapacidad",
+                "San Luis",
+                "Inclusión"
+            ],
+            "postura_politica": "Reafirma el compromiso institucional y social con la plena inclusión de las personas con discapacidad.",
+            "frase_fuerte": "El Día Internacional de las Personas con Discapacidad debe reforzar nuestro compromiso cotidiano para que, cada acción y paso que damos... podamos incluir a quienes nos recuerdan nuestra propia humanidad."
+        },
+        {
+            "gobernador": "@OsvaldoJaldo",
+            "temas_mencionados": [
+                "Agenda institucional",
+                "Tucumán",
+                "Infraestructura"
+            ],
+            "postura_politica": "Coordina la agenda legislativa y prioriza la continuidad de inversiones estratégicas para la conectividad provincial.",
+            "frase_fuerte": "Seguimos trabajando de manera articulada, con diálogo y responsabilidad, para consolidar el desarrollo de nuestra provincia."
+        }
+    ]
+}
