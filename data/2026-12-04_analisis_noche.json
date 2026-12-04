@@ -1,0 +1,269 @@
+{
+    "clima_general": "ESTABLE",
+    "resumen_ejecutivo": "Los gobernadores provinciales concentraron su agenda de la jornada en la gestión local, la firma de convenios de infraestructura con la Nación y el impulso a sectores productivos estratégicos como la minería y la energía. Destacaron anuncios de alivio fiscal, obras viales y entrega de viviendas, priorizando la articulación institucional y la respuesta a demandas regionales.",
+    "analisis_profundo": "La jornada del 4 de diciembre de 2026 estuvo marcada por una intensa actividad de gestión y administración provincial, donde los mandatarios provinciales priorizaron la inauguración de obras públicas, la entrega de soluciones habitacionales y la firma de convenios estratégicos con el Gobierno nacional y organismos multilaterales. Se observa un denominador común en la agenda federal: la búsqueda de previsibilidad económica mediante la reactivación de obras paralizadas y la atracción de inversiones privadas, especialmente en materia energética, minera y de infraestructura vial. Mientras algunos distritos consolidan esquemas de alivio fiscal para amortiguar el impacto del contexto macroeconómico, otros profundizan la articulación con carteras nacionales para destrabar financiamiento en rutas y servicios esenciales. La coordinación institucional y el pragmatismo en la gestión se consolidaron como las principales herramientas de los gobernadores para sostener la presencia del Estado en sus territorios.",
+    "temas_calientes": [
+        {
+            "tema": "Inversión en infraestructura vial y conectividad",
+            "gobernadores_involucrados": [
+                "@Rolo_Figueroa",
+                "@Weretilneck",
+                "@OsvaldoJaldo",
+                "@EliasSuarezSDE",
+                "@MartinLlaryora"
+            ]
+        },
+        {
+            "tema": "Desarrollo energético, minero y rondas RIGI",
+            "gobernadores_involucrados": [
+                "@alfredocornejo",
+                "@carlossadirjuy",
+                "@gustavomelella",
+                "@Rolo_Figueroa"
+            ]
+        },
+        {
+            "tema": "Alivio fiscal y políticas tributarias provinciales",
+            "gobernadores_involucrados": [
+                "@jorgemacri",
+                "@MartinLlaryora",
+                "@gustavomelella"
+            ]
+        },
+        {
+            "tema": "Programas habitacionales y entrega de viviendas",
+            "gobernadores_involucrados": [
+                "@ZiliottoSergio",
+                "@Weretilneck",
+                "@NachoTorresCH",
+                "@alfredocornejo"
+            ]
+        },
+        {
+            "tema": "Fortalecimiento de la seguridad y prevención del delito",
+            "gobernadores_involucrados": [
+                "@LeandroZdero",
+                "@NachoTorresCH",
+                "@MartinLlaryora",
+                "@frigeriorogelio"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@ZiliottoSergio (La Pampa)",
+        "texto": "Nu𝗲𝘃𝗼 𝗮𝗰𝘂𝗲𝗿𝗱𝗼 𝗰𝗼𝗻 𝗹𝗮 𝗔𝗡𝗦𝗘𝗦 𝗽𝗮𝗿𝗮 𝗿𝗲𝗰𝘂𝗽𝗲𝗿𝗮𝗿 𝗿𝗲𝗰𝘂𝗿𝘀𝗼𝘀 𝗱𝗲𝗹 𝗚𝗼𝗯𝗶𝗲𝗿𝗻𝗼 𝗣𝗿𝗼𝘃𝗶𝗻𝗰𝗶𝗮𝗹 𝘆 𝗱𝗲 𝗹𝗼𝘀 𝗠𝘂𝗻𝗶𝗰𝗶𝗽𝗶𝗼𝘀 𝗱𝗲 𝗟𝗮 𝗣𝗮𝗺𝗽𝗮.",
+        "por_que_es_clave": "Muestra la capacidad de negociación de la provincia con la Nación para destrabar fondos previsionales en un contexto de restricción fiscal.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@jorgemacri",
+            "temas_mencionados": [
+                "Alivio fiscal",
+                "Presupuesto 2027",
+                "Baja de impuestos"
+            ],
+            "postura_politica": "Enfatiza la reducción impositiva y la eficiencia en la gestión como pilares de la administración porteña, diferenciándose de otras jurisdicciones.",
+            "frase_fuerte": "EN ESTA CIUDAD SE BAJAN IMPUESTOS."
+        },
+        {
+            "gobernador": "@MartinLlaryora",
+            "temas_mencionados": [
+                "Baja de impuestos",
+                "Infraestructura",
+                "Servicio Penitenciario"
+            ],
+            "postura_politica": "Combina la reducción de la carga tributaria con una fuerte inversión en obra pública e inclusión social, apostando al diálogo institucional.",
+            "frase_fuerte": "En #Córdoba podemos pensar diferente y ser de distintos partidos políticos pero trabajar en conjunto para el bienestar de los cordobeses."
+        },
+        {
+            "gobernador": "@gustavovaldesok",
+            "temas_mencionados": [
+                "Empleo público",
+                "Sesiones extraordinarias"
+            ],
+            "postura_politica": "Saluda a los agentes estatales y destaca el inicio de la agenda legislativa extraordinaria para tratar leyes clave de modernización.",
+            "frase_fuerte": "A los empleados públicos de todas las áreas del Estado, ¡un fuerte abrazo en su día!"
+        },
+        {
+            "gobernador": "@frigeriorogelio",
+            "temas_mencionados": [
+                "Agencia de Desarrollo",
+                "Inversiones",
+                "Producción"
+            ],
+            "postura_politica": "Impulsa la creación de herramientas institucionales para potenciar la competitividad y atraer inversiones privadas al sector productivo.",
+            "frase_fuerte": "Queremos una Entre Ríos que compita, que atraiga inversiones y que exporte cada vez más."
+        },
+        {
+            "gobernador": "@carlossadirjuy",
+            "temas_mencionados": [
+                "Litio",
+                "Recursos hídricos",
+                "Educación"
+            ],
+            "postura_politica": "Consolida la agenda minera y la planificación estratégica del agua en articulación con organismos nacionales e internacionales.",
+            "frase_fuerte": "EN JUJUY SEGUIMOS TRABAJANDO POR EL DESARROLLO DEL LITIO"
+        },
+        {
+            "gobernador": "@ZiliottoSergio",
+            "temas_mencionados": [
+                "ANSES",
+                "Déficit previsional",
+                "Recursos provinciales"
+            ],
+            "postura_politica": "Reivindica la defensa de los intereses provinciales mediante acuerdos con la Nación para recuperar fondos previsionales adeudados.",
+            "frase_fuerte": "La coherencia y persistencia de nuestros reclamos y la receptividad del Jefe de Gabinete de Ministros nos permitió, una vez más, honrar nuestro compromiso con la defensa de La Pampa."
+        },
+        {
+            "gobernador": "@QuintelaRicardo",
+            "temas_mencionados": [
+                "Mutualismo",
+                "Economía social",
+                "Desarrollo regional"
+            ],
+            "postura_politica": "Destaca el rol de la solidaridad organizada y el sector mutualista frente al ajuste económico nacional.",
+            "frase_fuerte": "Frente a un modelo que predica el 'sálvese quien pueda' y ajusta sobre los argentinos y argentinas, las mutuales demuestran todos los días que la solidaridad organizada es motor de desarrollo en cada provincia."
+        },
+        {
+            "gobernador": "@alfredocornejo",
+            "temas_mencionados": [
+                "Federación Económica",
+                "Infraestructura",
+                "Regalías mineras"
+            ],
+            "postura_politica": "Propone destinar parte de las regalías petroleras y mineras al financiamiento de infraestructura productiva junto al sector privado.",
+            "frase_fuerte": "Vamos a impulsar un mecanismo que vincule directamente los recursos que generan estas actividades con nuevas inversiones enviando a la Legislatura un proyecto para destinar una parte de las regalías petroleras y mineras al financiamiento de infraestructura y reconversión productiva."
+        },
+        {
+            "gobernador": "@passalacquaok",
+            "temas_mencionados": [
+                "Obra pública",
+                "Rutas",
+                "Infraestructura"
+            ],
+            "postura_politica": "Enfatiza la reactivación de obras viales estratégicas y el equilibrio financiero para sostener el desarrollo local.",
+            "frase_fuerte": "Dimos un nuevo paso para concretar una obra muy importante para el norte de nuestra provincia: abrimos los sobres de la licitación para construir un nuevo puente sobre el arroyo Piray Miní y renovar integralmente 74 kilómetros de la Ruta Provincial 17."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa",
+            "temas_mencionados": [
+                "Empleo",
+                "Capacitación",
+                "Infraestructura deportiva"
+            ],
+            "postura_politica": "Apunta a la formación laboral vinculada a la demanda productiva local y prioriza el desarrollo de infraestructura social.",
+            "frase_fuerte": "Empleo primero para los neuquinos."
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Suelo Urbano",
+                "Viviendas",
+                "Rutas nacionales"
+            ],
+            "postura_politica": "Avanza con soluciones habitacionales y la asunción de obras viales nacionales con recursos provinciales para garantizar conectividad.",
+            "frase_fuerte": "Río Negro tiene rumbo, Río Negro tiene futuro"
+        },
+        {
+            "gobernador": "@GustavoSaenzOK",
+            "temas_mencionados": [
+                "BID",
+                "Infraestructura",
+                "Corredor Bioceánico"
+            ],
+            "postura_politica": "Gestiona financiamiento internacional para proyectos estratégicos de conectividad y integración regional.",
+            "frase_fuerte": "Seguimos trabajando para que el enorme potencial productivo de Salta se traduzca en más inversiones, más empleo y mejores oportunidades para nuestra gente."
+        },
+        {
+            "gobernador": "@DrMarceloOrrego",
+            "temas_mencionados": [
+                "Inversiones mineras",
+                "Desarrollo productivo"
+            ],
+            "postura_politica": "Destaca la llegada de grandes inversiones internacionales al sector minero como motor de empleo y desarrollo local.",
+            "frase_fuerte": "Vicuña aprobó una inversión de US$ 8.700 millones para la primera etapa de su proyecto integrado, con el desarrollo de Josemaría."
+        },
+        {
+            "gobernador": "@claudiojpoggi",
+            "temas_mencionados": [
+                "Educación",
+                "Recursos hídricos",
+                "Gas natural"
+            ],
+            "postura_politica": "Inaugura obras de infraestructura básica y educativa largamente postergadas, poniendo el foco en la atención del interior provincial.",
+            "frase_fuerte": "La EDUCACIÓN es prioridad en San Luis !!"
+        },
+        {
+            "gobernador": "@ClaudioVidalSer",
+            "temas_mencionados": [
+                "Recuperación de tierras",
+                "Producción",
+                "Infraestructura energética"
+            ],
+            "postura_politica": "Reorienta bienes recuperados de causas de corrupción hacia la producción local y el desarrollo económico.",
+            "frase_fuerte": "Lo que pertenece a los santacruceños tiene que volver al pueblo."
+        },
+        {
+            "gobernador": "@maxipullaro",
+            "temas_mencionados": [
+                "Infraestructura eléctrica",
+                "EPE",
+                "Inversión"
+            ],
+            "postura_politica": "Fortalece la flota y capacidad operativa de las empresas de servicios públicos provinciales mediante inversión directa.",
+            "frase_fuerte": "Tenemos el desafío de lograr una empresa más ágil y más eficiente, pero todo de darles un mejor servicio a los usuarios. Y la única forma de hacerlo es invirtiendo."
+        },
+        {
+            "gobernador": "@EliasSuarezSDE",
+            "temas_mencionados": [
+                "Autovía Ruta 9",
+                "Convenio nacional",
+                "Infraestructura vial"
+            ],
+            "postura_politica": "Coordina con la Nación la ejecución de obras viales estratégicas para potenciar la conectividad y el turismo.",
+            "frase_fuerte": "El Gobierno Nacional y Santiago del Estero confirmaron el avance de la obra en la autovía Ruta Nacional 9"
+        },
+        {
+            "gobernador": "@gustavomelella",
+            "temas_mencionados": [
+                "Salud infantil",
+                "Organizaciones sociales",
+                "Trabajo comunitario"
+            ],
+            "postura_politica": "Refuerza la articulación entre el Estado provincial y las organizaciones civiles para atender la salud y la nutrición.",
+            "frase_fuerte": "En estos tiempos tan difíciles, es fundamental fortalecer el trabajo conjunto entre el Estado y las organizaciones de nuestra comunidad."
+        },
+        {
+            "gobernador": "@OsvaldoJaldo",
+            "temas_mencionados": [
+                "Puente vehicular",
+                "Infraestructura rural",
+                "Recursos provinciales"
+            ],
+            "postura_politica": "Ejecuta obras con fondos propios para mejorar la conectividad productiva y responder a demandas históricas del interior tucumano.",
+            "frase_fuerte": "Administrar con responsabilidad los recursos públicos significa establecer prioridades y dar respuestas concretas a las necesidades de nuestra gente."
+        },
+        {
+            "gobernador": "@LeandroZdero",
+            "temas_mencionados": [
+                "Seguridad",
+                "Narcotráfico",
+                "Infraestructura"
+            ],
+            "postura_politica": "Transforma inmuebles vinculados al delito en dependencias policiales para reforzar la lucha contra el narcotráfico.",
+            "frase_fuerte": "De búnker narco a un comisaría. Seguimos firmes contra el narcotráfico."
+        },
+        {
+            "gobernador": "@NachoTorresCH",
+            "temas_mencionados": [
+                "Seguridad",
+                "Equipamiento policial",
+                "Infraestructura"
+            ],
+            "postura_politica": "Invierte en recursos y condiciones de trabajo para las fuerzas de seguridad provinciales, jerarquizando la tarea policial.",
+            "frase_fuerte": "CUIDAMOS A LOS QUE NOS CUIDAN"
+        }
+    ]
+}
