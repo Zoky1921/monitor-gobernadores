@@ -1,0 +1,265 @@
+{
+    "clima_general": "ESTABLE",
+    "resumen_ejecutivo": "Los gobernadores provinciales concentraron su agenda pública en la gestión local, la inauguración de infraestructura básica y el fortalecimiento de la producción regional. En paralelo, varios mandatarios destacaron la participación en rondas de negocios vinculadas a grandes inversiones y regímenes de incentivo, priorizando la articulación con el sector privado y la defensa del empleo local frente al escenario económico actual.",
+    "analisis_profundo": "La dinámica federal de la jornada muestra un fuerte anclaje en la administración territorial y la inauguración de obras públicas financiadas con recursos provinciales o mediante esquemas mixtos, evidenciando una estrategia de autonomía frente a la restricción de fondos nacionales. Gobernadores de distintas terminales políticas destacaron avances en materia de conectividad vial, provisión de servicios esenciales como gas y agua, y la entrega de viviendas. Asimismo, la participación activa en foros de inversión y rondas vinculadas a hidrocarburos, minería y energía refleja la intención de consolidar polos productivos regionales, buscando insertar a las PyMEs locales en las grandes cadenas de valor. En el plano institucional, se observó un denominador común en la reivindicación del rol del Estado como ordenador y garante de derechos básicos, especialmente en educación, salud y seguridad, contraponiendo la gestión local a las dificultades del contexto macroeconómico nacional.",
+    "temas_calientes": [
+        {
+            "tema": "Inversiones y desarrollo productivo regional",
+            "gobernadores_involucrados": [
+                "@MartinLlaryora",
+                "@Rolo_Figueroa",
+                "@alfredocornejo",
+                "@maxipullaro",
+                "@gustavomelella"
+            ]
+        },
+        {
+            "tema": "Infraestructura vial y habitacional",
+            "gobernadores_involucrados": [
+                "@Weretilneck",
+                "@LeandroZdero",
+                "@OsvaldoJaldo",
+                "@ZiliottoSergio",
+                "@NachoTorresCH"
+            ]
+        },
+        {
+            "tema": "Salud pública y equipamiento sanitario",
+            "gobernadores_involucrados": [
+                "@QuintelaRicardo",
+                "@Weretilneck",
+                "@maxipullaro",
+                "@claudiojpoggi"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@Rolo_Figueroa",
+        "texto": "MÁS CRÉDITOS Y ESCRITURAS PARA LAS FAMILIAS DE CENTENARIO\n\nAcompañamos a las familias de Centenario en el camino hacia la casa propia, con la entrega de créditos hipotecarios provinciales y escrituras que brindan seguridad jurídica sobre sus hogares.\n\nAdemás, anunciamos nuevas condiciones para los créditos hipotecarios del BPN, con una tasa más baja y financiamiento de hasta $200 millones, y ampliamos las herramientas de ADUS, con créditos no hipotecarios para construir, ampliar o mejorar viviendas y adquirir terrenos.\n\nHoy el Banco de la Provincia del Neuquén tiene la menor tasa del país. Pero decidimos bajarla aún más y extender el límite.\n\nSeguimos trabajando para garantizar el acceso a la vivienda y generar más oportunidades para las familias neuquinas.\n\n#NeuquénHabita",
+        "por_che_es_clave": "Refleja una política activa de financiamiento provincial para el acceso a la vivienda en un contexto nacional recesivo.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@jorgemacri",
+            "temas_mencionados": [
+                "Presupuesto 2027",
+                "Baja de impuestos",
+                "Educación y seguridad"
+            ],
+            "postura_politica": "Celebra la aprobación del Presupuesto 2027 en la Legislatura porteña, destacando la baja histórica de impuestos para la clase media y las PyMEs.",
+            "frase_fuerte": "El presupuesto 2027 es una declaración de principios y una demostración del Gobierno en el que creemos. Menos impuestos para la clase media que trabaja, se esfuerza y produce."
+        },
+        {
+            "gobernador": "@RaulJalil_ok",
+            "temas_mencionados": [
+                "Cultura",
+                "Reconocimientos internacionales"
+            ],
+            "postura_politica": "Difunde actividades culturales y reconocimientos a referentes artísticos nacionales vinculados a la identidad del país.",
+            "frase_fuerte": "Hay artistas que representan a su país. Y hay artistas que, además, ayudan a que su país se comprenda mejor a sí mismo y a que el mundo lo descubra."
+        },
+        {
+            "gobernador": "@LeandroZdero",
+            "temas_mencionados": [
+                "Infraestructura vial",
+                "Obras públicas"
+            ],
+            "postura_politica": "Enfatiza el avance de obras viales largamente postergadas en la provincia para mejorar la conectividad y el desarrollo local.",
+            "frase_fuerte": "Mañana es un día histórico para el Chaco, especialmente para Pampa Almirón. Después de tantos años de espera, mañana será una realidad la Ruta N°48 en el acceso a la localidad..."
+        },
+        {
+            "gobernador": "@NachoTorresCH",
+            "temas_mencionados": [
+                "Seguridad",
+                "Equipamiento policial"
+            ],
+            "postura_politica": "Prioriza la inversión en recursos y equipamiento para las fuerzas de seguridad provinciales, consolidando el respaldo al personal policial.",
+            "frase_fuerte": "Porque queremos que cada nuevo agente que ingresa a nuestra Policía sepa que tiene por delante una carrera con los recursos, las condiciones de trabajo y el respaldo necesarios..."
+        },
+        {
+            "gobernador": "@MartinLlaryora",
+            "temas_mencionados": [
+                "Discapacidad",
+                "Inclusión",
+                "Infraestructura vial"
+            ],
+            "postura_politica": "Destaca políticas de inclusión social en el Día Internacional de las Personas con Discapacidad y la inauguración de obras viales clave.",
+            "frase_fuerte": "La inclusión es una cuestión de derechos, dignidad e igualdad. No hay una sociedad verdaderamente justa si deja a alguien atrás."
+        },
+        {
+            "gobernador": "@gustavovaldesok",
+            "temas_mencionados": [
+                "Poder Legislativo",
+                "Sesiones extraordinarias"
+            ],
+            "postura_politica": "Informa sobre el inicio de sesiones extraordinarias en la Legislatura provincial para abordar leyes presupuestarias y de modernización.",
+            "frase_fuerte": "Se vienen semanas de intenso trabajo para que los correntinos cuenten con las leyes que necesitan y demandan."
+        },
+        {
+            "gobernador": "@frigeriorogelio",
+            "temas_mencionados": [
+                "Desarrollo productivo",
+                "Inversiones"
+            ],
+            "postura_politica": "Promueve la creación de herramientas institucionales para atraer inversiones y potenciar la capacidad exportadora de la provincia.",
+            "frase_fuerte": "Queremos una Entre Ríos que compita, que atraiga inversiones y que exporte cada vez más."
+        },
+        {
+            "gobernador": "@gildoinsfran",
+            "temas_mencionados": [
+                "Salud pública",
+                "Día del Médico",
+                "Discapacidad"
+            ],
+            "postura_politica": "Reivindica el rol de la salud pública y el Estado presente en la garantía de derechos e igualdad de oportunidades.",
+            "frase_fuerte": "Destaco especialmente a quienes, desde cada centro de salud y hospital de nuestra provincia, fortalecen a un sistema de salud pública, accesible y de calidad que nos enorgullece a todos."
+        },
+        {
+            "gobernador": "@carlossadirjuy",
+            "temas_mencionados": [
+                "Litio",
+                "Recursos hídricos"
+            ],
+            "postura_politica": "Mantiene el foco en el desarrollo minero estratégico, la planificación hídrica y la generación de oportunidades para los jóvenes.",
+            "frase_fuerte": "EN JUJUY SEGUIMOS TRABAJANDO POR EL DESARROLLO DEL LITIO"
+        },
+        {
+            "gobernador": "@ZiliottoSergio",
+            "temas_mencionados": [
+                "Vaca Muerta",
+                "Integración productiva",
+                "Promoción económica"
+            ],
+            "postura_politica": "Impulsa activamente la inserción de la economía provincial en la cadena de valor hidrocarburífera mediante incentivos fiscales y seguridad jurídica.",
+            "frase_fuerte": "𝗬𝗮 𝗿𝗶𝗴𝗲 𝗻𝘂𝗲𝘀𝘁𝗿𝗼 𝗣𝗹𝗮𝗻 𝗣𝗿𝗼𝘃𝗶𝗻𝗰𝗶𝗮𝗹 𝗱𝗲 𝗜𝗻𝘁𝗲𝗴𝗿𝗮𝗰𝗶𝗼́𝗻 𝗣𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝘃𝗮 𝗰𝗼𝗻 𝗩𝗮𝗰𝗮 𝗠𝘂𝗲𝗿𝘁𝗮."
+        },
+        {
+            "gobernador": "@QuintelaRicardo",
+            "temas_mencionados": [
+                "Cultura",
+                "Patrimonio"
+            ],
+            "postura_politica": "Destaca la importancia de preservar la historia y la identidad cultural como ejes de gestión comunitaria.",
+            "frase_fuerte": "¡Hay detalles que siempre son lindos!"
+        },
+        {
+            "gobernador": "@alfredocornejo",
+            "temas_mencionados": [
+                "Desarrollo productivo",
+                "Infraestructura",
+                "Minería y petróleo"
+            ],
+            "postura_politica": "Articula con el sector empresario para vincular las regalías mineras y petroleras al financiamiento de infraestructura y reconversión productiva.",
+            "frase_fuerte": "Tenemos muchos desafíos conjuntos para continuar consolidando un plan de desarrollo productivo que permita transformar el crecimiento de la minería y el petróleo en oportunidades para toda la economía mendocina."
+        },
+        {
+            "gobernador": "@passalacquaok",
+            "temas_mencionados": [
+                "Diálogo federal",
+                "Cultura"
+            ],
+            "postura_politica": "Mantiene encuentros con referentes políticos nacionales y promueve actividades culturales y turísticas de relevancia regional.",
+            "frase_fuerte": "Muy buena reunión con @SergioMassa en su visita a la provincia, pensando el país desde Misiones con mirada federal."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa",
+            "temas_mencionados": [
+                "Vivienda",
+                "Créditos hipotecarios",
+                "Infraestructura"
+            ],
+            "postura_politica": "Fortalece las herramientas provinciales de financiamiento para la vivienda y la obra pública municipal mediante una administración eficiente de recursos.",
+            "frase_fuerte": "Seguimos trabajando para garantizar el acceso a la vivienda y generar más oportunidades para las familias neuquinas."
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Infraestructura",
+                "Salud",
+                "Desarrollo energético"
+            ],
+            "postura_politica": "Posiciona a la provincia como futuro hub exportador de energía, reforzando la inversión en salud pública y rutas nacionales.",
+            "frase_fuerte": "Estamos en una etapa clave de la historia argentina. Una etapa en la que nuestra provincia se transforma en el nuevo Hub Exportador de Energía de América Latina."
+        },
+        {
+            "gobernador": "@GustavoSaenzOK",
+            "temas_mencionados": [
+                "Infraestructura ferroviaria",
+                "Federalismo"
+            ],
+            "postura_politica": "Reivindica la integración regional del Norte grande a través de la reactivación de ramales ferroviarios estratégicos.",
+            "frase_fuerte": "El federalismo no se declama, se demuestra con hechos."
+        },
+        {
+            "gobernador": "@DrMarceloOrrego",
+            "temas_mencionados": [
+                "Inversiones mineras",
+                "Desarrollo económico"
+            ],
+            "postura_politica": "Consolida las condiciones para la radicación de grandes inversiones mineras que impulsen el empleo y la producción local.",
+            "frase_fuerte": "Vicuña aprobó una inversión de US$ 8.700 millones para la primera etapa de su proyecto integrado, con el desarrollo de Josemaría."
+        },
+        {
+            "gobernador": "@claudiojpoggi",
+            "temas_mencionados": [
+                "Educación",
+                "Salud",
+                "Empleo público"
+            ],
+            "postura_politica": "Avanza en mejoras edilicias de centros de salud, planificación educativa y reconocimiento al personal de la administración pública.",
+            "frase_fuerte": "El Día Internacional de las Personas con Discapacidad debe reforzar nuestro compromiso cotidiano para que, cada acción y paso que damos... de incluir a quienes nos recuerdan nuestra propia humanidad..."
+        },
+        {
+            "gobernador": "@ClaudioVidalSer",
+            "temas_mencionados": [
+                "Recuperación de activos",
+                "Producción",
+                "Infraestructura"
+            ],
+            "postura_politica": "Cuestiona duramente a la gestión anterior y reorienta tierras y bienes recuperados de la corrupción hacia proyectos productivos provinciales.",
+            "frase_fuerte": "LO QUE LA CORRUPCIÓN LLEVE A SANTA CRUZ VUELVE A LOS SANTACRUCEÑOS."
+        },
+        {
+            "gobernador": "@maxipullaro",
+            "temas_mencionados": [
+                "Desarrollo humano",
+                "Inclusión social",
+                "Infraestructura eléctrica"
+            ],
+            "postura_politica": "Impulsa programas sociales de prevención y capacita la infraestructura logística y energética para potenciar el rol de la provincia como hub.",
+            "frase_fuerte": "Santa Fe va a ser socio estratégico de las grandes inversiones que llegan al país."
+        },
+        {
+            "gobernador": "@EliasSuarezSDE",
+            "temas_mencionados": [
+                "Eventos deportivos",
+                "Desarrollo turístico",
+                "Juventud"
+            ],
+            "postura_politica": "Destaca el impacto positivo de la realización de eventos deportivos masivos en la economía local y la apuesta a la formación de jóvenes.",
+            "frase_fuerte": "En nuestra provincia, el deporte es una política de Estado. Esa decisión nos posiciona en el contexto nacional e internacional..."
+        },
+        {
+            "gobernador": "@gustavomelella",
+            "temas_mencionados": [
+                "PyMEs",
+                "Reforma tributaria",
+                "Inversiones"
+            ],
+            "postura_politica": "Promueve medidas de alivio fiscal para comercios y pequeños contribuyentes, y defiende la diversificación productiva y industrial.",
+            "frase_fuerte": "Queremos un sistema tributario más justo, que acompañe a las pymes, fortalezca el comercio de cercanía y cuide el empleo."
+        },
+        {
+            "gobernador": "@OsvaldoJaldo",
+            "temas_mencionados": [
+                "Infraestructura vial",
+                "Obras públicas",
+                "Conectividad"
+            ],
+            "postura_politica": "Enfatiza la ejecución de obras viales e hídricas con recursos provinciales para mejorar la conectividad y la producción regional.",
+            "frase_fuerte": "Administrar con responsabilidad los recursos públicos significa establecer prioridades y dar respuestas concretas a las necesidades de nuestra gente."
+        }
+    ]
+}
