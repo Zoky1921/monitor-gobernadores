@@ -1,0 +1,143 @@
+{
+    "clima_general": "TENSION",
+    "resumen_ejecutivo": "La jornada expone la fractura entre el kirchnerismo duro de Kicillofok y el macrismo de Jorge Macri, mientras gobernadores periféricos se refugian en obras locales. Saenz enfrenta a Nación por pensiones, y Figueroa acelera la obra pública neuquina.",
+    "analisis_profundo": "Acto 1 — El Conflicto Central: La tensión dominante es la disputa simbólica entre el peronismo ortodoxo y el liberalismo de gestión. Kicillofok, con su homenaje a Hebe de Bonafini y su foto con Lula en Montevideo, rearma la épica de la unidad latinoamericana contra el ajuste de Milei. En las antípodas, Jorge Macri, con su batería de retuits sobre baja de impuestos, consolida el relato de la City: el Estado que se achica es el que libera a los emprendedores. La pregunta que sobrevuela es si esta polarización se traduce en una pulseada fiscal concreta o queda en gestos de tribuna.\n\nActo 2 — Los Alineamientos: Los socios estratégicos de Kicillofok son los gobernadores peronistas que no tuitearon hoy, pero su ausencia en el debate fiscal los convierte en aliados silenciosos. Macri, en cambio, se alinea con la Casa Rosada sin mencionarla, usando el Presupuesto porteño como vidriera de su gestión. Saenz se convierte en el paria del día: su reclamo directo al ministro Lugones por las pensiones lo coloca en una posición de ambigüedad calculada, criticando a Nación pero sin romper. Los demás gobernadores (Figueroa, Weretilneck, Poggi, Pullaro) optan por la gestión pura, evitando posicionarse sobre el eje central.\n\nActo 3 — La Micro-política: En las provincias periféricas, el silencio sobre la macroeconomía es ensordecedor. Leandro Zdero (Chaco) se limita a inaugurar una ruta; Claudio Poggi (San Luis) supervisa obras hídricas y educativas; Rolando Figueroa (Neuquén) despliega una batería de anuncios de viviendas y rutas, mostrando que la obra pública sigue siendo su principal capital político. Alberto Weretilneck (Río Negro) inaugura un centro de seguridad inteligente, marcando autonomía en seguridad. Maximiliano Pullaro (Santa Fe) cierra el día con una gira de obras en localidades pequeñas, reforzando su perfil de gestión territorial. Todos ellos eluden el debate ideológico, refugiándose en el cabotaje.\n\nActo 4 — Saldo Presidencial: Para la Casa Rosada, el balance es agridulce. Kicillofok le disputa el relato desde la izquierda, mientras que Macri le da oxígeno desde la derecha. Pero la verdadera señal de alarma es el reclamo de Saenz: un gobernador de perfil dialoguista que pone en duda la capacidad del Estado nacional para gestionar las pensiones. Si el malestar se contagia, el oficialismo podría perder el control de la agenda fiscal en el Senado. Por ahora, el silencio de los gobernadores periféricos es una tregua frágil, no una alianza.",
+    "temas_calientes": [
+        {
+            "tema": "Polarización ideológica entre kirchnerismo y macrismo",
+            "gobernadores_involucrados": [
+                "@Kicillofok",
+                "@jorgemacri"
+            ]
+        },
+        {
+            "tema": "Reclamo de gobernadores por pensiones y financiamiento nacional",
+            "gobernadores_involucrados": [
+                "@GustavoSaenzOK"
+            ]
+        },
+        {
+            "tema": "Obra pública como refugio político en provincias",
+            "gobernadores_involucrados": [
+                "@Rolo_Figueroa",
+                "@Weretilneck",
+                "@claudiojpoggi",
+                "@maxipullaro"
+            ]
+        },
+        {
+            "tema": "Homenajes y simbolismo peronista",
+            "gobernadores_involucrados": [
+                "@Kicillofok",
+                "@QuintelaRicardo"
+            ]
+        },
+        {
+            "tema": "Baja de impuestos en CABA como contraste con Nación",
+            "gobernadores_involucrados": [
+                "@jorgemacri"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@Kicillofok",
+        "texto": "Hoy cumpliría años Hebe. La recordamos y la extrañamos como todos los días. Está con nosotros en cada lucha que damos por construir una Patria más justa. Ese es su mayor legado, el de no bajar nunca los brazos. https://t.co/bCbAizT8Kb",
+        "por_que_es_clave": "Kicillofok reivindica la figura de Hebe de Bonafini, una de las referentes más radicales del kirchnerismo, en un momento en que el peronismo busca reagruparse frente al ajuste de Milei. El tuit no es un recuerdo: es una declaración de guerra simbólica contra el relato oficial.",
+        "pregunta_openarg": "¿Hasta qué punto la reivindicación de Hebe de Bonafini por parte de Kicillofok consolida su liderazgo en el peronismo duro o lo aísla de los sectores moderados?"
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Kicillofok (Buenos Aires)",
+            "temas_mencionados": [
+                "Hebe de Bonafini",
+                "Uruguay",
+                "Mercosur",
+                "Lula",
+                "Pepe Mujica",
+                "gestión provincial"
+            ],
+            "postura_politica": "Kicillofok teje una red de alianzas internacionales y reivindica el kirchnerismo más combativo. Su agenda en Montevideo y su homenaje a Hebe son un mensaje claro: él es el heredero de la resistencia al ajuste, por fuera del PJ tradicional.",
+            "frase_fuerte": "Está con nosotros en cada lucha que damos por construir una Patria más justa. Ese es su mayor legado, el de no bajar nunca los brazos."
+        },
+        {
+            "gobernador": "@jorgemacri (CABA)",
+            "temas_mencionados": [
+                "baja de impuestos",
+                "gestión PRO"
+            ],
+            "postura_politica": "Macri se limita a retuitear a sus funcionarios y a un medio, sin emitir una opinión propia. Es una jugada calculada: deja que otros canten las bondades de su gestión mientras él se mantiene por encima de la refriega diaria.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@LeandroZdero (Chaco)",
+            "temas_mencionados": [
+                "obra pública",
+                "ruta provincial"
+            ],
+            "postura_politica": "Agenda local sin impacto federal. Zdero inaugura una ruta y evita cualquier mención a la macroeconomía o a Nación. Es un repliegue estratégico en un contexto de ajuste.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@Rolo_Figueroa (Neuquén)",
+            "temas_mencionados": [
+                "viviendas",
+                "rutas",
+                "salud",
+                "educación",
+                "obra pública"
+            ],
+            "postura_politica": "Figueroa despliega una batería de anuncios de gestión, mostrando que Neuquén sigue invirtiendo pese al contexto. Es una demostración de autonomía y eficiencia, sin criticar a Nación pero marcando distancia.",
+            "frase_fuerte": "Queremos que esta gestión bata todos los récords de construcción de rutas."
+        },
+        {
+            "gobernador": "@Weretilneck (Río Negro)",
+            "temas_mencionados": [
+                "seguridad",
+                "obra pública",
+                "salud",
+                "viviendas"
+            ],
+            "postura_politica": "Weretilneck se enfoca en la seguridad y la infraestructura local, con un fuerte componente de 'Río Negro tiene rumbo'. Es una campaña de posicionamiento provincial, sin confrontación nacional.",
+            "frase_fuerte": "Río Negro tiene rumbo, Río Negro tiene futuro."
+        },
+        {
+            "gobernador": "@GustavoSaenzOK (Salta)",
+            "temas_mencionados": [
+                "pensiones no contributivas",
+                "reclamo a Nación"
+            ],
+            "postura_politica": "Saenz se planta frente al Gobierno nacional con un reclamo concreto y humanitario. Es un gesto de autonomía y defensa de los salteños, que lo posiciona como un gobernador que no se subordina.",
+            "frase_fuerte": "Solicité al ministro de Salud de la Nación, Mario Lugones, una prórroga extraordinaria de 60 días para que los beneficiarios de las Pensiones No Contributivas por Invalidez de Salta puedan presentar la documentación requerida."
+        },
+        {
+            "gobernador": "@claudiojpoggi (San Luis)",
+            "temas_mencionados": [
+                "obra pública",
+                "salud",
+                "educación",
+                "gas natural"
+            ],
+            "postura_politica": "Poggi recorre localidades inaugurando obras de infraestructura y servicios. Es la gestión de cercanía, sin roce nacional. Su postura es de eficiencia administrativa, alejada de la confrontación.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@maxipullaro (Santa Fe)",
+            "temas_mencionados": [
+                "obra pública",
+                "gestión local"
+            ],
+            "postura_politica": "Pullaro cierra el día con una recorrida por pueblos, terminando obras y escuchando a los vecinos. Es un perfil bajo, de gestión pura, que evita cualquier declaración de alto voltaje político.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@QuintelaRicardo (La Rioja)",
+            "temas_mencionados": [
+                "juventud universitaria",
+                "peronismo",
+                "militancia"
+            ],
+            "postura_politica": "Quintela se suma al homenaje a la militancia peronista y a la juventud universitaria. Es un refuerzo del relato kirchnerista, en sintonía con Kicillofok, pero sin la misma intensidad.",
+            "frase_fuerte": "Que las universidades se llenen de los hijos de los obreros: una consigna que nació hace muchos años y que hasta el día de hoy sigue viva."
+        }
+    ]
+}
