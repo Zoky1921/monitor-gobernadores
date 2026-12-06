@@ -1,0 +1,246 @@
+{
+    "clima_general": "MODERADO",
+    "resumen_ejecutivo": "Los gobernadores provinciales concentraron su agenda pública en la gestión local, la inauguración de infraestructura básica, obras viales y convenios de cooperación con el sector privado y organismos multilaterales como el CFI y FONPLATA. Destacan las intervenciones en materia de seguridad, provisión de servicios y la firma de acuerdos sanitarios y productivos para amortiguar el impacto del contexto económico nacional, priorizando el equilibrio fiscal y la ejecución de fondos propios en los distritos.",
+    "analisis_profundo": "La dinámica federal del día muestra a los mandatarios provinciales volcados de lleno a la administración de sus territorios, con un fuerte énfasis en la obra pública ejecutada mediante recursos propios o financiamiento internacional para suplir la retaceada asistencia nacional. Gobernadores como Maximiliano Pullaro (Santa Fe), Alberto Weretilneck (Río Negro), Osvaldo Jaldo (Tucumán), Rolo Figueroa (Neuquén) y Claudio Poggi (San Luis) priorizaron la inauguración de rutas, tramos viales, redes de gas y establecimientos educativos y sanitarios. En paralelo, mandatarios como Axel Kicillof (Buenos Aires), Sergio Ziliotto (La Pampa) y Ricardo Quintela (La Rioja) remarcaron la necesidad de sostener el rol del Estado frente a las políticas de ajuste nacional, destacando la firma de acuerdos previsionales y de financiamiento con la ANSES y organismos multilaterales. Por su parte, jefes subnacionales de perfil dialoguista como Alfredo Cornejo (Mendoza), Carlos Sadir (Jujuy), Gustavo Sáenz (Salta) y Marcelo Orrego (San Juan) centraron sus mensajes en la consolidación del RIGI, la minería del litio y el cobre, y la articulación con el sector privado para atraer inversiones internacionales. La jornada evidencia un federalismo de gestión donde las provincias buscan blindar sus economías locales y proyectar autonomía institucional de cara al próximo periodo.",
+    "temas_calientes": [
+        {
+            "tema": "Inversión en infraestructura vial y conectividad regional",
+            "gobernadores_involucrados": [
+                "@maxipullaro",
+                "@Weretilneck",
+                "@Rolo_Figueroa",
+                "@OsvaldoJaldo",
+                "@GustavoSaenzOK"
+            ]
+        },
+        {
+            "tema": "Desarrollo minero, energético y consolidación del RIGI",
+            "gobernadores_involucrados": [
+                "@Kicillofok",
+                "@alfredocornejo",
+                "@carlossadirjuy",
+                "@DrMarceloOrrego",
+                "@gustavomelella"
+            ]
+        },
+        {
+            "tema": "Obras de hábitat, entrega de viviendas y títulos de propiedad",
+            "gobernadores_involucrados": [
+                "@LeandroZdero",
+                "@NachoTorresCH",
+                "@ZiliottoSergio",
+                "@claudiojpoggi",
+                "@alfredocornejo"
+            ]
+        },
+        {
+            "tema": "Fortalecimiento de la salud pública y seguridad provincial",
+            "gobernadores_involucrados": [
+                "@Kicillofok",
+                "@NachoTorresCH",
+                "@Weretilneck",
+                "@OsvaldoJaldo",
+                "@MartinLlaryora"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@ZiliottoSergio (La Pampa)",
+        "texto": "𝗥𝗲𝗰𝗶𝗯𝗶𝗿𝗲𝗺𝗼𝘀 $ 𝟓𝟑.𝟎𝟎𝟎 𝗺𝗶𝗹𝗹𝗼𝗻𝗲𝘀 𝗲𝗻 𝗰𝗼𝗻𝗰𝗲𝗽𝘁𝗼 𝗱𝗲𝗹 𝗱𝗲́𝗳𝗶𝗰𝗶𝘁 𝗽𝗿𝗲𝘃𝗶𝘀𝗶𝗼𝗻𝗮𝗹 de las Cajas de Jubilaciones Provinciales, no transferidas al Estado Nacional, según surge de la determinación conjunta del déficit actualizado del periodo 2021 entre dicho organismo nacional y nuestro Instituto de Seguridad Social -ISS-.",
+        "por_que_es_clave": "Evidencia una negociación fiscal exitosa entre una provincia gobernada por la oposición y el Gobierno nacional para destrabar fondos previsionales adeudados.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Kicillofok",
+            "temas_mencionados": [
+                "Homenajes",
+                "Gestión local",
+                "Salud mental"
+            ],
+            "postura_politica": "Mantiene una agenda enfocada en la memoria institucional, el reconocimiento a figuras de la cultura y la gestión provincial en el territorio bonaerense.",
+            "frase_fuerte": "Hoy despedimos con mucha tristeza a Roberto Salvarezza."
+        },
+        {
+            "gobernador": "@LeandroZdero",
+            "temas_mencionados": [
+                "Seguridad",
+                "Infraestructura vial",
+                "Inauguraciones"
+            ],
+            "postura_politica": "Enfatiza el ordenamiento institucional mediante la habilitación de destacamentos policiales, comisarías y rutas provinciales largamente esperadas.",
+            "frase_fuerte": "Las familias y productores de Colonia Tacuarí ya cuentan con su destacamento policial a nuevo 👏🏼, dando respuesta a un pedido histórico de la zona, con nuevo equipamiento y móviles."
+        },
+        {
+            "gobernador": "@NachoTorresCH",
+            "temas_mencionados": [
+                "Infraestructura",
+                "Servicios públicos",
+                "Viviendas"
+            ],
+            "postura_politica": "Promueve la ejecución de obras básicas como redes de gas y planes de infraestructura habitacional para consolidar el desarrollo local.",
+            "frase_fuerte": "DESPUÉS DE AÑOS DE ESPERA, EL GAS LLEGA A 57 FAMILIAS DE GAIMAN"
+        },
+        {
+            "gobernador": "@MartinLlaryora",
+            "temas_mencionados": [
+                "Seguridad social",
+                "Transporte",
+                "Boleto penitenciario"
+            ],
+            "postura_politica": "Impulsa beneficios para sectores estratégicos y fuerzas provinciales mediante la creación de nuevas herramientas como el boleto penitenciario.",
+            "frase_fuerte": "Participé hoy en el campo de deportes de la Escuela de Cadetes “Comodoro Salustiano Pérez Estévez” del acto de Traspaso de Banderas y Jerarquización de Cadetes del Servicio Penitenciario de Córdoba."
+        },
+        {
+            "gobernador": "@gustavovaldesok",
+            "temas_mencionados": [
+                "Empleo público",
+                "Legislatura",
+                "Agenda institucional"
+            ],
+            "postura_politica": "Reconoce la labor de los agentes estatales y detalla el inicio del período de sesiones extraordinarias para debatir leyes clave.",
+            "frase_fuerte": "A los empleados públicos de todas las áreas del Estado, ¡un fuerte abrazo en su día!"
+        },
+        {
+            "gobernador": "@ZiliottoSergio",
+            "temas_mencionados": [
+                "Acuerdo ANSES",
+                "Déficit previsional",
+                "Recursos provinciales"
+            ],
+            "postura_politica": "Reclama y defiende los recursos de la provincia logrando un entendimiento financiero con la Nación para compensar el déficit previsional.",
+            "frase_fuerte": "𝗥𝗲𝗰𝗶𝗯𝗶𝗿𝗲𝗺𝗼𝘀 $ 𝟓𝟑.𝟎𝟎𝟎 𝗺𝗶𝗹𝗹𝗼𝗻𝗲𝘀 𝗲𝗻 𝗰𝗼𝗻𝗰𝗲𝗽𝘁𝗼 𝗱𝗲𝗹 𝗱𝗲́𝗳𝗶𝗰𝗶𝘁 𝗽𝗿𝗲𝘃𝗶𝘀𝗶𝗼𝗻𝗮𝗹 de las Cajas de Jubilaciones Provinciales"
+        },
+        {
+            "gobernador": "@QuintelaRicardo",
+            "temas_mencionados": [
+                "Educación superior",
+                "Juventud",
+                "Políticas sociales"
+            ],
+            "postura_politica": "Reafirma la centralidad de la universidad pública y el rol de la juventud organizada en la defensa de los derechos sociales.",
+            "frase_fuerte": "Que las universidades se llenen de los hijos de los obreros: una consigna que nació hace muchos años y que hasta el día de hoy sigue viva"
+        },
+        {
+            "gobernador": "@alfredocornejo",
+            "temas_mencionados": [
+                "Industria audiovisual",
+                "Inversión",
+                "Cultura"
+            ],
+            "postura_politica": "Apuesta a diversificar la economía provincial mediante incentivos fiscales a la industria audiovisual y el fortalecimiento del sector privado.",
+            "frase_fuerte": "Mendoza tiene talento, locaciones y capacidad para seguir desarrollando su industria audiovisual."
+        },
+        {
+            "gobernador": "@passalacquaok",
+            "temas_mencionados": [
+                "Infraestructura vial",
+                "Puentes",
+                "Inversión provincial"
+            ],
+            "postura_politica": "Resalta la ejecución de obras viales estratégicas con fondos y planificación propia para garantizar la conectividad regional.",
+            "frase_fuerte": "Dimos un nuevo paso para concretar una obra muy importante para el norte de nuestra provincia: abrimos los sobres de la licitación para construir un nuevo puente sobre el arroyo Piray Miní"
+        },
+        {
+            "gobernador": "@Rolo_Figueroa",
+            "temas_mencionados": [
+                "Infraestructura",
+                "Rutas",
+                "Vaca Muerta"
+            ],
+            "postura_politica": "Acelera un ambicioso plan de pavimentación y conectividad financiados con recursos provinciales y aportes de la industria hidrocarburífera.",
+            "frase_fuerte": "ESTAMOS ELIMINANDO INJUSTICIAS HISTÓRICAS"
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Áreas naturales",
+                "Turismo",
+                "Infraestructura municipal"
+            ],
+            "postura_politica": "Combina políticas de preservación ambiental con la ejecución de obras urbanas y deportivas financiadas mediante acuerdos petroleros.",
+            "frase_fuerte": "PROTEGER NUESTRO MAR ES CUIDAR NUESTRO FUTURO"
+        },
+        {
+            "gobernador": "@GustavoSaenzOK",
+            "temas_mencionados": [
+                "Infraestructura vial",
+                "Autopistas",
+                "Recursos provinciales"
+            ],
+            "postura_politica": "Supervisa personalmente obras viales de gran envergadura ejecutadas con presupuesto provincial para potenciar la producción y el turismo.",
+            "frase_fuerte": "La Autopista del Valle de Lerma avanza a paso firme. Su primer tramo está próximo a finalizar y el canal colector pluvial ya está operativo"
+        },
+        {
+            "gobernador": "@DrMarceloOrrego",
+            "temas_mencionados": [
+                "Inversión minera",
+                "Proyectos energéticos",
+                "Desarrollo"
+            ],
+            "postura_politica": "Destaca la llegada de inversiones milmillonarias en minería como motor principal de la transformación económica de la provincia.",
+            "frase_fuerte": "Vicuña aprobó una inversión de US$ 8.700 millones para la primera etapa de su proyecto integrado, con el desarrollo de Josemaría."
+        },
+        {
+            "gobernador": "@claudiojpoggi",
+            "temas_mencionados": [
+                "Viviendas",
+                "Escrituración",
+                "Seguridad jurídica"
+            ],
+            "postura_politica": "Prioriza la entrega de viviendas sociales y la regularización dominial como ejes centrales de su política habitacional y de gestión.",
+            "frase_fuerte": "El Programa ESCRITURA TU CASA llegó al Trapiche."
+        },
+        {
+            "gobernador": "@ClaudioVidalSer",
+            "temas_mencionados": [
+                "Energía",
+                "Producción",
+                "Hidrocarburos"
+            ],
+            "postura_politica": "Fomenta la reactivación de cuencas petroleras y la reconversión productiva articulada con el sistema educativo y gremial.",
+            "frase_fuerte": "EL FUTURO PETROLERO DE SANTA CRUZ SE CONSTRUYE CON DECISIÓN POLÍTICA"
+        },
+        {
+            "gobernador": "@maxipullaro",
+            "temas_mencionados": [
+                "Servicios públicos",
+                "Energía",
+                "Equipamiento"
+            ],
+            "postura_politica": "Invierte en la modernización de la Empresa Provincial de la Energía (EPE) mediante la incorporación de flota y vehículos operativos.",
+            "frase_fuerte": "En #SantaFe entregamos 32 de los 170 vehículos nuevos que estamos incorporando a la EPE en toda la provincia."
+        },
+        {
+            "gobernador": "@EliasSuarezSDE",
+            "temas_mencionados": [
+                "Infraestructura vial",
+                "Ruta Nacional 9",
+                "Acuerdos nacionales"
+            ],
+            "postura_politica": "Gestiona y consolida convenios de coparticipación de obras viales con el Gobierno nacional para mejorar la conectividad de la región.",
+            "frase_fuerte": "El Gobierno Nacional y Santiago del Estero confirmaron el avance de la obra en la autovía Ruta Nacional 9 🛣️"
+        },
+        {
+            "gobernador": "@gustavomelella",
+            "temas_mencionados": [
+                "Soberanía",
+                "Puertos",
+                "Autonomía provincial"
+            ],
+            "postura_politica": "Reclama firmemente la restitución de la administración del Puerto de Ushuaia a la provincia en defensa de los puestos de trabajo y los recursos fueguinos.",
+            "frase_fuerte": "Celebro que hoy, después de más de diez meses, dos trabajadoras hayan podido ingresar nuevamente al Puerto de Ushuaia."
+        },
+        {
+            "gobernador": "@OsvaldoJaldo",
+            "temas_mencionados": [
+                "Congreso partidario",
+                "Unidad política",
+                "Infraestructura"
+            ],
+            "postura_politica": "Consolida la estructura del Partido Justicialista local y ratifica alianzas electorales con vistas al calendario 2027.",
+            "frase_fuerte": "De los 100 congresales, 96 estuvieron presentes y ratificaron todos los puntos que había decidido el Consejo Provincial"
+        }
+    ]
+}
