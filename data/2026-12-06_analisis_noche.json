@@ -1,0 +1,109 @@
+{
+    "clima_general": "DINÁMICO",
+    "resumen_ejecutivo": "Los gobernadores provinciales concentran sus agendas en la gestión local, la inauguración de infraestructura vial y sanitaria, y acuerdos estratégicos con la Nación. En paralelo, mandatarios como Axel Kicillof (Buenos Aires) y Osvaldo Jaldo (Tucumán) articulan reuniones partidarias y del peronismo de cara al 2027, mientras figuras como Jorge Macri (Ciudad de Buenos Aires) avanzan con recortes impositivos.",
+    "analisis_profundo": "La agenda federal de la jornada muestra un fuerte anclaje en la obra pública provincial, la producción regional y la seguridad, con mandatarios provinciales recorriendo y supervisando tramos viales, redes de gas y centros de salud. En paralelo, se observa una diferenciación de estrategias políticas: por un lado, gobernadores opositores o dialoguistas consolidan convenios con la Jefatura de Gabinete nacional para destrabar financiamiento internacional y obras viales estratégicas, como en los casos de Osvaldo Jaldo (Tucumán) y Sergio Ziliotto (La Pampa) con la ANSES. Por otro lado, Axel Kicillof (Buenos Aires) intensifica el perfil productivo y de soberanía sanitaria mediante la fabricación pública de medicamentos y críticas a la gestión nacional, mientras perfiles de gestión pura como Ignacio Torres (Chubut), Alberto Weretilneck (Río Negro) y Maximiliano Pullaro (Santa Fe) priorizan la inauguración de infraestructura energética, habitacional y policial. Esta dualidad evidencia un federalismo de baja intensidad conflictiva en lo cotidiano pero marcado por fuertes tensiones de financiamiento y proyección electoral hacia 2027.",
+    "temas_calientes": [
+        {
+            "tema": "Inauguración y supervisión de infraestructura vial y energética",
+            "gobernadores_involucrados": [
+                "@NachoTorresCH",
+                "@Rolo_Figueroa",
+                "@Weretilneck",
+                "@maxipullaro",
+                "@LeandroZdero"
+            ]
+        },
+        {
+            "tema": "Acuerdos fiscales y de financiamiento con el Gobierno nacional",
+            "gobernadores_involucrados": [
+                "@ZiliottoSergio",
+                "@OsvaldoJaldo"
+            ]
+        },
+        {
+            "tema": "Soberanía sanitaria y producción pública",
+            "gobernadores_involucrados": [
+                "@Kicillofok"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@ZiliottoSergio (La Pampa)",
+        "texto": "𝗥𝗲𝗰𝗶𝗯𝗶𝗿𝗲𝗺𝗼𝘀 $ 𝟓𝟑.𝟎𝟎𝟎 𝗺𝗶𝗹𝗹𝗼𝗻𝗲𝘀 𝗲𝗻 𝗰𝗼𝗻𝗰𝗲𝗽𝘁𝗼 𝗱𝗲𝗹 𝗱𝗲́𝗳𝗶𝗰𝗶𝘁 𝗽𝗿𝗲𝘃𝗶𝘀𝗶𝗼𝗻𝗮𝗹 de las Cajas de Jubilaciones Provinciales, no transferidas al Estado Nacional.",
+        "por_que_es_clave": "Marca un acuerdo financiero relevante entre una provincia y la Nación en un contexto de tensiones presupuestarias.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Kicillofok",
+            "temas_mencionados": [
+                "Soberanía sanitaria",
+                "Producción pública",
+                "Medicamentos"
+            ],
+            "postura_politica": "Defiende el rol del Estado provincial frente a la ausencia de políticas nacionales en materia de salud y medicamentos.",
+            "frase_fuerte": "Soberanía sanitaria. El estado nacional no está, nosotros estamos y le ofrecemos a todo el país."
+        },
+        {
+            "gobernador": "@ZiliottoSergio",
+            "temas_mencionados": [
+                "Déficit previsional",
+                "ANSES",
+                "Recursos provinciales"
+            ],
+            "postura_politica": "Destaca la firma de un convenio con la ANSES para recuperar fondos previsionales mediante la persistencia en el reclamo.",
+            "frase_fuerte": "La coherencia y persistencia de nuestros reclamos y la receptividad del Jefe de Gabinete de Ministros @diegosantilli nos permitió, una vez más, honrar nuestro compromiso con la defensa de La Pampa."
+        },
+        {
+            "gobernador": "@NachoTorresCH",
+            "temas_mencionados": [
+                "Infraestructura",
+                "Agua",
+                "Gas"
+            ],
+            "postura_politica": "Enfatiza la ejecución de obras de infraestructura de servicios básicos a pesar de la distancia con los grandes centros urbanos.",
+            "frase_fuerte": "Son obras que se ejecutan a kilómetros de las grandes ciudades, pero impactan de manera directa en la vida cotidiana de miles de familias chubutenses."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa",
+            "temas_mencionados": [
+                "Conectividad",
+                "Rutas",
+                "Vaca Muerta"
+            ],
+            "postura_politica": "Prioriza la inversión en infraestructura vial con recursos provinciales para vincular el desarrollo de Vaca Muerta con el resto de la provincia.",
+            "frase_fuerte": "Esto no lo hace una sola persona: lo hacemos los neuquinos, trabajando entre todos."
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Pesca",
+                "Infraestructura turística",
+                "Inversiones energéticas"
+            ],
+            "postura_politica": "Apunta a potenciar la actividad pesquera y turística articulando con intendentes locales frente al arribo de inversiones energéticas.",
+            "frase_fuerte": "Río Negro tiene rumbo y tiene futuro. Y ese futuro se construye con los rionegrinos adentro."
+        },
+        {
+            "gobernador": "@maxipullaro",
+            "temas_mencionados": [
+                "Infraestructura eléctrica",
+                "EPE",
+                "Gestión local"
+            ],
+            "postura_politica": "Insiste en la necesidad de invertir en la empresa provincial de energía para mejorar la eficiencia y el servicio a los usuarios.",
+            "frase_fuerte": "Tenemos el desafío de lograr una empresa más ágil y más eficiente, pero todo de darles un mejor servicio a los usuarios. Y la única forma de hacerlo es invirtiendo."
+        },
+        {
+            "gobernador": "@LeandroZdero",
+            "temas_mencionados": [
+                "Obras viales",
+                "Conectividad",
+                "Seguridad"
+            ],
+            "postura_politica": "Enfoca su gestión en la supervisión de obras viales y destacando la respuesta a demandas históricas postergadas.",
+            "frase_fuerte": "Recién vuelvo de supervisar las obras de la avenida Soberanía Nacional."
+        }
+    ]
+}
