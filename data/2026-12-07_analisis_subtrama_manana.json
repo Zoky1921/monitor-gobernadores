@@ -1,0 +1,42 @@
+{
+    "clima_general": "SILENCIO",
+    "resumen_ejecutivo": "Jornada de bajo perfil político. Los gobernadores de Formosa, Santiago del Estero y Río Negro se limitaron a efemérides locales y anuncios de gestión provincial sin impacto en la dinámica federal. No se registraron posicionamientos sobre la relación Nación-provincias ni disputas fiscales.",
+    "analisis_profundo": "Acto 1 — El Conflicto Central: La jornada transcurrió sin tensiones visibles entre Nación y provincias. Los pocos tweets relevados corresponden a agendas de cabotaje, sin menciones a coparticipación, deuda o recursos estratégicos. El silencio de los gobernadores de provincias centrales (Buenos Aires, CABA, Córdoba, Santa Fe) es el dato político más relevante: optaron por no marcar posición en un día sin hitos institucionales.\n\nActo 2 — Los Alineamientos: No se observan alineamientos ni fracturas. Los gobernadores que tuiteron (Insfran, Suarez, Weretilneck) pertenecen a provincias periféricas y sus mensajes son de gestión local. Weretilneck, con mayor peso relativo, eligió destacar inversión en educación y deporte, sin confrontar con Nación.\n\nActo 3 — La Micro-política: Insfran y Suarez recurrieron a efemérides y eventos culturales, refugiándose en la agenda de baja intensidad. Weretilneck, en cambio, aprovechó para mostrar obra pública (campus universitario) y apoyo al deporte local, reforzando su perfil de gestor.\n\nActo 4 — Saldo Presidencial: Para la Casa Rosada, la jornada no representó ningún desgaste ni capital político. La ausencia de reclamos fiscales o críticas abiertas sugiere una tregua táctica o simple falta de temas urgentes. El tablero federal permanece congelado.",
+    "temas_calientes": [],
+    "tweet_destacado": {
+        "usuario": "@Weretilneck",
+        "texto": "UN CAMPUS A LA ALTURA DE NUESTROS DOCENTES Y NO DOCENTES\n\nCon la inauguración del nuevo campus de la Universidad Nacional de Río Negro en Bariloche, mejoramos también las condiciones de trabajo de docentes y no docentes.\n\nInvertir en educación es acompañar a quienes todos los días trabajan en la formación de nuestros jóvenes.\n\nRío Negro tiene rumbo, Río Negro tiene futuro.",
+        "por_que_es_clave": "Muestra inversión en educación pública en un contexto de ajuste nacional, reafirmando autonomía provincial sin confrontación directa.",
+        "pregunta_openarg": "¿Puede el federalismo sostenerse solo con gestión local sin confrontar con Nación?"
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@gildoinsfran (Formosa)",
+            "temas_mencionados": [
+                "Aniversarios locales",
+                "Efemérides"
+            ],
+            "postura_politica": "Agenda local sin impacto federal. Se limita a saludos protocolares por aniversarios de localidades.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@EliasSuarezSDE (Santiago del Estero)",
+            "temas_mencionados": [
+                "Cultura",
+                "Eventos artísticos"
+            ],
+            "postura_politica": "Gestión cultural local, sin posicionamiento federal. Promueve evento artístico como política de Estado.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@Weretilneck (Río Negro)",
+            "temas_mencionados": [
+                "Educación",
+                "Infraestructura universitaria",
+                "Deporte"
+            ],
+            "postura_politica": "Refuerza la inversión provincial en educación y deporte, marcando autonomía frente al recorte nacional. Evita confrontación directa con Nación.",
+            "frase_fuerte": "Invertir en educación es acompañar a quienes todos los días trabajan en la formación de nuestros jóvenes."
+        }
+    ]
+}

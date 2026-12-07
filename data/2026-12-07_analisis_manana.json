@@ -1,0 +1,111 @@
+{
+    "clima_general": "ESTABLE",
+    "resumen_ejecutivo": "Los gobernadores provinciales concentraron su agenda de la jornada en la gestión local, la inauguración de infraestructura básica y la firma de convenios orientados al desarrollo productivo regional. Destacaron las recorridas de obras viales, la entrega de viviendas y el fortalecimiento de servicios públicos esenciales en distintos puntos del país, priorizando la ejecución con recursos provinciales y la articulación con el sector privado frente al actual escenario macroeconómico.",
+    "analisis_profundo": "La dinámica federal de la jornada estuvo marcada por una fuerte impronta de gestión territorial por parte de los mandatarios provinciales, quienes optaron por blindar sus administraciones mediante la inauguración de obras públicas, planes de vivienda y mejoras en materia de seguridad y salud. Se observa una estrategia común de los gobernadores para capitalizar políticamente la ejecución de infraestructura con fondos propios o mediante esquemas de financiamiento mixto, despegándose de las tensiones partidarias nacionales. En provincias como Buenos Aires, Santa Fe, Córdoba y Neuquén, la agenda giró en torno a la conectividad vial, la producción y la consolidación de polos energéticos e industriales, destacándose la vinculación público-privada como motor para sostener el empleo local. Paralelamente, en regiones del norte y sur patagónico, los ejecutivos provinciales enfatizaron la recuperación de servicios básicos, la entrega de títulos de propiedad y el avance de planes habitacionales para dar respuesta a demandas históricas. Este conjunto de acciones refleja un federalismo de hechos consumados, donde los gobernadores buscan consolidar su autonomía política y de gestión de cara a los próximos cierres de año presupuestarios y electorales.",
+    "temas_calientes": [
+        {
+            "tema": "Inauguración y supervisión de obras viales y de infraestructura básica",
+            "gobernadores_involucrados": [
+                "@LeandroZdero",
+                "@MartinLlaryora",
+                "@Rolo_Figueroa",
+                "@maxipullaro"
+            ]
+        },
+        {
+            "tema": "Entrega de viviendas y regularización dominial",
+            "gobernadores_involucrados": [
+                "@Rolo_Figueroa",
+                "@claudiojpoggi",
+                "@ZiliottoSergio"
+            ]
+        },
+        {
+            "tema": "Desarrollo productivo, energético e industrial regional",
+            "gobernadores_involucrados": [
+                "@MartinLlaryora",
+                "@alfredocornejo",
+                "@maxipullaro"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@maxipullaro",
+        "texto": "Volver a estudiar. Animarse a salir de casa después de mucho tiempo. Arrancar un proyecto en el barrio. Son historias de jóvenes que encontraron en #NuevaOportunidad un Estado presente, que los acompaña y no los deja solos. Escucharlos en el cierre del congreso 'Construyendo Comunidad', en #Rosario, fue inmenso. Como dijeron ellos, así también se salvan vidas. #NuevaOportunidad es una política que tenemos que cuidar. Por eso me comprometí a enviar el proyecto para que sea ley, porque tiene que ser una política de Estado.",
+        "por_que_es_clave": "El gobernador de Santa Fe consolida una política social clave y anuncia su institucionalización por vía legislativa.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@maxipullaro",
+            "temas_mencionados": [
+                "Infraestructura eléctrica",
+                "Educación técnica",
+                "Políticas sociales"
+            ],
+            "postura_politica": "Enfoque centrado en la gestión operativa, la inversión en servicios públicos y la consolidación de programas sociales como políticas de Estado.",
+            "frase_fuerte": "Tenemos el desafío de lograr una empresa más ágil y más eficiente, pero todo de darles un mejor servicio a los usuarios. Y la única forma de hacerlo es invirtiendo."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa",
+            "temas_mencionados": [
+                "Vaca Muerta",
+                "Infraestructura vial",
+                "Vivienda"
+            ],
+            "postura_politica": "Defensa de los recursos provinciales, priorización del empleo local y aceleración de la obra pública vinculada al sector energético.",
+            "frase_fuerte": "No podíamos estar pensando en venderle gas al mundo mientras nuestros propios vecinos no tenían acceso a este servicio."
+        },
+        {
+            "gobernador": "@MartinLlaryora",
+            "temas_mencionados": [
+                "Baja de impuestos",
+                "Industria",
+                "Movilidad urbana"
+            ],
+            "postura_politica": "Perfil productivista con alivio fiscal focalizado y fuerte apuesta a la obra pública para dinamizar las economías regionales.",
+            "frase_fuerte": "Cerrar los números dejando afuera a la gente es sencillo, lo difícil es construir una economía con la gente adentro, que impulse el progreso día a día."
+        },
+        {
+            "gobernador": "@claudiojpoggi",
+            "temas_mencionados": [
+                "Vivienda",
+                "Regularización dominial",
+                "Salud pública"
+            ],
+            "postura_politica": "Acción directa en el territorio con entrega de viviendas, escrituras y puesta en valor de infraestructura sanitaria municipal.",
+            "frase_fuerte": "El acceso a la vivienda volvió a San Luis y volvió para quedarse."
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Turismo",
+                "Infraestructura costera",
+                "Servicios públicos"
+            ],
+            "postura_politica": "Planificación estratégica del crecimiento de la costa atlántica provincial y articulación con municipios para la temporada estival.",
+            "frase_fuerte": "Río Negro tiene rumbo y tiene futuro. Y ese futuro se construye con los rionegrinos adentro."
+        },
+        {
+            "gobernador": "@alfredocornejo",
+            "temas_mencionados": [
+                "Industria audiovisual",
+                "Inversión privada",
+                "Energía renovable"
+            ],
+            "postura_politica": "Fomento a la diversificación de la matriz productiva mediante incentivos fiscales y atracción de inversiones estratégicas.",
+            "frase_fuerte": "Desde el Estado generamos herramientas para que ese potencial se transforme en más inversión, producción y trabajo."
+        },
+        {
+            "gobernador": "@ZiliottoSergio",
+            "temas_mencionados": [
+                "Financiamiento nacional",
+                "Previsión social",
+                "Vaca Muerta"
+            ],
+            "postura_politica": "Defensa del rol del Estado provincial, articulación financiera con Nación y promoción de la integración económica regional.",
+            "frase_fuerte": "Gobernar es construir dignidad."
+        }
+    ]
+}
