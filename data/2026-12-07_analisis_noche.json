@@ -1,0 +1,48 @@
+{
+    "clima_general": "MODERADO",
+    "resumen_ejecutivo": "Los gobernadores provinciales concentraron su agenda de la jornada en la inauguración de obras de infraestructura vial y energética, la firma de convenios de cooperación productiva y la gestión local en sus respectivos distritos, priorizando la inauguración de servicios y el contacto directo con la ciudadanía.",
+    "analisis_profundo": "La jornada del 7 de diciembre de 2026 muestra un fuerte anclaje de los ejecutivos provinciales en la gestión local y la inauguración de infraestructura básica, con especial énfasis en redes de agua, gas y conectividad vial. Gobernadores como Alberto Weretilneck (Río Negro), Rolando Figueroa (Neuquén) y Maximiliano Pullaro (Santa Fe) destacaron avances en obras públicas y la puesta en marcha de servicios esenciales financiados con recursos propios o articulados mediante programas provinciales. Asimismo, se observa una continuidad en la agenda de integración regional y productiva, especialmente vinculada al desarrollo energético y minero, aunque el foco principal de la fecha se mantuvo en la respuesta a demandas comunitarias y mejoras en la calidad de vida de los habitantes de cada distrito.",
+    "temas_calientes": [
+        {
+            "tema": "Inauguración de infraestructura de servicios básicos y agua potable",
+            "gobernadores_involucrados": [
+                "@Rolo_Figueroa"
+            ]
+        },
+        {
+            "tema": "Modernización de sistemas de seguridad y videovigilancia",
+            "gobernadores_involucrados": [
+                "@Weretilneck"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@Rolo_Figueroa",
+        "texto": "Habilitamos las redes de agua potable del Loteo Ruta 40, una obra que termina con una espera de muchos años y transforma la vida cotidiana de 241 familias. Donde antes dependían de un camión aguatero, ahora tendrán agua corriente en sus hogares, las 24 horas.",
+        "por_que_es_clave": "Ejemplifica la resolución de demandas habitacionales históricas mediante la planificación provincial y la gestión de financiamiento específico.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Rolo_Figueroa",
+            "temas_mencionados": [
+                "Agua potable",
+                "Infraestructura",
+                "Patrimonio histórico"
+            ],
+            "postura_politica": "Enfocado en la ejecución de obras que saldan deudas históricas con fondos provinciales y planificación estratégica.",
+            "frase_fuerte": "Habilitamos las redes de agua potable del Loteo Ruta 40, una obra que termina con una espera de muchos años y transforma la vida cotidiana de 241 familias."
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Seguridad",
+                "Anillo digital",
+                "Aniversarios locales"
+            ],
+            "postura_politica": "Destaca la inversión en tecnología aplicada a la seguridad pública y el acompañamiento a las economías regionales en los aniversarios municipales.",
+            "frase_fuerte": "En el marco del 120° aniversario de Los Menucos, junto a la intendenta Mabel Yauhar inauguramos el nuevo centro de videovigilancia y control, con veintitrés cámaras de seguridad y seis lectoras de patentes (LPR)."
+        }
+    ]
+}
