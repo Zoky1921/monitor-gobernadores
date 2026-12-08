@@ -1,0 +1,83 @@
+{
+    "clima_general": "ESTABLE",
+    "resumen_ejecutivo": "Los gobernadores provinciales concentraron su agenda de la jornada en la gestión local, la inauguración de infraestructura básica, acuerdos productivos y la entrega de viviendas. Destacan las gestiones en materia de seguridad, conectividad vial y asistencia sanitaria en distintos distritos, priorizando la ejecución de recursos propios y la articulación público-privada frente al actual escenario macroeconómico nacional.",
+    "analisis_profundo": "La dinámica federal muestra a los mandatarios provinciales volcados de lleno a la gestión territorial y a la inauguración de obras públicas financiadas con recursos propios o mediante esquemas mixtos, buscando amortiguar el impacto del freno de la obra nacional. Se observa un fuerte énfasis en la conectividad vial, la provisión de servicios esenciales como gas y agua potable, y el fortalecimiento de las policías provinciales con la entrega de equipamiento y tecnología de videovigilancia. En paralelo, varios gobernadores mantuvieron una activa agenda orientada a potenciar las economías regionales a través de la minería, la energía y la producción agroindustrial, consolidando vínculos institucionales y participando en rondas de negocios para atraer inversiones. La agenda política también estuvo marcada por aniversarios locales y reconocimientos a trabajadores estatales en distintas jurisdicciones, reflejando una estrategia de cercanía con la ciudadanía y los sectores gremiales en el tramo final del año.",
+    "temas_calientes": [
+        {
+            "tema": "Inauguración y supervisión de obras viales e infraestructura",
+            "gobernadores_involucrados": [
+                "@NachoTorresCH (Chubut)",
+                "@LeandroZdero (Chaco)",
+                "@Weretilneck (Río Negro)",
+                "@GustavoSaenzOK (Salta)",
+                "@Rolo_Figueroa (Neuquén)"
+            ]
+        },
+        {
+            "tema": "Fortalecimiento de la seguridad y entrega de equipamiento policial",
+            "gobernadores_involucrados": [
+                "@NachoTorresCH (Chubut)",
+                "@Weretilneck (Río Negro)",
+                "@LeandroZdero (Chaco)"
+            ]
+        },
+        {
+            "tema": "Desarrollo energético, minero e industrial",
+            "gobernadores_involucrados": [
+                "@Rolo_Figueroa (Neuquén)",
+                "@alfredocornejo (Mendoza)",
+                "@DrMarceloOrrego (San Juan)",
+                "@RaulJalil_ok (Catamarca)"
+            ]
+        },
+        {
+            "tema": "Entrega de viviendas y soluciones habitacionales",
+            "gobernadores_involucrados": [
+                "@NachoTorresCH (Chubut)",
+                "@Rolo_Figueroa (Neuquén)",
+                "@alfredocornejo (Mendoza)",
+                "@claudiojpoggi (San Luis)"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@NachoTorresCH (Chubut)",
+        "texto": "ORGULLOSOS DE NUESTRA POLICÍA: VOCACIÓN Y COMPROMISO CON LOS CHUBUTENSES. En Esquel celebramos los 69 años de nuestra Policía y compartimos la emoción de los nuevos oficiales que recibieron sus sables de manos de sus familias. Detrás de cada uniforme hay una historia de esfuerzo, vocación de servicio y una familia que espera a ese policía cuando termina su jornada. Por eso, además de sumar equipamiento y mejores herramientas de trabajo, estamos llevando adelante un plan de viviendas pensado especialmente para las familias policiales.",
+        "por_que_es_clave": "Pone de relieve la inversión en seguridad provincial y el respaldo a las fuerzas de seguridad mediante planes habitacionales específicos.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@NachoTorresCH (Chubut)",
+            "temas_mencionados": [
+                "Seguridad",
+                "Aniversarios",
+                "Viviendas"
+            ],
+            "postura_politica": "Enfocado en el respaldo a la fuerza policial provincial mediante la entrega de equipamiento, sables y planes habitacionales específicos.",
+            "frase_fuerte": "A cada hombre y mujer que integra nuestra Policía: gracias por el compromiso y la responsabilidad con los que cuidan a los chubutenses."
+        },
+        {
+            "gobernador": "@Weretilneck (Río Negro)",
+            "temas_mencionados": [
+                "Seguridad",
+                "Aniversarios",
+                "Educación",
+                "Salud"
+            ],
+            "postura_politica": "Destaca la inversión en tecnología de videovigilancia, la inauguración de infraestructura educativa y el acompañamiento a las fuerzas policiales en su día.",
+            "frase_fuerte": "Río Negro tiene rumbo y tiene futuro."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa (Neuquén)",
+            "temas_mencionados": [
+                "Elecciones",
+                "Energía",
+                "Infraestructura"
+            ],
+            "postura_politica": "Anuncia su postulación para la reelección como gobernador y detalla proyectos para consolidar un nuevo hub energético en el norte provincial.",
+            "frase_fuerte": "Tenemos la convicción, la energía y el compromiso de seguir transformando nuestra provincia, defendiendo lo que construimos y trabajando por todo lo que aún nos falta."
+        }
+    ]
+}

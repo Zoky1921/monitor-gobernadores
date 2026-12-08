@@ -1,0 +1,166 @@
+{
+    "clima_general": "TENSION",
+    "resumen_ejecutivo": "La jornada exhibe una fragmentación de agendas: mientras Kicillofok y Quintela refuerzan la narrativa opositora, Figueroa y Weretilneck capitalizan obras propias para marcar autonomía. El resto se repliega en la gestión local o efemérides, evitando confrontar con la Casa Rosada.",
+    "analisis_profundo": "Acto 1 — El Conflicto Central: La tensión entre la Nación y las provincias se manifiesta en la omisión de referencias al gobierno nacional por parte de la mayoría, pero también en críticas directas. Kicillofok es el más explícito al denunciar el abandono nacional en salud y producción pública. Weretilneck y Figueroa, sin confrontar, muestran que ejecutan obras que Nación dejó inconclusas.\n\nActo 2 — Los Alineamientos: Se perfilan dos bloques: los que buscan confrontar (Kicillofok, Quintela, VidalSer) y los que priorizan la gestión local sin enfrentamiento (Llaryora, Figueroa, Weretilneck, claudiojpoggi). Los primeros usan un discurso de defensa de lo público y ataque al ajuste; los segundos, una narrativa de eficiencia y federalismo pragmático.\n\nActo 3 — La Micro-política: Gobernadores de provincias periféricas como Claudio Vidal (Santa Cruz) y Gildo Insfrán (Formosa) se refugian en la agenda local: efemérides, obras menores, actos partidarios. Es un repliegue ante la falta de recursos o para evitar posicionarse en la grieta nacional.\n\nActo 4 — Saldo Presidencial: Para la Casa Rosada, la jornada es ambivalente. No hay una rebelión abierta, pero sí una sorda competencia por mostrar gestión. El riesgo es que la acumulación de obras provinciales sin apoyo nacional consolide un relato de 'Estado presente' alternativo al ajuste.",
+    "temas_calientes": [
+        {
+            "tema": "Obras públicas provinciales como respuesta al ajuste nacional",
+            "gobernadores_involucrados": [
+                "@Kicillofok",
+                "@NachoTorresCH",
+                "@MartinLlaryora",
+                "@Rolo_Figueroa",
+                "@Weretilneck",
+                "@claudiojpoggi",
+                "@ClaudioVidalSer",
+                "@maxipullaro",
+                "@EliasSuarezSDE"
+            ]
+        },
+        {
+            "tema": "Anuncios de inversión en energía e infraestructura estratégica",
+            "gobernadores_involucrados": [
+                "@Rolo_Figueroa",
+                "@ClaudioVidalSer",
+                "@Weretilneck"
+            ]
+        },
+        {
+            "tema": "Posicionamiento electoral y reelección",
+            "gobernadores_involucrados": [
+                "@Rolo_Figueroa"
+            ]
+        },
+        {
+            "tema": "Críticas al gobierno nacional por abandono de políticas públicas",
+            "gobernadores_involucrados": [
+                "@Kicillofok",
+                "@QuintelaRicardo"
+            ]
+        },
+        {
+            "tema": "Agenda local y efemérides como refugio político",
+            "gobernadores_involucrados": [
+                "@gildoinsfran",
+                "@claudiojpoggi",
+                "@EliasSuarezSDE"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@Rolo_Figueroa",
+        "texto": "Desde la casa de mis abuelos, el lugar donde crecí y donde mi abuelo Temístocles daba clases, me tomo una pausa en la gestión para compartir con todos los neuquinos una decisión muy importante: voy a presentarme nuevamente como candidato a gobernador de la provincia del Neuquén. Estamos enfocados en un desafío generacional. Neuquén está cambiando y hemos logrado mucho, pero sabemos que todavía queda un enorme camino por recorrer. Tenemos la convicción, la energía y el compromiso de seguir transformando nuestra provincia, defendiendo lo que construimos y trabajando por todo lo que aún nos falta.",
+        "por_que_es_clave": "Figueroa oficializa su reelección en un contexto de disputa por el liderazgo del modelo neuquino, marcando agenda electoral y desafiando a la oposición local.",
+        "pregunta_openarg": "¿Puede la reelección de Figueroa consolidar el modelo neuquino o abrirá una interna en el MPN?"
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Kicillofok (Buenos Aires)",
+            "temas_mencionados": [
+                "salud pública",
+                "producción pública",
+                "hospital"
+            ],
+            "postura_politica": "Refuerza su perfil de gestión frente al abandono nacional, pero sin ataque directo en este tweet. La omisión de Nación es elocuente.",
+            "frase_fuerte": "Son prácticas que muchas veces se piensan como exclusivas del sector privado y que acá se hacen con equipos especializados y residencia completa en la especialidad. Orgullo por lo público."
+        },
+        {
+            "gobernador": "@NachoTorresCH (Chubut)",
+            "temas_mencionados": [
+                "policía",
+                "pesca",
+                "obras"
+            ],
+            "postura_politica": "Gestión local con énfasis en seguridad y desarrollo productivo, sin referencia a Nación. Marca autonomía en la agenda provincial.",
+            "frase_fuerte": "ORGULLOSOS DE NUESTRA POLICÍA: VOCACIÓN Y COMPROMISO CON LOS CHUBUTENSES"
+        },
+        {
+            "gobernador": "@MartinLlaryora (Córdoba)",
+            "temas_mencionados": [
+                "ciencia",
+                "turismo",
+                "baja de impuestos",
+                "campo",
+                "biocombustibles"
+            ],
+            "postura_politica": "Perfil de gestión eficiente y diálogo con sectores productivos, marcando autonomía y diferenciación del modelo nacional.",
+            "frase_fuerte": "UNA SOCIEDAD NO PUEDE CRECER SIN DESARROLLO CIENTÍFICO"
+        },
+        {
+            "gobernador": "@gildoinsfran (Formosa)",
+            "temas_mencionados": [
+                "Día de la Inmaculada Concepción",
+                "aniversarios locales"
+            ],
+            "postura_politica": "Agenda protocolar y religiosa, sin contenido político federal. Repliegue en lo simbólico.",
+            "frase_fuerte": "Que la celebración de la Inmaculada Concepción de María renueve en nuestros corazones los sentimientos de solidaridad, humildad y fraternidad que nos unen como pueblo."
+        },
+        {
+            "gobernador": "@QuintelaRicardo (La Rioja)",
+            "temas_mencionados": [
+                "solidaridad política",
+                "educación",
+                "cultura"
+            ],
+            "postura_politica": "Se posiciona como defensor de la democracia y la educación pública, crítica a discursos de odio. Alineado con el peronismo opositor.",
+            "frase_fuerte": "Toda mi solidaridad con las y los compañeros del Partido Justicialista de Rosario ante el grave ataque sufrido en su sede. Son prácticas totalmente desterradas de la política y de nuestra vida democrática, que lamentablemente están volviendo de la mano de la intolerancia y de los discursos de odio instalados desde los sectores más altos del poder."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa (Neuquén)",
+            "temas_mencionados": [
+                "candidatura",
+                "energía",
+                "gas",
+                "agua",
+                "viviendas",
+                "integración con Chile"
+            ],
+            "postura_politica": "Anuncia reelección y muestra gestión en infraestructura energética, consolidando su liderazgo y marcando agenda electoral.",
+            "frase_fuerte": "voy a presentarme nuevamente como candidato a gobernador de la provincia del Neuquén."
+        },
+        {
+            "gobernador": "@Weretilneck (Río Negro)",
+            "temas_mencionados": [
+                "policía",
+                "campus universitario",
+                "gas",
+                "agua",
+                "seguridad"
+            ],
+            "postura_politica": "Gestión con recursos propios, destacando obras que Nación abandonó. Marca autonomía sin confrontación directa.",
+            "frase_fuerte": "TERMINÓ LA ESPERA: EL CAMPUS DE LA UNRN YA ES UNA REALIDAD. Una obra que Nación dejó abandonada y que decidimos terminar con fondos propios."
+        },
+        {
+            "gobernador": "@claudiojpoggi (San Luis)",
+            "temas_mencionados": [
+                "Día de la Virgen",
+                "obras públicas",
+                "viviendas",
+                "gas"
+            ],
+            "postura_politica": "Gestión local intensa, con énfasis en obras y servicios, sin confrontación nacional. Refugio en la agenda de cabotaje.",
+            "frase_fuerte": "En el DÍA DE LA VIRGEN quiero hacer llegar un afectuoso saludo para todas las familias Sanluiseñas."
+        },
+        {
+            "gobernador": "@ClaudioVidalSer (Santa Cruz)",
+            "temas_mencionados": [
+                "energía",
+                "minería",
+                "corrupción",
+                "producción"
+            ],
+            "postura_politica": "Ataca al kirchnerismo y promueve inversiones, alineado con el gobierno nacional en la lucha contra la corrupción. Busca diferenciarse del pasado provincial.",
+            "frase_fuerte": "MIENTRAS EL KIRCHNERISMO HABLABA DE JUSTICIA SOCIAL, UNOS POCOS VIVÍAN ENTRE LUJOS Y PRIVILEGIOS"
+        },
+        {
+            "gobernador": "@maxipullaro (Santa Fe)",
+            "temas_mencionados": [
+                "obras en el norte",
+                "educación",
+                "salud"
+            ],
+            "postura_politica": "Gestión territorial con inversión provincial, sin mención a Nación. Prioriza la ejecución de obras y la presencia del Estado provincial.",
+            "frase_fuerte": "El norte postergado hoy es el norte priorizado 💪🏽"
+        }
+    ]
+}
