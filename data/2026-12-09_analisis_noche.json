@@ -1,0 +1,276 @@
+{
+    "clima_general": "ESTABLE",
+    "resumen_ejecutivo": "Los gobernadores provinciales concentraron la agenda de la jornada en la inauguración de obras públicas locales, gestión municipal y articulación productiva regional. Destacaron los avances en infraestructura vial, conectividad y la firma de convenios habitacionales y energéticos, manteniendo una tónica centrada en la administración subnacional.",
+    "analisis_profundo": "La jornada del nueve de diciembre de dos mil veintisuegos muestra a los ejecutivos provinciales enfocados en la gestión cotidiana y la inauguración de infraestructura básica, eludiendo confrontaciones directas de alta intensidad con el Gobierno nacional. Mandatarios como Osvaldo Jaldo (Tucumán), Axel Kicillof (Buenos Aires), Martin Llaryora (Córdoba) y Alberto Weretilneck (Río Negro) priorizaron en sus comunicaciones digitales los logros de gestión, entrega de viviendas, avances en rutas provinciales y programas de capacitación o empleo local. Este patrón subraya una estrategia federal enfocada en mostrar presencia territorial y administración eficiente frente a la complejidad macroeconómica, utilizando los recursos propios y la articulación público-privada como ejes rectores de la estabilidad política regional.",
+    "temas_calientes": [
+        {
+            "tema": "Inauguración de obras viales e infraestructura",
+            "gobernadores_involucrados": [
+                "@OsvaldoJaldo",
+                "@Weretilneck",
+                "@Rolo_Figueroa",
+                "@maxipullaro"
+            ]
+        },
+        {
+            "tema": "Desarrollo productivo, energético y minero",
+            "gobernadores_involucrados": [
+                "@MartinLlaryora",
+                "@carlossadirjuy",
+                "@alfredocornejo",
+                "@gustavomelella"
+            ]
+        },
+        {
+            "tema": "Políticas de hábitat y entrega de viviendas",
+            "gobernadores_involucrados": [
+                "@ZiliottoSergio",
+                "@claudiojpoggi",
+                "@Rolo_Figueroa"
+            ]
+        },
+        {
+            "tema": "Seguridad ciudadana y fortalecimiento policial",
+            "gobernadores_involucrados": [
+                "@jorgemacri",
+                "@Weretilneck",
+                "@EliasSuarezSDE"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@OsvaldoJaldo",
+        "texto": "Valles Calchaquíes | Con mucha alegría dejamos inaugurada la pavimentación de la Ruta Provincial 357, una obra de gran significado para Tucumán, que conecta la Ruta Nacional 40 con la Ciudad Sagrada de Quilmes, uno de los sitios arqueológicos más importantes de nuestro país.",
+        "por_que_es_clave": "Ejemplifica la centralidad de la obra pública financiada con recursos provinciales para potenciar el turismo y las economías regionales en el interior federal.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Kicillofok",
+            "temas_mencionados": [
+                "Formación política",
+                "Soberanía nacional",
+                "Movimiento obrero"
+            ],
+            "postura_politica": "Enfatiza la necesidad de construir una alternativa política frente al modelo nacional, reivindicando el rol de la industria y la producción pública.",
+            "frase_fuerte": "Mientras Milei sigue encerrado en ideas que ya fracasaron y que le hacen daño a los argentinos, nuestra tarea es volver a poner en el centro el interés nacional..."
+        },
+        {
+            "gobernador": "@jorgemacri",
+            "temas_mencionados": [
+                "Seguridad",
+                "Orden público"
+            ],
+            "postura_politica": "Reafirma una línea punitiva estricta contra la delincuencia urbana bajo el lema de ley y orden.",
+            "frase_fuerte": "MOTOCHORROS PRESOS, MOTOS DESTRUIDAS."
+        },
+        {
+            "gobernador": "@RaulJalil_ok",
+            "temas_mencionados": [
+                "Tradición religiosa",
+                "Festividades locales"
+            ],
+            "postura_politica": "Mantiene un perfil institucional centrado en el acompañamiento a las festividades religiosas y el arraigo cultural de la provincia.",
+            "frase_fuerte": "Los catamarqueños vivimos cada 8 de diciembre con una emoción muy especial. Nuestra devoción por la Virgen del Valle es parte de nuestra historia..."
+        },
+        {
+            "gobernador": "@LeandroZdero",
+            "temas_mencionados": [
+                "Obras viales",
+                "Infraestructura"
+            ],
+            "postura_politica": "Destaca la ejecución de obras largamente postergadas para conectar el territorio provincial y mejorar la calidad de vida.",
+            "frase_fuerte": "Donde antes había promesas, hoy es realidad."
+        },
+        {
+            "gobernador": "@NachoTorresCH",
+            "temas_mencionados": [
+                "Vivienda",
+                "Infraestructura social",
+                "Servicios básicos"
+            ],
+            "postura_politica": "Promueve la integración de comunas postergadas mediante planes específicos de hábitat, gas y conectividad.",
+            "frase_fuerte": "Porque el Plan Galina también es esto: llegar a los pueblos que durante años fueron postergados, con obras que cambian la vida de las familias."
+        },
+        {
+            "gobernador": "@MartinLlaryora",
+            "temas_mencionados": [
+                "Ciencia",
+                "Tecnología",
+                "Empleo calificado"
+            ],
+            "postura_politica": "Apuesta fuertemente por la inversión estatal en ciencia, tecnología e innovación como motores del desarrollo productivo local.",
+            "frase_fuerte": "En el mundo del conocimiento aquel que sacrifica la formación educativa está sacrificando el futuro."
+        },
+        {
+            "gobernador": "@gustavovaldesok",
+            "temas_mencionados": [
+                "Empleo público",
+                "Gestión provincial"
+            ],
+            "postura_politica": "Reconoce la labor de los agentes estatales y detalla el inicio de un período de sesiones extraordinarias enfocado en la modernización legislativa.",
+            "frase_fuerte": "A los empleados públicos de todas las áreas del Estado, ¡un fuerte abrazo en su día!"
+        },
+        {
+            "gobernador": "@frigeriorogelio",
+            "temas_mencionados": [
+                "Inversión privada",
+                "Agencia de desarrollo"
+            ],
+            "postura_politica": "Fomenta la articulación entre el Estado y el sector productivo para potenciar las exportaciones y la competitividad regional.",
+            "frase_fuerte": "Queremos una Entre Ríos que compita, que atraiga inversiones y que exporte cada vez más."
+        },
+        {
+            "gobernador": "@gildoinsfran",
+            "temas_mencionados": [
+                "Tradiciones",
+                "Celebraciones navideñas"
+            ],
+            "postura_politica": "Resalta la presencia de la comunidad en las celebraciones locales y la vigencia de los valores solidarios provinciales.",
+            "frase_fuerte": "Con espacios que invitan al encuentro y nos acercan a nuestras tradiciones, que renueva el espíritu navideño..."
+        },
+        {
+            "gobernador": "@carlossadirjuy",
+            "temas_mencionados": [
+                "Turismo internacional",
+                "Reconocimiento global"
+            ],
+            "postura_politica": "Consolida la proyección internacional de los atractivos turísticos provinciales mediante la articulación con organismos multilaterales.",
+            "frase_fuerte": "Recibimos a Shaikha Alnuwais, secretaria general de ONU Turismo y primera mujer en ocupar este cargo."
+        },
+        {
+            "gobernador": "@ZiliottoSergio",
+            "temas_mencionados": [
+                "Dignidad",
+                "Gestión provincial"
+            ],
+            "postura_politica": "Reafirma que la acción gubernamental debe estructurarse en torno a la construcción de derechos y dignidad social.",
+            "frase_fuerte": "Gobernar es construir dignidad."
+        },
+        {
+            "gobernador": "@QuintelaRicardo",
+            "temas_mencionados": [
+                "Derechos humanos",
+                "Memoria",
+                "Democracia"
+            ],
+            "postura_politica": "Enfatiza el fortalecimiento institucional a través de la revisión histórica y la defensa de los principios democráticos.",
+            "frase_fuerte": "Una democracia fuerte también se construye estudiando nuestra historia, garantizando derechos..."
+        },
+        {
+            "gobernador": "@alfredocornejo",
+            "temas_mencionados": [
+                "Capacitación",
+                "Inteligencia artificial",
+                "Innovación"
+            ],
+            "postura_politica": "Promueve la formación tecnológica avanzada para preparar a la ciudadanía frente a los desafíos laborales futuros.",
+            "frase_fuerte": "Invertir en conocimiento es invertir en el futuro de Mendoza."
+        },
+        {
+            "gobernador": "@passalacquaok",
+            "temas_mencionados": [
+                "Tradiciones",
+                "Cultura",
+                "Carnavales"
+            ],
+            "postura_politica": "Apoya las expresiones culturales populares como espacios de cohesión social y mantenimiento de la identidad regional.",
+            "frase_fuerte": "Los carnavales son mucho más que una fiesta, son un lugar de encuentro..."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa",
+            "temas_mencionados": [
+                "Vivienda",
+                "Créditos hipotecarios",
+                "Seguridad jurídica"
+            ],
+            "postura_politica": "Impulsa herramientas financieras provinciales para garantizar el acceso habitacional y consolidar el círculo solidario de recupero.",
+            "frase_fuerte": "Diseñamos un abanico de herramientas para que cada familia pueda acceder a una solución habitacional."
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Infraestructura eléctrica",
+                "Servicios básicos"
+            ],
+            "postura_politica": "Prioriza la inversión provincial directa para resolver demandas habitacionales y de servicios postergadas.",
+            "frase_fuerte": "Las familias no pueden seguir viviendo con miedo a un incendio o a que se les quemen los electrodomésticos..."
+        },
+        {
+            "gobernador": "@GustavoSaenzOK",
+            "temas_mencionados": [
+                "Salud pública",
+                "Pensiones no contributivas"
+            ],
+            "postura_politica": "Gestiona ante la Nación excepciones normativas para proteger los derechos de sectores vulnerables y zonas geográficas aisladas.",
+            "frase_fuerte": "Siempre me van a encontrar defendiendo los derechos de los salteños, especialmente de quienes más lo necesitan."
+        },
+        {
+            "gobernador": "@DrMarceloOrrego",
+            "temas_mencionados": [
+                "Inversión minera",
+                "Desarrollo económico"
+            ],
+            "postura_politica": "Articula con el sector privado para transformar los grandes proyectos extractivos en empleo y proveedores locales.",
+            "frase_fuerte": "Vamos a trabajar para que ese crecimiento se traduzca en más empleo, empresas locales que puedan expandirse y jóvenes que encuentren oportunidades..."
+        },
+        {
+            "gobernador": "@claudiojpoggi",
+            "temas_mencionados": [
+                "Vivienda",
+                "Regularización dominial",
+                "Salud"
+            ],
+            "postura_politica": "Enfoca su gestión en la entrega de soluciones habitacionales, seguridad jurídica y expansión de la infraestructura sanitaria.",
+            "frase_fuerte": "La vivienda volvió a San Luis y volvió para quedarse !"
+        },
+        {
+            "gobernador": "@ClaudioVidalSer",
+            "temas_mencionados": [
+                "Infraestructura deportiva",
+                "Recursos provinciales"
+            ],
+            "postura_politica": "Reivindica la utilización de los recursos y la obra pública provincial para diversificar el desarrollo y contener a la juventud.",
+            "frase_fuerte": "Nuestro compromiso es transformar los recursos de la provincia en infraestructura que mejore la vida de los santacruceños."
+        },
+        {
+            "gobernador": "@maxipullaro",
+            "temas_mencionados": [
+                "Comunidad",
+                "Festividades",
+                "Cultura"
+            ],
+            "postura_politica": "Fomenta la integración comunitaria y cultural a través de eventos públicos coordinados con los municipios.",
+            "frase_fuerte": "Casi 200 voces de coros de chicos, jóvenes y adultos cantaron en 'Santa Fe Canta la Navidad'..."
+        },
+        {
+            "gobernador": "@EliasSuarezSDE",
+            "temas_mencionados": [
+                "Seguridad ciudadana",
+                "Reforma policial"
+            ],
+            "postura_politica": "Impulsa la modernización tecnológica y la descentralización operativa de las fuerzas de seguridad como ejes de gestión.",
+            "frase_fuerte": "La seguridad es una responsabilidad indelegable del Estado, como la educación y la salud."
+        },
+        {
+            "gobernador": "@gustavomelella",
+            "temas_mencionados": [
+                "Cooperación técnica",
+                "Matriz productiva"
+            ],
+            "postura_politica": "Busca diversificar la economía provincial mediante acuerdos internacionales orientados al aprovechamiento sostenible de los recursos.",
+            "frase_fuerte": "Firmamos un acuerdo de cooperación técnica con el Instituto Interamericano de Cooperación para la Agricultura para fortalecer y diversificar nuestra matriz productiva."
+        },
+        {
+            "gobernador": "@OsvaldoJaldo",
+            "temas_mencionados": [
+                "Infraestructura vial",
+                "Turismo",
+                "Patrimonio histórico"
+            ],
+            "postura_politica": "Sustenta su gestión en la ejecución de obra pública con fondos provinciales para garantizar conectividad y desarrollo regional.",
+            "frase_fuerte": "Esta obra no solo mejora la conectividad, sino que también contribuye a poner en valor nuestro patrimonio histórico y cultural..."
+        }
+    ]
+}
