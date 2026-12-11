@@ -1,0 +1,303 @@
+{
+    "clima_general": "TENSO",
+    "resumen_ejecutivo": "Los gobernadores provinciales concentraron su agenda pública en la gestión local, la inauguración de infraestructura estratégica y la articulación con el sector privado, mientras profundizan los reclamos por fondos adeudados y la reactivación de obra pública paralizada por la Nación. En paralelo, varios mandatarios endurecieron sus discursos en materia de seguridad y defensa de los recursos regionales frente al modelo macroeconómico nacional.",
+    "analisis_profundo": "La jornada federal muestra a los gobernadores apostando fuertemente a la gestión territorial y a la inauguración de obras públicas financiadas con recursos provinciales o mediante convenios mixtos con el Gobierno nacional, destacándose los avances en materia energética, vial y habitacional. Mandatarios como Osvaldo Jaldo (Tucumán), Raúl Jalil (Catamarca), Ignacio Torres (Chubut) y Alberto Weretilneck (Río Negro) consolidaron acuerdos de financiamiento y reactivación de proyectos estratégicos, como los gasoductos y el corredor bioceánico, buscando dar previsibilidad a sus economías regionales en un contexto recesivo. Por su parte, gobernadores opositores y dialoguistas como Axel Kicillof (Buenos Aires), Martín Llaryora (Córdoba) y Sergio Ziliotto (La Pampa) marcaron fuertes contrastes con la administración central. Kicillof cuestionó el parate de la obra pública nacional y reivindicó la intervención del Estado en producción y salud pública; Llaryora advirtió sobre la recesión técnica y reclamó la eliminación de retenciones al campo junto con una ley de biocombustibles; y Ziliotto capitalizó judicialmente la defensa de los recursos hídricos y previsionales tras firmar acuerdos con la ANSES. Asimismo, la agenda de seguridad y la adhesión a normativas de juicio y penal juvenil —con movimientos cruzados en la Ciudad de Buenos Aires con Jorge Macri— evidencian que el eje de 'ley y orden' sigue traccionando en los distritos urbanos. La tensión persiste entre la necesidad de articulación fiscal con la Casa Rosada y la defensa política de los intereses provinciales de cara al armado electoral del próximo año.",
+    "temas_calientes": [
+        {
+            "tema": "Reactivación de infraestructura y obra pública con fondos provinciales o mixtos",
+            "gobernadores_involucrados": [
+                "@Kicillofok",
+                "@RaulJalil_ok",
+                "@LeandroZdero",
+                "@NachoTorresCH",
+                "@Weretilneck",
+                "@OsvaldoJaldo"
+            ]
+        },
+        {
+            "tema": "Desarrollo energético, minero y Corredor Bioceánico",
+            "gobernadores_involucrados": [
+                "@RaulJalil_ok",
+                "@carlossadirjuy",
+                "@Weretilneck",
+                "@GustavoSaenzOK",
+                "@DrMarceloOrrego"
+            ]
+        },
+        {
+            "tema": "Gestión fiscal, compensación de deudas previsionales y fondos nacionales",
+            "gobernadores_involucrados": [
+                "@LeandroZdero",
+                "@ZiliottoSergio",
+                "@Weretilneck",
+                "@OsvaldoJaldo"
+            ]
+        },
+        {
+            "tema": "Políticas de seguridad, ley y orden y persecución del narcotráfico",
+            "gobernadores_involucrados": [
+                "@jorgemacri",
+                "@LeandroZdero",
+                "@frigeriorogelio",
+                "@maxipullaro"
+            ]
+        },
+        {
+            "tema": "Críticas al modelo económico nacional y defensa de la producción industrial y el campo",
+            "gobernadores_involucrados": [
+                "@Kicillofok",
+                "@MartinLlaryora",
+                "@QuintelaRicardo",
+                "@OsvaldoJaldo"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@MartinLlaryora (Córdoba)",
+        "texto": "Si a eso le sumás que existen determinados preconceptos contra sectores industriales... ellos putean a un industrial; para mí es un patriota. Esa es la diferencia.",
+        "por_que_es_clave": "Expone con crudeza la tensión ideológica y de modelo económico entre los gobernadores productivistas del interior y la administración central, reivindicando el rol de la industria frente al ajuste.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Kicillofok (Buenos Aires)",
+            "temas_mencionados": [
+                "Obra pública",
+                "Críticas al Gobierno nacional",
+                "Industria"
+            ],
+            "postura_politica": "Postura frontalmente opositora a la Casa Rosada, denunciando el parate de obras nacionales y reivindicando el rol activo del Estado bonaerense en la producción y la obra pública.",
+            "frase_fuerte": "Paralizar las obras, frenar el desarrollo del país y su gente fue una de las peores decisiones del gobierno de @JMilei, @LuisCaputoAR y @diegosantilli."
+        },
+        {
+            "gobernador": "@jorgemacri (Ciudad de Buenos Aires)",
+            "temas_mencionados": [
+                "Seguridad",
+                "Imputabilidad",
+                "Baja de impuestos"
+            ],
+            "postura_politica": "Alineado con una agenda de firmeza punitiva, destacando el traspaso de presos y la adecuación de la normativa penal juvenil en sintonía con las políticas nacionales de orden.",
+            "frase_fuerte": "LA POLICÍA ESTÁ PARA CUIDAR A LOS PORTEÑOS DE BIEN, NO A LOS PRESOS."
+        },
+        {
+            "gobernador": "@RaulJalil_ok (Catamarca)",
+            "temas_mencionados": [
+                "Minería",
+                "Infraestructura",
+                "Inversiones"
+            ],
+            "postura_politica": "Perfil dialoguista enfocado en la atracción de inversiones mineras, el desarrollo de infraestructura vial y la articulación institucional con Nación y el sector privado.",
+            "frase_fuerte": "Transformar los recursos de la minería en más infraestructura para la provincia es acercar conectividad y progreso a los catamarqueños."
+        },
+        {
+            "gobernador": "@LeandroZdero (Chaco)",
+            "temas_mencionados": [
+                "Seguridad",
+                "Acuerdos fiscales",
+                "Infraestructura"
+            ],
+            "postura_politica": "Gestión enfocada en la seguridad pública, la recomposición de cuentas provinciales tras acuerdos con Nación y la ejecución de obras viales largamente postergadas.",
+            "frase_fuerte": "Nos reunimos con el Jefe de Gabinete @diegosantilli y el Ministro de Economía de la Nación @LuisCaputoAR para suscribir un convenio de compensación de deudas..."
+        },
+        {
+            "gobernador": "@NachoTorresCH (Chubut)",
+            "temas_mencionados": [
+                "Plan de viviendas",
+                "Alivio financiero",
+                "Infraestructura"
+            ],
+            "postura_politica": "Impulsa un fuerte plan de obra pública local (Plan Galina) y amplía herramientas de alivio financiero para familias y trabajadores en articulación con la banca pública.",
+            "frase_fuerte": "En el marco del Plan Galina, recuperamos y finalizamos con recursos propios el ex [...] de Trelew, donde junto a @gerardomerinotw Merino entregamos 48 viviendas..."
+        },
+        {
+            "gobernador": "@MartinLlaryora (Córdoba)",
+            "temas_mencionados": [
+                "Modelo productivo",
+                "Retenciones",
+                "Baja de impuestos"
+            ],
+            "postura_politica": "Posicionamiento crítico de la macroeconomía nacional exigiendo la baja de retenciones, impulsando biocombustibles y consolidando un modelo provincial de baja impositiva y apoyo al campo y la industria.",
+            "frase_fuerte": "Argentina necesita un modelo productivo que genere puestos de trabajo."
+        },
+        {
+            "gobernador": "@gustavovaldesok (Corrientes)",
+            "temas_mencionados": [
+                "Democracia",
+                "Gestión legislativa"
+            ],
+            "postura_politica": "Enfoque institucional centrado en la conmemoración democrática y el inicio de sesiones extraordinarias para ordenar la agenda legislativa provincial.",
+            "frase_fuerte": "Defensor de la Constitución Nacional y promotor de los derechos humanos y la participación política, en su memoria conmemoramos el Día de la Democracia 🇦🇷"
+        },
+        {
+            "gobernador": "@frigeriorogelio (Entre Ríos)",
+            "temas_mencionados": [
+                "Ficha Limpia",
+                "Transparencia",
+                "Infraestructura"
+            ],
+            "postura_politica": "Enarbola las banderas de la transparencia institucional y la reforma política, destacando la sanción de Ficha Limpia y la atracción de inversiones privadas.",
+            "frase_fuerte": "Hoy es un día histórico para nuestra provincia. La Legislatura sancionó Ficha Limpia, el proyecto que impulsamos desde el gobierno como parte de la reforma política de Entre Ríos."
+        },
+        {
+            "gobernador": "@gildoinsfran (Formosa)",
+            "temas_mencionados": [
+                "Trabajadores sociales",
+                "Cultura",
+                "Gestión provincial"
+            ],
+            "postura_politica": "Discurso centrado en reivindicar la presencia del Estado provincial, las tradiciones comunitarias y el rol de los trabajadores estatales en un marco de fuerte identidad justicialista.",
+            "frase_fuerte": "Mi reconocimiento a quienes con amor, vocación y sensibilidad social, trabajan diariamente acompañando a quienes más lo necesitan..."
+        },
+        {
+            "gobernador": "@carlossadirjuy (Jujuy)",
+            "temas_mencionados": [
+                "Turismo",
+                "Litio",
+                "Reconocimientos internacionales"
+            ],
+            "postura_politica": "Promoción internacional del turismo y consolidación del desarrollo del litio y los recursos hídricos en el marco de la integración regional y federal.",
+            "frase_fuerte": "En el marco de su visita, celebramos el reconocimiento internacional de Maimará y Caspalá como dos de los mejores pueblos turísticos del mundo."
+        },
+        {
+            "gobernador": "@ZiliottoSergio (La Pampa)",
+            "temas_mencionados": [
+                "Defensa judicial de recursos",
+                "Acuerdos con ANSES",
+                "Obra pública"
+            ],
+            "postura_politica": "Defensa intransigente del federalismo fiscal y los recursos provinciales, articulando demandas judiciales ante la Corte Suprema y sosteniendo la obra pública con fondos propios.",
+            "frase_fuerte": "𝗔𝗵𝗶́ 𝗲𝘀𝘁𝗮𝗿𝗲𝗺𝗼𝘀, 𝘂𝗻𝗮 𝘃𝗲𝘇 𝗺𝗮́𝘀, 𝗗𝗲𝗳𝗲𝗻𝗱𝗶𝗲𝗻𝗱𝗼 𝗟𝗮 𝗣𝗮𝗺𝗽𝗮."
+        },
+        {
+            "gobernador": "@QuintelaRicardo (La Rioja)",
+            "temas_mencionados": [
+                "Libertad de expresión",
+                "Críticas al Gobierno nacional",
+                "Derechos humanos"
+            ],
+            "postura_politica": "Fuerte confrontación política con la administración de Javier Milei en defensa de la libertad de expresión, los derechos humanos y el rol regulador del Estado.",
+            "frase_fuerte": "Repudio absoluto al autoritarismo y a toda forma de violencia contra la libertad de expresión y pensamiento."
+        },
+        {
+            "gobernador": "@alfredocornejo (Mendoza)",
+            "temas_mencionados": [
+                "Turismo",
+                "Minería",
+                "Capacitación tecnológica"
+            ],
+            "postura_politica": "Apuesta firme por la reactivación minera, la modernización tecnológica y la consolidación de Mendoza como polo turístico y logístico internacional.",
+            "frase_fuerte": "Mendoza tiene reglas claras, previsibilidad y controles. Ese es el camino para atraer inversiones, cuidar el ambiente y generar oportunidades de desarrollo y empleo para los mendocinos."
+        },
+        {
+            "gobernador": "@passalacquaok (Misiones)",
+            "temas_mencionados": [
+                "Historia provincial",
+                "Infraestructura",
+                "Sectores productivos"
+            ],
+            "postura_politica": "Perfil localista enfocado en la reivindicación de la identidad misionera, la ejecución de obra pública con recursos propios y el diálogo permanente con los sectores productivos.",
+            "frase_fuerte": "Celebramos el día en que Misiones se convirtió en provincia, fruto del esfuerzo y la lucha de tantas generaciones."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa (Neuquén)",
+            "temas_mencionados": [
+                "Educación técnica",
+                "Infraestructura",
+                "Seguridad"
+            ],
+            "postura_politica": "Gestión enfocada en la redistribución de los recursos hidrocarburíferos hacia la infraestructura educativa, la seguridad y la descentralización municipal.",
+            "frase_fuerte": "Estamos consolidando un modelo que redistribuye los recursos de los neuquinos hacia donde tienen que ir."
+        },
+        {
+            "gobernador": "@Weretilneck (Río Negro)",
+            "temas_mencionados": [
+                "Energía y GNL",
+                "Viviendas",
+                "Obra pública"
+            ],
+            "postura_politica": "Alineado con los grandes proyectos energéticos nacionales (Vaca Muerta y GNL), complementados con una fuerte inversión provincial en infraestructura habitacional y vial.",
+            "frase_fuerte": "Río Negro tiene rumbo y tiene futuro."
+        },
+        {
+            "gobernador": "@GustavoSaenzOK (Salta)",
+            "temas_mencionados": [
+                "Viviendas",
+                "Infraestructura ferroviaria",
+                "Salud"
+            ],
+            "postura_politica": "Gestión orientada a la federalización de los recursos, la concreción de obras estratégicas como los ramales C-14 y C-15 y la entrega de soluciones habitacionales.",
+            "frase_fuerte": "Siempre me van a encontrar defendiendo los derechos de los salteños, especialmente de quienes más lo necesiten."
+        },
+        {
+            "gobernador": "@DrMarceloOrrego (San Juan)",
+            "temas_mencionados": [
+                "Inversiones mineras",
+                "Desarrollo productivo",
+                "Vínculos internacionales"
+            ],
+            "postura_politica": "Impulso decidido al megaproyecto minero de Vicuña y a la vinculación comercial internacional para transformar la inversión en empleo local.",
+            "frase_fuerte": "Estamos construyendo el futuro de San Juan, con más producción, trabajo y desarrollo para nuestra tierra."
+        },
+        {
+            "gobernador": "@claudiojpoggi (San Luis)",
+            "temas_mencionados": [
+                "Viviendas",
+                "Regularización dominial",
+                "Salud"
+            ],
+            "postura_politica": "Enfoque territorial intensivo en la entrega de viviendas, escrituras y optimización de servicios de salud y recursos hídricos en el interior provincial.",
+            "frase_fuerte": "El CAMBIO que comenzamos juntos en San Luis el 10/12/2023, lo tenemos que consolidar juntos !!"
+        },
+        {
+            "gobernador": "@ClaudioVidalSer (Santa Cruz)",
+            "temas_mencionados": [
+                "Recuperación de tierras",
+                "Producción",
+                "Infraestructura energética"
+            ],
+            "postura_politica": "Discurso confrontativo con el pasado político provincial, enfocado en la recuperación de bienes vinculados a la corrupción para destinarlos a la producción y la energía.",
+            "frase_fuerte": "Lo que la corrupción le robó a Santa Cruz vuelve a los santacruceños."
+        },
+        {
+            "gobernador": "@maxipullaro (Santa Fe)",
+            "temas_mencionados": [
+                "Seguridad",
+                "Baja de homicidios",
+                "Obra pública"
+            ],
+            "postura_politica": "Liderazgo anclado en los resultados positivos en materia de seguridad, la lucha contra el narcotráfico y una masiva inversión en obra pública y logística.",
+            "frase_fuerte": "Lo primero que nos pidieron fue terminar con la violencia y recuperar la paz. Y decidimos hacer lo que había que hacer: enfrentar al crimen organizado de frente."
+        },
+        {
+            "gobernador": "@EliasSuarezSDE (Santiago del Estero)",
+            "temas_mencionados": [
+                "Conectividad aérea",
+                "Reforma policial",
+                "Inversión productiva"
+            ],
+            "postura_politica": "Gestión enfocada en la mejora de la conectividad, la modernización de la seguridad pública y la inserción internacional de la matriz agroindustrial provincial.",
+            "frase_fuerte": "Esta nueva ruta mejora nuestra conectividad, impulsa el turismo y posiciona a la provincia en el Norte Grande, el país y la región."
+        },
+        {
+            "gobernador": "@gustavomelella (Tierra del Fuego)",
+            "temas_mencionados": [
+                "Soberanía",
+                "Defensa del puerto",
+                "Diversificación productiva"
+            ],
+            "postura_politica": "Resistencia activa a las intervenciones nacionales en la provincia, defendiendo la soberanía sobre los recursos locales, la industria electrónica y la administración del puerto.",
+            "frase_fuerte": "Defender nuestro puerto es defender el trabajo, el desarrollo y la soberanía. Y en ese camino nos van a encontrar siempre unidos."
+        },
+        {
+            "gobernador": "@OsvaldoJaldo (Tucumán)",
+            "temas_mencionados": [
+                "Reapertura de mercados",
+                "Acuerdos fiscales con Nación",
+                "Obra pública"
+            ],
+            "postura_politica": "Pragmatismo político que combina el ordenamiento fiscal mediante acuerdos con la Casa Rosada y una fuerte gestión territorial enfocada en la producción azucarera y la obra pública.",
+            "frase_fuerte": "Defender los intereses de Tucumán también significa sentarnos a dialogar, resolver lo que llevaba años pendiente y cuidar los recursos de nuestra provincia."
+        }
+    ]
+}
