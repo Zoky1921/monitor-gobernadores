@@ -1,0 +1,302 @@
+{
+    "clima_general": "ESTABLE",
+    "resumen_ejecutivo": "Los gobernadores provinciales concentraron su agenda pública en la inauguración de obras de infraestructura local, la entrega de viviendas y el fortalecimiento de los servicios de seguridad y salud de sus respectivas administraciones. En paralelo, varios mandatarios destacaron avances en materia de financiamiento provincial, la puesta en valor de recursos estratégicos regionales y la coordinación institucional con municipios, consolidando un perfil de gestión territorial en la antesala del cierre de año.",
+    "analisis_profundo": "La jornada política federal muestra un claro predominio de la gestión territorial y la inauguración de obras públicas provinciales, evidenciando una estrategia común de los mandatarios provinciales por mostrar resultados de gestión en áreas sensibles como seguridad, salud y hábitat. Gobernadores como Axel Kicillof (Buenos Aires), Osvaldo Jaldo (Tucumán), Maximiliano Pullaro (Santa Fe), Claudio Poggi (San Luis), Ignacio Torres (Chubut), Alberto Weretilneck (Río Negro) y Elías Suárez (Santiago del Estero) focalizaron sus comunicaciones en el egreso de nuevos efectivos policiales, la entrega de equipamiento y la inauguración de edificios escolares y sanitarios. Esta centralidad en la seguridad pública responde a una demanda ciudadana constante y a la necesidad de los ejecutivos provinciales de consolidar su presencia en el territorio. En paralelo, mandatarios con inserción en economías regionales y recursos estratégicos, como Raúl Jalil (Catamarca), Gustavo Sáenz (Salta) y Marcelo Orrego (San Juan), enfatizaron los avances en materia de minería, energía y corredores bioceánicos, destacando la llegada de inversiones y la articulación con el sector privado y organismos internacionales. Por su parte, gobernadores como Sergio Ziliotto (La Pampa) y Ricardo Quintela (La Rioja) remarcaron la defensa del rol del Estado provincial, la asistencia a sectores vulnerables y la ejecución de recursos propios frente al escenario nacional. La agenda federal, por lo tanto, se desacopla transitoriamente de la confrontación macroeconómica directa con la Nación y se repliega sobre la administración local, el ordenamiento fiscal y la exhibición de respuestas concretas a las demandas de sus comunidades.",
+    "temas_calientes": [
+        {
+            "tema": "Fortalecimiento y graduación de fuerzas de seguridad provinciales",
+            "gobernadores_involucrados": [
+                "@Kicillofok",
+                "@jorgemacri",
+                "@NachoTorresCH",
+                "@Rolo_Figueroa",
+                "@Weretilneck",
+                "@EliasSuarezSDE",
+                "@OsvaldoJaldo",
+                "@claudiojpoggi"
+            ]
+        },
+        {
+            "tema": "Inversión en infraestructura habitacional y entrega de viviendas",
+            "gobernadores_involucrados": [
+                "@RaulJalil_ok",
+                "@NachoTorresCH",
+                "@ZiliottoSergio",
+                "@GustavoSaenzOK",
+                "@DrMarceloOrrego",
+                "@claudiojpoggi",
+                "@ClaudioVidalSer",
+                "@OsvaldoJaldo"
+            ]
+        },
+        {
+            "tema": "Desarrollo minero, energético y consolidación de corredores logísticos",
+            "gobernadores_involucrados": [
+                "@RaulJalil_ok",
+                "@carlossadirjuy",
+                "@Weretilneck",
+                "@GustavoSaenzOK",
+                "@DrMarceloOrrego",
+                "@ClaudioVidalSer",
+                "@maxipullaro"
+            ]
+        },
+        {
+            "tema": "Ampliación y mejora de la infraestructura sanitaria y hospitalaria",
+            "gobernadores_involucrados": [
+                "@Kicillofok",
+                "@MartinLlaryora",
+                "@Weretilneck",
+                "@GustavoSaenzOK",
+                "@claudiojpoggi",
+                "@OsvaldoJaldo"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@maxipullaro",
+        "texto": "Hoy se cumplen tres años de gestión, y es momento de rendir cuentas. Los santafesinos, con su voto, nos dieron un mandato claro, y cada día de gobierno trabajamos para cumplirlo y consolidarlo. Lo primero que nos pidieron fue terminar con la violencia y recuperar la paz. Y decidimos hacer lo que había que hacer: enfrentar al crimen organizado de frente. Los homicidios en Rosario bajaron un 70%, el número más bajo del siglo. Tiramos abajo más de 160 búnkers, aislamos a los jefes narco y pusimos en la calle más de 2.700 patrulleros nuevos y más de 6.000 cámaras que siguen al delincuente hasta encontrarlo.",
+        "por_que_es_clave": "El gobernador sintetiza el balance de tres años de gestión poniendo el foco en la política de seguridad y la reducción de indicadores delictivos en un distrito clave como Santa Fe.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Kicillofok",
+            "temas_mencionados": [
+                "Seguridad",
+                "Policía",
+                "Economía"
+            ],
+            "postura_politica": "Cuestiona duramente el plan económico nacional y destaca la incorporación de nuevos oficiales de policía en la provincia.",
+            "frase_fuerte": "No vamos a tolerar ningún hecho de corrupción."
+        },
+        {
+            "gobernador": "@jorgemacri",
+            "temas_mencionados": [
+                "Seguridad",
+                "Inversiones",
+                "Legislatura"
+            ],
+            "postura_politica": "Defiende la política de seguridad y orden público en la Ciudad, destacando la baja de tasas delictivas y la llegada de inversiones.",
+            "frase_fuerte": "No vamos a pedir perdón por cuidar a los porteños."
+        },
+        {
+            "gobernador": "@RaulJalil_ok",
+            "temas_mencionados": [
+                "Vivienda",
+                "Bono salarial",
+                "Energía"
+            ],
+            "postura_politica": "Enfatiza la entrega de soluciones habitacionales, el otorgamiento de bonos provinciales y el impulso a proyectos de energías renovables.",
+            "frase_fuerte": "Tenemos claro para qué hacemos el esfuerzo de mantener una provincia con sus cuentas ordenadas: para que, aun en tiempos difíciles, Catamarca pueda cumplir con sus trabajadores y acompañar a sus familias."
+        },
+        {
+            "gobernador": "@LeandroZdero",
+            "temas_mencionados": [
+                "Obras públicas",
+                "Seguridad",
+                "Deuda"
+            ],
+            "postura_politica": "Subraya la ejecución de obras viales, la reconstrucción de comisarías y el ordenamiento financiero acordado con Nación.",
+            "frase_fuerte": "Además trabajamos sobre planificación para 2027 con cuentas ordenadas y previsibilidad financiera como también obras para Chaco."
+        },
+        {
+            "gobernador": "@NachoTorresCH",
+            "temas_mencionados": [
+                "Viviendas",
+                "Turismo",
+                "Infraestructura"
+            ],
+            "postura_politica": "Destaca la entrega de viviendas a trabajadores esenciales y el desarrollo de obras de infraestructura en municipios del interior a través del Plan Galina.",
+            "frase_fuerte": "Porque cuando trabajamos espalda con espalda, los sueños que parecían imposibles empiezan a convertirse en realidad."
+        },
+        {
+            "gobernador": "@MartinLlaryora",
+            "temas_mencionados": [
+                "Salud",
+                "Educación",
+                "Gestión"
+            ],
+            "postura_politica": "Reivindica el rol activo del Estado provincial en salud y educación frente a la retirada de prestaciones nacionales.",
+            "frase_fuerte": "En los momentos más difíciles, es cuando más presente tiene que estar el Estado para cuidar a nuestra gente."
+        },
+        {
+            "gobernador": "@gustavovaldesok",
+            "temas_mencionados": [
+                "Democracia",
+                "Efemérides"
+            ],
+            "postura_politica": "Conmemora fechas históricas institucionales vinculadas al retorno de la democracia en el país.",
+            "frase_fuerte": "Defensor de la Constitución Nacional y promotor de los derechos humanos y la participación política, en su memoria conmemoramos el Día de la Democracia"
+        },
+        {
+            "gobernador": "@frigeriorogelio",
+            "temas_mencionados": [
+                "Inversión",
+                "Producción"
+            ],
+            "postura_politica": "Promueve la competitividad provincial y la creación de agencias de desarrollo orientadas a respaldar al sector productivo privado.",
+            "frase_fuerte": "Queremos una Entre Ríos que compita, que atraiga inversiones y que exporte cada vez más."
+        },
+        {
+            "gobernador": "@gildoinsfran",
+            "temas_mencionados": [
+                "Efemérides",
+                "Trabajadores sociales"
+            ],
+            "postura_politica": "Reconoce la labor social y comunitaria de los trabajadores provinciales en el marco de las políticas estatales.",
+            "frase_fuerte": "Mi reconocimiento a quienes con amor, vocación y sensibilidad social, trabajan diariamente acompañando a quienes más lo necesitan"
+        },
+        {
+            "gobernador": "@carlossadirjuy",
+            "temas_mencionados": [
+                "Innovación",
+                "Turismo",
+                "Tecnología"
+            ],
+            "postura_politica": "Apuesta por la vinculación institucional en ciencia, tecnología y el desarrollo sostenido de la actividad turística y minera.",
+            "frase_fuerte": "En Jujuy seguimos trabajando por el desarrollo del litio"
+        },
+        {
+            "gobernador": "@ZiliottoSergio",
+            "temas_mencionados": [
+                "Cooperativismo",
+                "Energía",
+                "Justicia"
+            ],
+            "postura_politica": "Reafirma la alianza estratégica entre el Estado y el cooperativismo local, y anticipa la defensa de los recursos hídricos provinciales.",
+            "frase_fuerte": "Defender el cooperativismo es defender nuestra identidad y nuestro modelo de provincia."
+        },
+        {
+            "gobernador": "@QuintelaRicardo",
+            "temas_mencionados": [
+                "Empleo",
+                "Derechos humanos",
+                "Federalismo"
+            ],
+            "postura_politica": "Cuestiona las políticas de ajuste nacional y promueve la construcción colectiva y la unidad regional frente a la crisis.",
+            "frase_fuerte": "La defensa de los trabajadores, la soberanía y el federalismo necesita de una construcción colectiva que reúna a los sectores políticos y sociales comprometidos con nuestra región."
+        },
+        {
+            "gobernador": "@alfredocornejo",
+            "temas_mencionados": [
+                "Seguridad",
+                "Política criminal",
+                "Turismo"
+            ],
+            "postura_politica": "Presenta estudios sobre el impacto económico de la reiteración delictiva y aboga por respuestas firmes desde el poder judicial.",
+            "frase_fuerte": "Le pusimos números al costo de la puerta giratoria de los delincuentes, los maleantes que entran y salen."
+        },
+        {
+            "gobernador": "@passalacquaok",
+            "temas_mencionados": [
+                "Adultos mayores",
+                "Salarios",
+                "Turismo"
+            ],
+            "postura_politica": "Anuncia la fecha de acreditación de haberes y aguinaldos, y fomenta programas recreativos e inclusivos para adultos mayores.",
+            "frase_fuerte": "Informo que el sábado 19 de diciembre estará acreditado el Sueldo Anual Complementario de los jubilados, pensionados, retirados provinciales y de los empleados públicos activos del Estado provincial."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa",
+            "temas_mencionados": [
+                "Cultura",
+                "Infraestructura",
+                "Vialidad"
+            ],
+            "postura_politica": "Inaugura obras estratégicas de conectividad vial e infraestructura cultural para acompañar el crecimiento demográfico y productivo.",
+            "frase_fuerte": "Reactivamos esta obra que estaba paralizada, la mejoramos y la terminamos. Seguimos transformando recursos en infraestructura para acompañar el crecimiento de Neuquén."
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Producción",
+                "Seguridad",
+                "Infraestructura"
+            ],
+            "postura_politica": "Incentiva el financiamiento a PyMEs locales, la modernización de comunicaciones policiales y el desarrollo de economías regionales.",
+            "frase_fuerte": "Creamos FOGARÍO para que la falta de garantías no sea un impedimento para quienes quieren invertir, producir y crecer en nuestra provincia."
+        },
+        {
+            "gobernador": "@GustavoSaenzOK",
+            "temas_mencionados": [
+                "Viviendas",
+                "Salud",
+                "Pensiones"
+            ],
+            "postura_politica": "Gestiona soluciones habitacionales y logra prórrogas y garantías para beneficiarios de pensiones no contributivas en zonas vulnerables.",
+            "frase_fuerte": "Detrás de cada una de esas llaves hay años de esfuerzo, sueños y esperanzas."
+        },
+        {
+            "gobernador": "@DrMarceloOrrego",
+            "temas_mencionados": [
+                "Vivienda",
+                "Minería",
+                "Créditos"
+            ],
+            "postura_politica": "Lanza nuevos programas de créditos habitacionales para potenciar el empleo local y capitaliza el impacto de las inversiones mineras.",
+            "frase_fuerte": "Estamos construyendo el futuro de San Juan, con más producción, trabajo y desarrollo para nuestra tierra."
+        },
+        {
+            "gobernador": "@claudiojpoggi",
+            "temas_mencionados": [
+                "Seguridad",
+                "Infraestructura",
+                "Viviendas"
+            ],
+            "postura_politica": "Inaugura obras de servicios básicos, entrega de viviendas y formaliza incorporaciones a las fuerzas de seguridad provinciales.",
+            "frase_fuerte": "El CAMBIO que comenzamos juntos en San Luis el 10/12/2023, lo tenemos que consolidar juntos !!"
+        },
+        {
+            "gobernador": "@ClaudioVidalSer",
+            "temas_mencionados": [
+                "Infraestructura",
+                "Energía",
+                "Producción"
+            ],
+            "postura_politica": "Enfatiza la reactivación de obras paralizadas y la recuperación de recursos productivos provinciales.",
+            "frase_fuerte": "Obra que se inicia, obra que se termina."
+        },
+        {
+            "gobernador": "@maxipullaro",
+            "temas_mencionados": [
+                "Gestión",
+                "Seguridad",
+                "Educación"
+            ],
+            "postura_politica": "Realiza un balance positivo de gestión a tres años de asumir, destacando la baja de homicidios y la inversión en educación y obra pública.",
+            "frase_fuerte": "Sin orden en las calles no había obra ni desarrollo posible."
+        },
+        {
+            "gobernador": "@EliasSuarezSDE",
+            "temas_mencionados": [
+                "Seguridad",
+                "Educación",
+                "Conectividad"
+            ],
+            "postura_politica": "Destaca la inversión presupuestaria en educación y la ampliación de capacidades operativas y tecnológicas de la policía provincial.",
+            "frase_fuerte": "La seguridad es un servicio indelegable del Estado. Por eso seguimos invirtiendo en formación y en más presencia policial en cada rincón de la provincia."
+        },
+        {
+            "gobernador": "@gustavomelella",
+            "temas_mencionados": [
+                "Cooperación",
+                "Producción",
+                "Soberanía"
+            ],
+            "postura_politica": "Impulsa acuerdos técnicos para diversificar la matriz productiva y ratifica el reclamo por la administración provincial del Puerto de Ushuaia.",
+            "frase_fuerte": "Defender nuestro puerto es defender el trabajo, el desarrollo y la soberanía."
+        },
+        {
+            "gobernador": "@OsvaldoJaldo",
+            "temas_mencionados": [
+                "Seguridad",
+                "Infraestructura",
+                "Salarios"
+            ],
+            "postura_politica": "Anuncia operativos de seguridad festivos, desembolsos financieros para salarios y aguinaldos, y la inauguración de obras de conectividad.",
+            "frase_fuerte": "Administrar con responsabilidad los recursos públicos significa establecer prioridades y dar respuestas concretas a las necesidades de nuestra gente."
+        }
+    ]
+}
