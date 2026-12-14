@@ -1,0 +1,55 @@
+{
+    "clima_general": "ESTABLE",
+    "resumen_ejecutivo": "Los gobernadores provinciales concentraron su agenda pública en la gestión local, la inauguración de obras de infraestructura, la firma de convenios energéticos y el anuncio de bonos y pagos de aguinaldos para el sector público de cara a las fiestas. Mandatarios como Osvaldo Jaldo (Tucumán), Raúl Jalil (Catamarca), Gustavo Valdés (Corrientes) y Sergio Ziliotto (La Pampa) destacaron la firma de acuerdos con la Nación y el fortalecimiento de las cuentas provinciales, mientras que otros referentes como Maximiliano Pullaro (Santa Fe) y Jorge Macri (Ciudad de Buenos Aires) enfatizaron las políticas de seguridad y orden público.",
+    "analisis_profundo": "La jornada del 14 de diciembre de 2026 muestra un federalismo enfocado firmemente en la administración subnacional y la gestión de recursos propios frente al escenario macroeconómico nacional. Varios gobernadores aprovecharon el cierre de año para realizar balances de gestión tras cumplir tres años de mandato, destacando la concreción de obras públicas con fondos provinciales o mediante convenios específicos con la Nación. En el plano institucional, destacan la asunción de Gustavo Valdés (Corrientes) al frente de la UCR provincial y los anuncios financieros de Osvaldo Jaldo (Tucumán) y Raúl Jalil (Catamarca) respecto al pago de bonos extraordinarios y aguinaldos para trabajadores estatales. Paralelamente, la agenda productiva y energética mantiene un rol central, con avances en proyectos de energías renovables, Vaca Muerta y rondas de negociaciones del RIGI, evidenciando una estrategia dual donde los mandatarios combinan la autonomía en la gestión local con la articulación pragmática con el Ejecutivo nacional.",
+    "temas_calientes": [
+        {
+            "tema": "Gestión económica de fin de año y pago de bonos estatales",
+            "gobernadores_involucrados": [
+                "@RaulJalil_ok",
+                "@OsvaldoJaldo"
+            ]
+        },
+        {
+            "tema": "Fortalecimiento institucional y conducción partidaria",
+            "gobernadores_involucrados": [
+                "@gustavovaldesok"
+            ]
+        },
+        {
+            "tema": "Infraestructura energética y desarrollo productivo provincial",
+            "gobernadores_involucrados": [
+                "@ZiliottoSergio"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@gustavovaldesok (Corrientes)",
+        "texto": "Asumo, con profundo orgullo y gratitud, la responsabilidad de volver a presidir la @UCRCorrientesok gracias al respaldo de los correligionarios de toda la provincia.",
+        "por_que_es_clave": "Marca el posicionamiento político interno del radicalismo en una provincia clave del norte argentino y su proyección de cara al escenario nacional.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@gustavovaldesok",
+            "temas_mencionados": [
+                "Política partidaria",
+                "Democracia interna",
+                "UCR"
+            ],
+            "postura_politica": "Asumió la presidencia de la Unión Cívica Radical en Corrientes, reafirmando la vigencia de la vida institucional y proyectando un rol protagónico del radicalismo en el escenario federal.",
+            "frase_fuerte": "Asumo, con profundo orgullo y gratitud, la responsabilidad de volver a presidir la @UCRCorrientesok gracias al respaldo de los correligionarios de toda la provincia."
+        },
+        {
+            "gobernador": "@ZiliottoSergio",
+            "temas_mencionados": [
+                "Energías renovables",
+                "Inversión mixta",
+                "Soberanía energética"
+            ],
+            "postura_politica": "Enfatiza el rol de la inversión pública y privada en infraestructura energética para consolidar la autonomía de la provincia frente al desfinanciamiento nacional.",
+            "frase_fuerte": "Defender La Pampa también implica fortalecer nuestra autonomía energética y generar las condiciones para nuestro desarrollo productivo."
+        }
+    ]
+}
