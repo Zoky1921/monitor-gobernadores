@@ -1,0 +1,190 @@
+{
+    "clima_general": "ESTABLE",
+    "resumen_ejecutivo": "Los gobernadores provinciales concentraron su agenda pública en la inauguración de infraestructura vial, la ejecución de obras de saneamiento y la firma de convenios orientados a fortalecer el desarrollo productivo y la seguridad regional, priorizando la gestión local y la articulación con el sector privado frente a un escenario macroeconómico complejo.",
+    "analisis_profundo": "La dinámica federal de la jornada muestra a los mandatarios provinciales volcados de lleno a la gestión territorial y a la inauguración de obras públicas financiadas con recursos propios, bonos provinciales y alianzas estratégicas con el sector privado, evitando la confrontación directa con la administración nacional. Se observa un denominador común en la agenda de los gobernadores vinculado al fortalecimiento de la infraestructura vial, la provisión de servicios básicos como agua y gas, y la inversión en seguridad mediante la incorporación de nuevos agentes policiales y equipamiento tecnológico. En paralelo, mandatarios como Martín Llaryora (Córdoba) y Raúl Jalil (Catamarca) impulsan activamente el debate legislativo en torno a los biocombustibles y la minería, buscando consolidar bloques regionales de competitividad económica. Por su parte, la administración de recursos estratégicos y la reactivación de obras paralizadas configuran el eje central de las administraciones provinciales para sostener el nivel de actividad y empleo en sus respectivos distritos, consolidando un perfil de gestión autónomo y pragmático de cara al cierre del año.",
+    "temas_calientes": [
+        {
+            "tema": "Inauguración y mejora de infraestructura vial y conectividad",
+            "gobernadores_involucrados": [
+                "@RaulJalil_ok",
+                "@LeandroZdero",
+                "@Rolo_Figueroa",
+                "@Weretilneck",
+                "@OsvaldoJaldo"
+            ]
+        },
+        {
+            "tema": "Impulso a la producción, biocombustibles y economías regionales",
+            "gobernadores_involucrados": [
+                "@RaulJalil_ok",
+                "@MartinLlaryora"
+            ]
+        },
+        {
+            "tema": "Inversión en seguridad pública y egreso de nuevos efectivos policiales",
+            "gobernadores_involucrados": [
+                "@MartinLlaryora",
+                "@EliasSuarezSDE",
+                "@gustavomelella",
+                "@OsvaldoJaldo"
+            ]
+        },
+        {
+            "tema": "Ampliación de servicios básicos, agua potable y gas en municipios",
+            "gobernadores_involucrados": [
+                "@NachoTorresCH",
+                "@ClaudioVidalSer",
+                "@Weretilneck"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@MartinLlaryora",
+        "texto": "VOTAR POR LA LEY DE BIOCOMBUSTIBLES ES VOTAR POR EL DESARROLLO DE ARGENTINA",
+        "por_que_es_clave": "El gobernador marca agenda nacional exigiendo al Congreso la sanción definitiva de la ley de biocombustibles para dar previsibilidad a la producción del interior.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@RaulJalil_ok",
+            "temas_mencionados": [
+                "Infraestructura vial",
+                "Minería",
+                "Desarrollo productivo"
+            ],
+            "postura_politica": "Enfocado en la inauguración de rutas y plantas de litio, destacando el impacto de herramientas como el RIGI para acelerar inversiones internacionales.",
+            "frase_fuerte": "Catamarca cierra el 2026 con cuatro nuevas plantas de litio en producción."
+        },
+        {
+            "gobernador": "@LeandroZdero",
+            "temas_mencionados": [
+                "Infraestructura",
+                "Seguridad rural",
+                "Pavimentación"
+            ],
+            "postura_politica": "Prioriza la ejecución de obras viales largamente postergadas y el fortalecimiento de los destacamentos policiales rurales en toda la provincia.",
+            "frase_fuerte": "Así está quedando la avenida Soberanía Nacional en la primera de sus cuatro etapas."
+        },
+        {
+            "gobernador": "@NachoTorresCH",
+            "temas_mencionados": [
+                "Servicios básicos",
+                "Agua potable",
+                "Infraestructura sanitaria"
+            ],
+            "postura_politica": "Destaca la solución de demandas históricas de infraestructura básica y habitacional en localidades postergadas de la meseta chubutense.",
+            "frase_fuerte": "Durante mucho tiempo, hubo gobiernos que entregaban lotes y viviendas sin servicios. Nosotros elegimos hacer las cosas de otra manera."
+        },
+        {
+            "gobernador": "@MartinLlaryora",
+            "temas_mencionados": [
+                "Biocombustibles",
+                "Infraestructura municipal",
+                "Desarrollo productivo"
+            ],
+            "postura_politica": "Reclama previsibilidad legislativa para los biocombustibles y promueve un modelo de articulación público-privada para potenciar el interior productivo.",
+            "frase_fuerte": "Votar por la ley de biocombustibles es votar por el desarrollo de Argentina."
+        },
+        {
+            "gobernador": "@frigeriorogelio",
+            "temas_mencionados": [
+                "Economía del conocimiento",
+                "Inversiones tecnológicas",
+                "Infraestructura"
+            ],
+            "postura_politica": "Consolida a la provincia como polo tecnológico mediante regímenes de promoción y atracción de inversiones privadas de alto valor agregado.",
+            "frase_fuerte": "Entre Ríos se consolida como destino de inversiones tecnológicas."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa",
+            "temas_mencionados": [
+                "Seguridad",
+                "Infraestructura vial",
+                "Vaca Muerta"
+            ],
+            "postura_politica": "Enfatiza la inversión en seguridad, la conectividad vial y el desarrollo logístico vinculado al crecimiento de Vaca Muerta.",
+            "frase_fuerte": "El modelo neuquino se refleja en la inversión en seguridad."
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Obras viales",
+                "Infraestructura energética",
+                "Servicios públicos"
+            ],
+            "postura_politica": "Ratifica la decisión provincial de asumir el mantenimiento de rutas nacionales abandonadas mediante la utilización de fondos del bono petrolero.",
+            "frase_fuerte": "Los gobiernos nacionales dejaron obras abandonadas en las rutas 22 y 151. Había que intervenir de urgencia y como Provincia tomamos la decisión de hacernos cargo."
+        },
+        {
+            "gobernador": "@DrMarceloOrrego",
+            "temas_mencionados": [
+                "Minería",
+                "Tecnología",
+                "Desarrollo económico"
+            ],
+            "postura_politica": "Impulsa la modernización y transparencia en la actividad minera mediante herramientas digitales de impacto social y económico.",
+            "frase_fuerte": "Planificar con información, incorporar tecnología y fortalecer la transparencia son fundamentales para que el crecimiento de la minería se traduzca en más trabajo."
+        },
+        {
+            "gobernador": "@claudiojpoggi",
+            "temas_mencionados": [
+                "Salud pública",
+                "Adicciones",
+                "Vivienda"
+            ],
+            "postura_politica": "Inaugura infraestructura sanitaria largamente paralizada y profundiza políticas de regularización dominial y contención social.",
+            "frase_fuerte": "Inauguramos esta tarde el CDA - Centro Deshabituación a los Consumos Problemáticos y Adicciones."
+        },
+        {
+            "gobernador": "@ClaudioVidalSer",
+            "temas_mencionados": [
+                "Infraestructura comunal",
+                "Recuperación de espacios",
+                "Gestión local"
+            ],
+            "postura_politica": "Enfocado en la recuperación de edificios públicos abandonados para transformarlos en albergues y centros comunitarios.",
+            "frase_fuerte": "Recuperamos la antigua escuela hogar para concretar el albergue comunal de Lago Posadas."
+        },
+        {
+            "gobernador": "@maxipullaro",
+            "temas_mencionados": [
+                "Infraestructura escolar",
+                "Educación",
+                "Obras públicas"
+            ],
+            "postura_politica": "Destaca la inversión descentralizada en infraestructura escolar mediante aportes rápidos y sin burocracia para garantizar condiciones edilicias óptimas.",
+            "frase_fuerte": "Invertir en cada edificio escolar es invertir en el futuro de Santa Fe."
+        },
+        {
+            "gobernador": "@EliasSuarezSDE",
+            "temas_mencionados": [
+                "Seguridad",
+                "Educación",
+                "Conectividad aérea"
+            ],
+            "postura_politica": "Resalta la fuerte inversión presupuestaria en educación y la ampliación de la conectividad aérea con la llegada de nuevas rutas comerciales.",
+            "frase_fuerte": "Este año, Santiago del Estero fue la provincia que más invirtió en educación en relación con su presupuesto."
+        },
+        {
+            "gobernador": "@gustavomelella",
+            "temas_mencionados": [
+                "Formación policial",
+                "Seguridad pública",
+                "Industria"
+            ],
+            "postura_politica": "Prioriza la profesionalización de las fuerzas de seguridad provinciales y la defensa irrestricta del régimen de promoción industrial frente a cuestionamientos nacionales.",
+            "frase_fuerte": "En tiempos en los que muchas veces prima el individualismo, es muy valioso que tantos jóvenes elijan el camino del servicio a la comunidad."
+        },
+        {
+            "gobernador": "@OsvaldoJaldo",
+            "temas_mencionados": [
+                "Seguridad",
+                "Incorporación policial",
+                "Operativos preventivos"
+            ],
+            "postura_politica": "Destaca la incorporación masiva de nuevos efectivos policiales y la puesta en marcha de operativos especiales para garantizar la paz social durante las fiestas.",
+            "frase_fuerte": "Tenemos claro que la seguridad es una responsabilidad indelegable del Estado."
+        }
+    ]
+}
