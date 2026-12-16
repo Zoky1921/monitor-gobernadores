@@ -1,0 +1,290 @@
+{
+    "clima_general": "TENSO",
+    "resumen_ejecutivo": "Los gobernadores provinciales concentraron su agenda pública en la gestión local, la inauguración de infraestructura vial y sanitaria, y la discusión legislativa en torno a la ley de biocombustibles. Mandatarios como Martín Llaryora (Córdoba), Raúl Jalil (Catamarca) y Sergio Ziliotto (La Pampa) presionaron al Congreso para modificar el marco regulatorio del sector, mientras figuras como Axel Kicillof (Buenos Aires) combinaron la gestión estival con duras críticas a la política exterior y económica del gobierno de Javier Milei. En paralelo, se destacaron anuncios de convenios de compensación de deudas y acuerdos energéticos regionales.",
+    "analisis_profundo": "La jornada federal muestra un doble andarivel bien diferenciado entre la gestión territorial y la pulseada político-económica con la Nación. Por un lado, un bloque de gobernadores enfocado en la administración de sus recursos y la ejecución de obras públicas con fondos propios o provinciales, destacándose inauguraciones viales y habitacionales en provincias como Chubut (Ignacio Torres), Neuquén (Rolando Figueroa), Río Negro (Alberto Weretilneck), Santa Fe (Maximiliano Pullaro), Entre Ríos (Rogelio Frigerio) y Tucumán (Osvaldo Jaldo). Estos mandatarios priorizan la estabilidad fiscal y la articulación público-privada para capear el contexto macroeconómico. En la vereda de enfrente, la tensión con el Ejecutivo nacional se cristaliza en dos ejes principales: el debate por la ley de biocombustibles en la Cámara de Diputados, donde gobernadores agroindustriales como Martín Llaryora (Córdoba), Raúl Jalil (Catamarca) y Sergio Ziliotto (La Pampa) exigen cambios para proteger a las PyMes regionales frente a la concentración de grandes aceiteras; y el rechazo frontal a las políticas nacionales de ajuste y endeudamiento, liderado con tono confrontativo por Axel Kicillof (Buenos Aires). Asimismo, mandatarios como Gildo Insfrán (Formosa) y Ricardo Quintela (La Rioja) sostienen una retórica de fuerte oposición, reivindicando el rol de un Estado presente frente a la desregulación nacional. La jornada también dejó espacio para la cooperación interprovincial patagónica y del norte grande, consolidando un esquema de bloques subnacionales que buscan ganar peso en la agenda parlamentaria de fin de año.",
+    "temas_calientes": [
+        {
+            "tema": "Discusión parlamentaria y defensa de PyMes en la Ley de Biocombustibles",
+            "gobernadores_involucrados": [
+                "@MartinLlaryora",
+                "@RaulJalil_ok",
+                "@ZiliottoSergio"
+            ]
+        },
+        {
+            "tema": "Inauguración de infraestructura vial y planes de emergencia habitacional",
+            "gobernadores_involucrados": [
+                "@NachoTorresCH",
+                "@Rolo_Figueroa",
+                "@Weretilneck",
+                "@ClaudioVidalSer",
+                "@maxipullaro"
+            ]
+        },
+        {
+            "tema": "Críticas al modelo económico nacional y defensa de la intervención estatal",
+            "gobernadores_involucrados": [
+                "@Kicillofok",
+                "@QuintelaRicardo",
+                "@gustavomelella"
+            ]
+        },
+        {
+            "tema": "Ordenamiento fiscal, renegociación de deudas previsionales y acuerdos de cooperación",
+            "gobernadores_involucrados": [
+                "@LeandroZdero",
+                "@frigeriorogelio",
+                "@OsvaldoJaldo"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@ZiliottoSergio",
+        "texto": "La Ley de biocombustibles que se va a votar en la Cámara de Diputados de la Nación necesita cambios. El régimen que se pretende imponer para el biodiesel es malo para La Pampa y otras provincias. No pedimos privilegios. Pedimos condiciones para que nuestras Pymes puedan competir.",
+        "por_que_es_clave": "Sintetiza el reclamo conjunto de los gobernadores agroindustriales frente a un proyecto nacional que consideran perjudicial para las economías regionales.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Kicillofok",
+            "temas_mencionados": [
+                "Gestión provincial",
+                "Crítica a la política nacional",
+                "Operativo de verano"
+            ],
+            "postura_politica": "Mantiene una confrontación directa y constante con la administración de Javier Milei, contrastando el ajuste nacional con la inversión en obra pública bonaerense.",
+            "frase_fuerte": "Pese a los recortes de fondos con los que el gobierno del presidente Milei castiga a la Provincia, la decisión del gobernador ha sido sostener Conectar Igualdad Bonaerense."
+        },
+        {
+            "gobernador": "@jorgemacri",
+            "temas_mencionados": [
+                "Seguridad",
+                "Transporte",
+                "Legislación porteña"
+            ],
+            "postura_politica": "Enfocado en la gestión urbana, la seguridad bajo el lema 'ley y orden' y la implementación de nuevas alternativas de movilidad en la Ciudad de Buenos Aires.",
+            "frase_fuerte": "Hay dos tipos de personas a las que les molesta ver muchos policías en la calle: los delincuentes y la izquierda."
+        },
+        {
+            "gobernador": "@RaulJalil_ok",
+            "temas_mencionados": [
+                "Biocombustibles",
+                "Minería",
+                "Infraestructura vial"
+            ],
+            "postura_politica": "Articula la gestión de inversiones mineras bajo el RIGI nacional con el reclamo regional para modificar la ley de biocombustibles y proteger la producción local.",
+            "frase_fuerte": "La nueva Ley de Biocombustibles que se debate hoy en la Cámara de Diputados de la Nación tiene una importancia central para Catamarca."
+        },
+        {
+            "gobernador": "@LeandroZdero",
+            "temas_mencionados": [
+                "Obra pública",
+                "Seguridad rural",
+                "Acuerdos financieros"
+            ],
+            "postura_politica": "Destaca el ordenamiento financiero y la compensación de deudas con la Nación, priorizando la ejecución de rutas y la presencia policial en el Chaco.",
+            "frase_fuerte": "Nos reunimos con el Jefe de Gabinete y el Ministro de Economía de la Nación para suscribir un convenio de compensación de deudas."
+        },
+        {
+            "gobernador": "@NachoTorresCH",
+            "temas_mencionados": [
+                "Infraestructura social",
+                "Hidrocarburos",
+                "Viviendas"
+            ],
+            "postura_politica": "Impulsa un plan de obras descentralizado en la meseta chubutense y prepara la formación local para el desarrollo de hidrocarburos no convencionales.",
+            "frase_fuerte": "Porque garantizar que cada chubutense pueda elegir qué carrera estudiar sin tener que alejarse de su familia también es seguir integrando nuestra provincia."
+        },
+        {
+            "gobernador": "@MartinLlaryora",
+            "temas_mencionados": [
+                "Biocombustibles",
+                "Modelo productivo",
+                "Gestión municipal"
+            ],
+            "postura_politica": "Se posiciona como referente de la liga de gobernadores productivos, exigiendo la eliminación de retenciones y una ley de biocombustibles que beneficie al interior.",
+            "frase_fuerte": "Córdoba no quiere seguir mandando el maíz y la soja en bruto: quiere convertirlos en trabajo."
+        },
+        {
+            "gobernador": "@gustavovaldesok",
+            "temas_mencionados": [
+                "Vida partidaria",
+                "Institucionalidad",
+                "Legislatura"
+            ],
+            "postura_politica": "Centra su mensaje en la consolidación del radicalismo correntino y el inicio de un período legislativo enfocado en presupuestos y modernización.",
+            "frase_fuerte": "Hoy, en las urnas, los militantes radicales reafirmamos nuestra vocación de futuro para seguir transformando Corrientes."
+        },
+        {
+            "gobernador": "@frigeriorogelio",
+            "temas_mencionados": [
+                "Inversión tecnológica",
+                "Equilibrio fiscal",
+                "Reforma política"
+            ],
+            "postura_politica": "Defiende el equilibrio fiscal como base para atraer inversiones tecnológicas y consolida reformas institucionales como Ficha Limpia en Entre Ríos.",
+            "frase_fuerte": "Ordenamos las cuentas y llevamos luz donde había oscuridad. Alcanzamos el equilibrio fiscal, redujimos significativamente la deuda."
+        },
+        {
+            "gobernador": "@gildoinsfran",
+            "temas_mencionados": [
+                "Tradiciones",
+                "Comunidad",
+                "Gestión social"
+            ],
+            "postura_politica": "Mantiene un perfil enfocado en la celebración de fechas comunitarias, el turismo interno festivo y la reivindicación de un Estado presente.",
+            "frase_fuerte": "Que la celebración de la Inmaculada Concepción de María renueve en nuestros corazones los sentimientos de solidaridad, humildad y fraternidad."
+        },
+        {
+            "gobernador": "@carlossadirjuy",
+            "temas_mencionados": [
+                "Turismo",
+                "Culto",
+                "Innovación tecnológica"
+            ],
+            "postura_politica": "Promueve alianzas estratégicas con la Ciudad de Buenos Aires y organismos internacionales para potenciar el turismo y la tecnología en Jujuy.",
+            "frase_fuerte": "Firmamos un convenio marco para desarrollar proyectos conjuntos en ciencia, tecnología e innovación."
+        },
+        {
+            "gobernador": "@ZiliottoSergio",
+            "temas_mencionados": [
+                "Biocombustibles",
+                "Recursos hídricos",
+                "Salarios estatales"
+            ],
+            "postura_politica": "Dura resistencia al proyecto nacional de biocombustibles por afectar a las PyMes y fuerte defensa de los recursos provinciales ante la Corte Suprema.",
+            "frase_fuerte": "No pedimos privilegios. Pedimos condiciones para que nuestras Pymes puedan competir."
+        },
+        {
+            "gobernador": "@QuintelaRicardo",
+            "temas_mencionados": [
+                "Inteligencia Artificial",
+                "Derechos humanos",
+                "Federalismo"
+            ],
+            "postura_politica": "Articula una agenda de debate político e internacional en torno al uso de la tecnología, criticando fuertemente el modelo de ajuste nacional.",
+            "frase_fuerte": "La inteligencia artificial no es solo una cuestión técnica, es un debate político, económico y social sobre quién gobierna nuestras vidas."
+        },
+        {
+            "gobernador": "@alfredocornejo",
+            "temas_mencionados": [
+                "Turismo internacional",
+                "Inversiones mineras",
+                "Seguridad"
+            ],
+            "postura_politica": "Apuesta a la inserción internacional de Mendoza mediante el turismo de reuniones, la minería y incentivos fiscales para el desarrollo local.",
+            "frase_fuerte": "Mendoza tiene reglas claras, previsibilidad y controles. Ese es el camino para atraer inversiones y generar oportunidades."
+        },
+        {
+            "gobernador": "@passalacquaok",
+            "temas_mencionados": [
+                "Asistencia climática",
+                "Infraestructura eléctrica",
+                "Gestión municipal"
+            ],
+            "postura_politica": "Prioriza la asistencia a zonas afectadas por temporales y el fortalecimiento de la infraestructura energética y vial en Misiones.",
+            "frase_fuerte": "La energía es fundamental para la vida de nuestras familias y para el crecimiento de nuestros pueblos."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa",
+            "temas_mencionados": [
+                "Vaca Muerta",
+                "Seguridad",
+                "Infraestructura vial"
+            ],
+            "postura_politica": "Consolida el modelo neuquino a través de la reconversión de fondos hidrocarburíferos en seguridad, obras viales y conectividad urbana.",
+            "frase_fuerte": "Creemos en un Estado que se hace cargo, ordena sus recursos y rinde cuentas."
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Energía",
+                "Integración patagónica",
+                "Infraestructura hospitalaria"
+            ],
+            "postura_politica": "Impulsa grandes proyectos energéticos provinciales y articula políticas de cooperación regional con las demás provincias patagónicas.",
+            "frase_fuerte": "Cuando compartimos problemas, también tenemos que compartir soluciones. Así entendemos el trabajo entre las provincias patagónicas."
+        },
+        {
+            "gobernador": "@GustavoSaenzOK",
+            "temas_mencionados": [
+                "Pensiones no contributivas",
+                "Infraestructura vial",
+                "Corredor bioceánico"
+            ],
+            "postura_politica": "Gestiona activamente ante la Nación la flexibilización de trámites sociales para sectores vulnerables y promueve la integración logística del norte.",
+            "frase_fuerte": "Siempre me van a encontrar defendiendo los derechos de los salteños, especialmente de quienes más lo necesiten."
+        },
+        {
+            "gobernador": "@DrMarceloOrrego",
+            "temas_mencionados": [
+                "Minería",
+                "Vivienda",
+                "Herramientas digitales"
+            ],
+            "postura_politica": "Focaliza su gestión en la transparencia y modernización del sector minero y en la implementación de nuevos créditos habitacionales.",
+            "frase_fuerte": "Planificar con información, incorporar tecnología y fortalecer la transparencia son fundamentales para que el crecimiento de la minería se traduzca en más trabajo."
+        },
+        {
+            "gobernador": "@claudiojpoggi",
+            "temas_mencionados": [
+                "Política habitacional",
+                "Educación",
+                "Infraestructura vial"
+            ],
+            "postura_politica": "Enfatiza el relanzamiento de la construcción de viviendas sociales, la capacitación docente en tecnología y la reactivación de obras paralizadas.",
+            "frase_fuerte": "La vivienda volvió a San Luis y volvió para quedarse."
+        },
+        {
+            "gobernador": "@ClaudioVidalSer",
+            "temas_mencionados": [
+                "Recuperación de activos",
+                "Energía",
+                "Producción local"
+            ],
+            "postura_politica": "Reivindica sus raíces sindicales y enfoca su gestión en recuperar infraestructura abandonada, potenciar la producción local y diversificar la economía santacruceña.",
+            "frase_fuerte": "No solamente trabajamos para reactivar las represas, sino también para que esta gran obra potencie nuestra industria."
+        },
+        {
+            "gobernador": "@maxipullaro",
+            "temas_mencionados": [
+                "Seguridad",
+                "Obra pública",
+                "Educación"
+            ],
+            "postura_politica": "Destaca la baja de homicidios en Rosario y un plan intensivo de infraestructura escolar y vial basado en el orden fiscal.",
+            "frase_fuerte": "Sin orden en las calles no había obra ni desarrollo posible."
+        },
+        {
+            "gobernador": "@EliasSuarezSDE",
+            "temas_mencionados": [
+                "Inversión educativa",
+                "Seguridad ciudadana",
+                "Conectividad aérea"
+            ],
+            "postura_politica": "Resalta el alto porcentaje presupuestario destinado a educación, la reforma policial y la ampliación de la conectividad comercial de la provincia.",
+            "frase_fuerte": "Santiago del Estero fue la provincia que más invirtió en educación en relación con su presupuesto."
+        },
+        {
+            "gobernador": "@gustavomelella",
+            "temas_mencionados": [
+                "Industria fueguina",
+                "Soberanía",
+                "Diversificación productiva"
+            ],
+            "postura_politica": "Defensa intransigente del régimen de promoción industrial y del puerto provincial frente a las medidas de intervención nacional.",
+            "frase_fuerte": "No podemos hacer demagogia con algo tan sensible como el trabajo de nuestra gente."
+        },
+        {
+            "gobernador": "@OsvaldoJaldo",
+            "temas_mencionados": [
+                "Seguridad",
+                "Patrimonio histórico",
+                "Acuerdos fiscales"
+            ],
+            "postura_politica": "Combina la articulación institucional con la Nación para ordenar cuentas y obras con una fuerte presencia en la gestión de seguridad y patrimonio.",
+            "frase_fuerte": "Nada va a detener nuestra gestión. Vamos a seguir trabajando y redoblando esfuerzos hasta el último día de nuestro mandato."
+        }
+    ]
+}
