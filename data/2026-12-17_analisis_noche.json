@@ -1,0 +1,92 @@
+{
+    "clima_general": "TENSO",
+    "resumen_ejecutivo": "Los gobernadores provinciales concentraron la agenda del 17 de diciembre de 2026 en la sanción de la nueva Ley de Biocombustibles, celebrada por mandatarios del interior productivo como un triunfo para la industria y las economías regionales. En paralelo, se registraron fuertes cruces institucionales y geopolíticos por acuerdos energéticos y soberanía nacional, mientras los ejecutivos provinciales inauguraron obras públicas locales y reforzaron operativos de seguridad de cara al verano.",
+    "analisis_profundo": "La jornada política federal estuvo marcada por la centralidad del nuevo marco regulatorio de biocombustibles, un reclamo histórico impulsado por los gobernadores del centro y norte del país para dotar de previsibilidad a la agroindustria y fomentar el valor agregado en origen. Mandatarios como Martín Llaryora (Córdoba), Maximiliano Pullaro (Santa Fe) y Sergio Ziliotto (La Pampa) posicionaron este eje como una victoria estratégica para sus distritos, aunque este último advirtió sobre asimetrías que perjudican a las pymes locales. En paralelo, la tensión con el Gobierno nacional escaló a través de duras declaraciones de mandatarios patagónicos y afines al peronismo, destacando el repudio de Gustavo Melella (Tierra del Fuego) ante la injerencia extranjera y los acuerdos hemisféricos sin aval federal. En el plano de la gestión, la agenda local predominó con la inauguración de infraestructura vial, habitacional y sanitaria, así como el despliegue de operativos policiales estivales y de fin de año en distintas provincias. La coordinación fiscal y la firma de convenios de obra pública con la administración central continuaron siendo herramientas de supervivencia financiera para los distritos en un escenario de alta complejidad macroeconómica.",
+    "temas_calientes": [
+        {
+            "tema": "Aprobación y impacto regional de la Ley de Biocombustibles",
+            "gobernadores_involucrados": [
+                "@maxipullaro",
+                "@MartinLlaryora",
+                "@ZiliottoSergio",
+                "@RaulJalil_ok",
+                "@Kicillofok"
+            ]
+        },
+        {
+            "tema": "Rechazo a la política exterior nacional y defensa de la soberanía patagónica",
+            "gobernadores_involucrados": [
+                "@gustavomelella",
+                "@Kicillofok"
+            ]
+        },
+        {
+            "tema": "Inauguración de infraestructura sanitaria, habitacional y de seguridad para el verano",
+            "gobernadores_involucrados": [
+                "@OsvaldoJaldo",
+                "@maxipullaro",
+                "@Passalacquaok",
+                "@Weretilneck"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@gustavomelella",
+        "texto": "Señor Secretario del Tesoro de los Estados Unidos, @SecScottBessent , parece imperioso recordarle que el continente americano no es propiedad de los Estados Unidos, que la soberanía de los Estados no se subordina a los intereses estratégicos de una potencia ni se negocia a cambio de una línea de crédito.\n\nLos países tienen socios, no propietarios.\n\nLos argentinos conocemos demasiado bien las consecuencias del colonialismo y de las pretensiones de dominación territorial. En Tierra del Fuego las padecemos desde hace casi dos siglos con la ocupación ilegítima británica de nuestras Islas Malvinas, Georgias del Sur, Sandwich del Sur y los espacios marítimos e insulares correspondientes.\n\nPor eso, no vamos a naturalizar nuevas formas de subordinación ni a confundir la cooperación entre Estados soberanos con el alineamiento incondicional.\n\nTierra del Fuego tiene identidad, jurisdicción e intereses geopolíticos propios. No es una coordenada disponible en el mapa estratégico de Washington ni el extremo austral de un proyecto de dominación hemisférica.\n\nNo aceptamos que nuestro territorio sea presentado como un espacio de influencia o control de intereses extranjeros. Somos una provincia argentina, con un pueblo que conoce profundamente el valor de la soberanía y que no está dispuesto a renunciar a ella.\n\nNo debe confundirse la obsecuencia circunstancial con la voluntad soberana del pueblo argentino.\n\nNuestra Patria no está en venta y nuestra soberanía no es moneda de cambio.",
+        "por_que_es_clave": "Constituye el posicionamiento geopolítico más duro de un gobernador contra la política exterior y los acuerdos bilaterales de la Nación con potencias extranjeras.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@maxipullaro",
+            "temas_mencionados": [
+                "Biocombustibles",
+                "Seguridad",
+                "Operativo Verano"
+            ],
+            "postura_politica": "Celebra la ley de biocombustibles como un triunfo productivo regional y refuerza la presencia estatal con operativos turísticos.",
+            "frase_fuerte": "¡ES LEY! Un triunfo histórico para Santa Fe y todo el interior productivo."
+        },
+        {
+            "gobernador": "@MartinLlaryora",
+            "temas_mencionados": [
+                "Biocombustibles",
+                "Infraestructura",
+                "Salud"
+            ],
+            "postura_politica": "Posiciona a Córdoba como motor del desarrollo productivo y la inversión en infraestructura descentralizada frente a la crisis.",
+            "frase_fuerte": "Es un ejemplo más de que en Argentina necesitamos construir más puentes de unión y menos trincheras."
+        },
+        {
+            "gobernador": "@gustavomelella",
+            "temas_mencionados": [
+                "Soberanía",
+                "Política Exterior",
+                "Industria"
+            ],
+            "postura_politica": "Adopta una postura de confrontación directa con la Casa Rosada y potencias extranjeras en defensa de los recursos y la autonomía fueguina.",
+            "frase_fuerte": "Nuestra Patria no está en venta y nuestra soberanía no es moneda de cambio."
+        },
+        {
+            "gobernador": "@OsvaldoJaldo",
+            "temas_mencionados": [
+                "Seguridad",
+                "Obra Pública",
+                "Gestión local"
+            ],
+            "postura_politica": "Prioriza la presencia territorial mediante descentralización policial, inauguración de espacios públicos y articulación institucional.",
+            "frase_fuerte": "Sabemos que la seguridad es una de las principales demandas de nuestra sociedad."
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Educación",
+                "Seguridad",
+                "PyMEs"
+            ],
+            "postura_politica": "Impulsa la formación técnica, el fortalecimiento de las cadenas productivas regionales y el orden provincial.",
+            "frase_fuerte": "Río Negro tiene rumbo, Río Negro tiene futuro."
+        }
+    ]
+}
