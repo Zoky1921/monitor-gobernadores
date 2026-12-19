@@ -1,0 +1,287 @@
+{
+    "clima_general": "TENSO",
+    "resumen_ejecutivo": "Los gobernadores provinciales concentraron su agenda pública en la gestión local, la inauguración de obras de infraestructura básica y la firma de convenios sectoriales, destacándose el impacto político de la sanción de la Ley de Biocombustibles. Mientras mandatarios del norte y centro celebraron la medida como un triunfo productivo para sus economías regionales, surgieron tensiones por el modelo regulatorio y las asimetrías fiscales. En paralelo, mandatarios patagónicos y provinciales cruzaron ejes entre la seguridad urbana, los acuerdos de refinanciación con la Nación y los reclamos históricos por recursos y soberanía.",
+    "analisis_profundo": "La jornada federal muestra un doble movimiento estratégico por parte de los gobernadores. Por un lado, una fuerte apuesta a la gestión territorial y la inauguración de infraestructura básica —como redes de gas, agua potable, pavimentación y viviendas— buscando consolidar la presencia del Estado provincial ante la compleja situación socioeconómica nacional. Por otro lado, la sanción del nuevo marco regulatorio de biocombustibles operó como un eje ordenador de la política legislativa y productiva, movilizando a mandatarios de provincias agroindustriales a celebrar la medida como un triunfo de las economías regionales frente a las asimetrías de las grandes urbes, mientras que otros advirtieron sobre los riesgos de esquemas oligopólicos para las PyMEs del sector. Se observa también una persistente tensión en torno a la seguridad y el orden público, con gobernadores implementando operativos especiales de verano y reformas en sus fuerzas provinciales, en contraste con debates sobre el uso del espacio público y la portación de documentación. Asimismo, las gestiones fiscales y la firma de convenios de compensación de deudas con la administración central continúan siendo herramientas críticas para equilibrar las cuentas provinciales frente al recorte de transferencias discrecionales, configurando un federalismo de supervivencia donde cada mandatario busca blindar su territorio mediante acuerdos mixtos de inversión privada y recursos propios.",
+    "temas_calientes": [
+        {
+            "tema": "Aprobación y impacto regional de la Ley de Biocombustibles",
+            "gobernadores_involucrados": [
+                "@maxipullaro",
+                "@MartinLlaryora",
+                "@RaulJalil_ok",
+                "@ZiliottoSergio",
+                "@Kicillofok"
+            ]
+        },
+        {
+            "tema": "Inversión en infraestructura vial, energética y habitacional",
+            "gobernadores_involucrados": [
+                "@OsvaldoJaldo",
+                "@Weretilneck",
+                "@NachoTorresCH",
+                "@alfredocornejo",
+                "@LeandroZdero",
+                "@claudiojpoggi"
+            ]
+        },
+        {
+            "tema": "Operativos de seguridad y despliegue policial de fin de año",
+            "gobernadores_involucrados": [
+                "@maxipullaro",
+                "@OsvaldoJaldo",
+                "@RaulJalil_ok",
+                "@passalacquaok",
+                "@gustavomelella",
+                "@EliasSuarezSDE"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@gustavomelella (Tierra del Fuego)",
+        "texto": "Señor Secretario del Tesoro de los Estados Unidos, parece imperioso recordarle que el continente americano no es propiedad de los Estados Unidos, que la soberanía de los Estados no se subordina a los intereses estratégicos de una potencia ni se negocia a cambio de una línea de crédito.",
+        "por_que_es_clave": "Constituye el cruce político más duro de la jornada contra la política exterior y los acuerdos internacionales impulsados por la administración central.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Kicillofok",
+            "temas_mencionados": [
+                "Gestión local",
+                "Viviendas",
+                "Infraestructura"
+            ],
+            "postura_politica": "Enfoque centrado en la presencia del Estado provincial mediante entrega de viviendas, equipamiento y críticas al impacto de las políticas nacionales.",
+            "frase_fuerte": "Entregamos viviendas y escrituras a vecinos y vecinas de General Paz y eso es motivo de alegría en estos momentos tan complicados para las familias argentinas."
+        },
+        {
+            "gobernador": "@jorgemacri",
+            "temas_mencionados": [
+                "Seguridad",
+                "Control policial",
+                "Propiedad privada"
+            ],
+            "postura_politica": "Defensa de la política de control de identidad y desalojos bajo el lema de ley y orden en la Ciudad de Buenos Aires.",
+            "frase_fuerte": "Para los que lloran dictadura cuando pedimos DNI en el Subte. Detenido con pedido de captura por un homicidio en el Conurbano."
+        },
+        {
+            "gobernador": "@RaulJalil_ok",
+            "temas_mencionados": [
+                "Minería",
+                "Capacitación laboral",
+                "Refinanciación de deudas"
+            ],
+            "postura_politica": "Articulación entre el sector público y privado para potenciar la actividad minera y facilitar herramientas financieras a la ciudadanía.",
+            "frase_fuerte": "El crecimiento de la minería en Catamarca tiene que traducirse en más oportunidades laborales para nuestra gente."
+        },
+        {
+            "gobernador": "@LeandroZdero",
+            "temas_mencionados": [
+                "Emergencia climática",
+                "Infraestructura vial",
+                "Viviendas"
+            ],
+            "postura_politica": "Coordinación de asistencia territorial ante contingencias climáticas y avance en licitaciones de conectividad vial.",
+            "frase_fuerte": "Desde el Comité de Emergencia Provincial, junto a los distintos equipos del Gobierno, venimos trabajando en territorio desde el inicio de las intensas lluvias..."
+        },
+        {
+            "gobernador": "@NachoTorresCH",
+            "temas_mencionados": [
+                "Zona Franca",
+                "Inversión privada",
+                "Conflictividad política"
+            ],
+            "postura_politica": "Impulso a la exportación regional mediante beneficios de zonas francas y rechazo a agresiones políticas locales.",
+            "frase_fuerte": "Anoche, en Puerto Madryn, dos patoteros del PJ intentaron agredirnos. No importa lo que hagan, no nos van a intimidar."
+        },
+        {
+            "gobernador": "@MartinLlaryora",
+            "temas_mencionados": [
+                "Infraestructura",
+                "Biocombustibles",
+                "Educación superior"
+            ],
+            "postura_politica": "Promoción del desarrollo productivo regional, descentralización universitaria y celebración de la nueva ley energética.",
+            "frase_fuerte": "La infraestructura es la madre del progreso. Como hombre del interior, estoy convencido de que sin inversiones y sin obras es muy difícil que nuestras comunidades puedan avanzar."
+        },
+        {
+            "gobernador": "@gustavovaldesok",
+            "temas_mencionados": [
+                "Vida partidaria",
+                "Institucionalidad"
+            ],
+            "postura_politica": "Enfoque centrado en la consolidación del radicalismo provincial y la agenda legislativa local.",
+            "frase_fuerte": "Asumo, con profundo orgullo y gratitud, la responsabilidad de volver a presidir la UCR Corrientes..."
+        },
+        {
+            "gobernador": "@frigeriorogelio",
+            "temas_mencionados": [
+                "Economía del conocimiento",
+                "Inversiones tecnológicas",
+                "Equilibrio fiscal"
+            ],
+            "postura_politica": "Apuesta por la radicación de empresas tecnológicas y consolidación de regímenes de promoción fiscal.",
+            "frase_fuerte": "Entre Ríos se consolida como destino de inversiones tecnológicas."
+        },
+        {
+            "gobernador": "@gildoinsfran",
+            "temas_mencionados": [
+                "Industrialización",
+                "Modelo provincial",
+                "Seguridad"
+            ],
+            "postura_politica": "Inauguración de complejos industriales pesados y fortalecimiento del modelo provincial sustentable.",
+            "frase_fuerte": "Esta mañana participamos del acto de inauguración y puesta en marcha de la Planta industrial de Fermosa Biosiderúrgica, una obra estratégica para el desarrollo de nuestra provincia."
+        },
+        {
+            "gobernador": "@carlossadirjuy",
+            "temas_mencionados": [
+                "Litio",
+                "Turismo internacional",
+                "Infraestructura hídrica"
+            ],
+            "postura_politica": "Posicionamiento de la provincia en la transición energética y reconocimiento internacional al turismo local.",
+            "frase_fuerte": "En Jujuy seguimos trabajando para el desarrollo del litio."
+        },
+        {
+            "gobernador": "@ZiliottoSergio",
+            "temas_mencionados": [
+                "Viviendas",
+                "Saneamiento",
+                "Soberanía energética"
+            ],
+            "postura_politica": "Defensa del rol del Estado provincial con recursos propios para obra pública, salarios y asistencia a municipios.",
+            "frase_fuerte": "En el contexto de la crisis económica nacional y conscientes del difícil momento que atraviesan muchas familias, en La Pampa seguimos invirtiendo recursos propios..."
+        },
+        {
+            "gobernador": "@QuintelaRicardo",
+            "temas_mencionados": [
+                "Vivienda social",
+                "Diálogo sindical",
+                "Integración regional"
+            ],
+            "postura_politica": "Crítica a las políticas de ajuste nacional y priorización de la obra habitacional con fondos provinciales.",
+            "frase_fuerte": "En tiempos difíciles, no bajamos los brazos. Seguimos trabajando para que los sueños de los riojanos tengan un lugar donde crecer."
+        },
+        {
+            "gobernador": "@alfredocornejo",
+            "temas_mencionados": [
+                "Vialidad",
+                "Viviendas",
+                "Inversión industrial"
+            ],
+            "postura_politica": "Mejora de la conectividad urbana, impulso a la refinanciación industrial y acceso a la vivienda propia.",
+            "frase_fuerte": "Guaymallén suma una conexión para moverse mejor y evitar demoras en el tránsito."
+        },
+        {
+            "gobernador": "@passalacquaok",
+            "temas_mencionados": [
+                "Educación",
+                "Calendario electoral",
+                "Asistencia productiva"
+            ],
+            "postura_politica": "Convocatoria a elecciones provinciales desdichadas de la Nación y despliegue de herramientas de apoyo al consumo y la producción local.",
+            "frase_fuerte": "Acabo de firmar el decreto de convocatoria a elecciones provinciales para el 4 de abril del año que viene."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa",
+            "temas_mencionados": [
+                "Salud",
+                "Seguridad vial",
+                "Crecimiento económico"
+            ],
+            "postura_politica": "Énfasis en la prevención sanitaria comunitaria y proyección del crecimiento económico apalancado en recursos hidrocarburíferos.",
+            "frase_fuerte": "Si naciste después de 1965, necesitás dos dosis de la vacuna triple viral para protegerte del sarampión."
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Balance de gestión",
+                "Planificación territorial",
+                "Minería"
+            ],
+            "postura_politica": "Coordinación multisectorial y cierre de año con cuentas ordenadas, previsibilidad y fuerte enfoque en el desarrollo energético y minero.",
+            "frase_fuerte": "Terminamos el 2026 con cuentas ordenadas, salarios al día, obra pública, generación de empleo privado y grandes inversiones energéticas y productivas en nuestra provincia."
+        },
+        {
+            "gobernador": "@GustavoSaenzOK",
+            "temas_mencionados": [
+                "Turismo",
+                "Viviendas",
+                "Infraestructura"
+            ],
+            "postura_politica": "Ejecución de obras con fondos provinciales y reconocimiento al mérito deportivo y al empleo público.",
+            "frase_fuerte": "Los compromisos se honran con hechos."
+        },
+        {
+            "gobernador": "@DrMarceloOrrego",
+            "temas_mencionados": [
+                "Minería",
+                "Tecnología",
+                "Transparencia"
+            ],
+            "postura_politica": "Modernización de la gestión minera mediante herramientas digitales para anticipar demandas laborales y productivas.",
+            "frase_fuerte": "Planificar con información, incorporar tecnología y fortalecer la transparencia son fundamentales para que el crecimiento de la minería se traduzca en más trabajo..."
+        },
+        {
+            "gobernador": "@claudiojpoggi",
+            "temas_mencionados": [
+                "Viviendas",
+                "Escrituración",
+                "Infraestructura vial"
+            ],
+            "postura_politica": "Consolidación de la política habitacional y de regularización dominial, acompañada por inversión en mantenimiento vial.",
+            "frase_fuerte": "Hoy llegamos a la ESCRITURA número 8.000! 8.000 Familias dejaron de ser 'adjudicatarias' y pasaron a ser 'propietarias' en estos 3 años de gestión."
+        },
+        {
+            "gobernador": "@ClaudioVidalSer",
+            "temas_mencionados": [
+                "Emprendedurismo",
+                "Turismo",
+                "Recuperación productiva"
+            ],
+            "postura_politica": "Revalorización del esfuerzo del trabajo local y puesta en marcha de infraestructura turística e industrial paralizada.",
+            "frase_fuerte": "La Santa Cruz que queremos se construye con producción, esfuerzo y trabajo. Santa Cruz Puede."
+        },
+        {
+            "gobernador": "@maxipullaro",
+            "temas_mencionados": [
+                "Deportes",
+                "Infraestructura escolar",
+                "Seguridad"
+            ],
+            "postura_politica": "Fuerte despliegue operativo en seguridad, entrega de equipamiento deportivo a clubes y consolidación del perfil productivo.",
+            "frase_fuerte": "Santa Fe está preparada para ser, en los Panamericanos Junior 2029, la provincia que más deportistas le dé a la Argentina."
+        },
+        {
+            "gobernador": "@EliasSuarezSDE",
+            "temas_mencionados": [
+                "Seguridad",
+                "Educación",
+                "Conectividad"
+            ],
+            "postura_politica": "Inversión sostenida en seguridad pública, ampliación de la conectividad aérea y jerarquización de la educación estatal.",
+            "frase_fuerte": "La seguridad es un servicio indelegable del Estado. Por eso seguimos invirtiendo en formación y en más presencia policial en cada rincón de la provincia."
+        },
+        {
+            "gobernador": "@gustavomelella",
+            "temas_mencionados": [
+                "Soberanía",
+                "Industria fueguina",
+                "Educación"
+            ],
+            "postura_politica": "Defensa intransigente de la soberanía nacional, rechazo a la injerencia extranjera y protección del régimen industrial fueguino.",
+            "frase_fuerte": "Nuestra Patria no está en venta y nuestra soberanía no es moneda de cambio."
+        },
+        {
+            "gobernador": "@OsvaldoJaldo",
+            "temas_mencionados": [
+                "Educación",
+                "Seguridad",
+                "Espacios públicos"
+            ],
+            "postura_politica": "Gestión orientada a la presencia territorial, descentralización de fuerzas de seguridad y mejora de la infraestructura urbana.",
+            "frase_fuerte": "La educación es una política que se construye todos los días, con inversión, compromiso y presencia en cada rincón de Tucumán."
+        }
+    ]
+}
