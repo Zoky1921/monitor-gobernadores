@@ -39,7 +39,7 @@ Federal Radar is a strategic monitoring system designed to process, systematize,
 
 3.  **Environment Variables (Secrets):**
     The following keys are required[cite: 1]:
-    *   `TWITTERAPI_KEY`: For X data extraction.
+    *   `BLIPBIRD_API_KEY`: enables paid X reads per returned record (one page per account). In Actions, pass this secret to the job under the same environment variable name. Unset it to restore `TWITTERAPI_KEY` selection. The old service is discontinued.
     *   `GEMINI_API_KEY`: For the Institutional engine.
     *   `OPENROUTER_API_KEY`: For Grok and backup models access.
     *   `OPENARG_API_KEY`: For data verification.
@@ -47,7 +47,7 @@ Federal Radar is a strategic monitoring system designed to process, systematize,
 ## 🏗️ Data Architecture
 
 The system operates through a **Structural Hardening** process[cite: 1]:
-1.  **Extraction:** Tweet collection via TwitterAPI.io with raw `json` persistence.
+1.  **Extraction:** Per-account tweet collection with raw `json` persistence.
 2.  **Validation:** The `_parsear_y_validar_resumen()` function ensures the AI delivers complete and typed JSON objects.
 3.  **Auditing:** Format failures are stored in individual `.txt` files for prompt engineering improvements.
 4.  **Deployment:** Generation of `analisis_manana.json` and `analisis_noche.json` files for dashboard consumption.

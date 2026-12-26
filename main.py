@@ -10,13 +10,14 @@ from google.genai import types
 from json_repair import repair_json
 
 # 1. Cargar llaves
+BLIPBIRD_API_KEY = os.environ.get("BLIPBIRD_API_KEY", "").strip()
 TWITTERAPI_KEY = os.environ.get("TWITTERAPI_KEY")
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY")
 OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY")
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
 
-if not TWITTERAPI_KEY:
-    raise EnvironmentError("❌ Falta la variable de entorno: TWITTERAPI_KEY")
+if not (BLIPBIRD_API_KEY or TWITTERAPI_KEY):
+    raise EnvironmentError("❌ Falta BLIPBIRD_API_KEY o TWITTERAPI_KEY")
 if not GEMINI_KEY:
     raise EnvironmentError("❌ Falta la variable de entorno: GEMINI_API_KEY")
 
@@ -194,19 +195,25 @@ def _openrouter_chat_completions(modelo: str, prompt: str, timeout: int = 90, ma
     return (content.strip() if isinstance(content, str) else ""), usage
 
 def obtener_tweets_twitterapi(handle):
-    url = "https://api.twitterapi.io/twitter/user/last_tweets"
+    host = "api.blipbird.com" if BLIPBIRD_API_KEY else "api.twitterapi.io"
+    url = f"https://{host}/twitter/user/last_tweets"
     querystring = {"userName": handle}
 
-    headers = {"X-API-Key": TWITTERAPI_KEY}
+    headers = {"X-API-Key": BLIPBIRD_API_KEY or TWITTERAPI_KEY}
 
     try:
-        response = requests.get(url, headers=headers, params=querystring, timeout=30)
+        response = requests.get(url, headers=headers, params=querystring, timeout=30, allow_redirects=False)
+        if response.is_redirect:
+            raise ValueError("Redirección inesperada en la consulta de X")
         response.raise_for_status()
         data = response.json()
 
         tweets_texto = []
 
-        # Extraemos la lista de la "doble caja" específica de TwitterAPI.io
+        if isinstance(data, dict) and data.get("status") == "error":
+            raise ValueError("El proveedor de X devolvió un error")
+
+        # Preservamos la estructura de la línea de tiempo y los formatos anteriores.
         lista_tweets = []
         if isinstance(data, dict):
             if 'data' in data and isinstance(data['data'], dict) and 'tweets' in data['data']:
