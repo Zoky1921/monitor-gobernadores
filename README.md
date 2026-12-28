@@ -39,7 +39,7 @@ El Radar Federal es un sistema de monitoreo estratégico que procesa, sistematiz
 
 3.  **Variables de Entorno (Secrets):**
     Es necesario configurar las siguientes keys[cite: 1]:
-    *   `TWITTERAPI_KEY`: Extracción de datos de X.
+    *   `BLIPBIRD_API_KEY`: activa la lectura de pago de X por resultados devueltos (una página por cuenta). En Actions hay que pasar el secreto como variable de entorno del mismo nombre. Al quitarla se vuelve a `TWITTERAPI_KEY`, cuyo servicio dejó de funcionar.
     *   `GEMINI_API_KEY`: Motor institucional.
     *   `OPENROUTER_API_KEY`: Acceso a Grok y modelos de backup.
     *   `OPENARG_API_KEY`: Verificación de datos.
@@ -47,7 +47,7 @@ El Radar Federal es un sistema de monitoreo estratégico que procesa, sistematiz
 ## 🏗️ Arquitectura de Datos
 
 El sistema opera mediante un proceso de **Hardening Estructural**[cite: 1]:
-1.  **Extracción:** Recolección de tweets mediante TwitterAPI.io con persistencia en `json` crudo.
+1.  **Extracción:** Recolección de tweets por cuenta con persistencia en `json` crudo.
 2.  **Validación:** La función `_parsear_y_validar_resumen()` garantiza que la IA entregue objetos JSON íntegros y tipados.
 3.  **Auditoría:** Fallos de formato son almacenados en archivos `.txt` individuales para mejora del prompt.
 4.  **Despliegue:** Generación de archivos `analisis_manana.json` y `analisis_noche.json` para consumo del dashboard.
