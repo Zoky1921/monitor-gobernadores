@@ -1,0 +1,182 @@
+{
+    "clima_general": "TENSO",
+    "resumen_ejecutivo": "La jornada federal muestra a los gobernadores focalizados en la gestión de emergencias climáticas, la ejecución de obra pública habitacional y duros cruces políticos por financiamiento y seguridad. Mientras mandatarios como Osvaldo Jaldo (Tucumán) multan a empresas de servicios y reclaman a Nación, figuras como Axel Kicillof (Buenos Aires) y Ricardo Quintela (La Rioja) endurecen su discurso en política internacional contra Estados Unidos. Por su parte, oficialismos provinciales avanzan en acuerdos fiscales con la Jefatura de Gabinete nacional.",
+    "analisis_profundo": "El tablero federal expone una marcada segmentación de agendas donde la gestión de crisis y la autonomía financiera dominan las prioridades de los mandatarios provinciales. En el plano de la confrontación institucional, Osvaldo Jaldo (Tucumán) marca un fuerte pulso al sancionar a la concesionaria eléctrica y elevar reclamos estructurales a transportistas energéticos nacionales, combinando la respuesta al temporal con la presión reguladora. En paralelo, la asistencia financiera y el saneamiento de deudas previsionales ocupan un rol central, cristalizado en el acuerdo anticipado de fondos de ANSES firmado por Sergio Ziliotto (La Pampa) junto al Ejecutivo nacional. Por otro lado, la polarización ideológica encuentra voceros firmes en Axel Kicillof (Buenos Aires) y Ricardo Quintela (La Rioja), quienes aprovechan el escenario para cuestionar alineamientos internacionales y la política exterior estadounidense, contraponiendo una narrativa de soberanía regional. En el ámbito estrictamente local, la agenda se atomiza en la inauguración de infraestructura básica, planes de vivienda y operativos de seguridad de alto impacto, como el golpe al narcotráfico desplegado por Martín Llaryora (Córdoba) o la reactivación de debates legislativos calientes reportada por Claudio Vidal (Santa Cruz). La tensión política se mantiene latente entre las demandas de recursos hacia el poder central y la imperiosa necesidad de dar respuestas habitacionales y sanitarias en sus respectivos territorios.",
+    "temas_calientes": [
+        {
+            "tema": "Emergencia climática y asistencia por temporales",
+            "gobernadores_involucrados": [
+                "@LeandroZdero",
+                "@gustavovaldesok",
+                "@OsvaldoJaldo"
+            ]
+        },
+        {
+            "tema": "Reclamos de soberanía y política exterior",
+            "gobernadores_involucrados": [
+                "@Kicillofok",
+                "@QuintelaRicardo"
+            ]
+        },
+        {
+            "tema": "Acuerdos fiscales y previsionales con Nación",
+            "gobernadores_involucrados": [
+                "@ZiliottoSergio"
+            ]
+        },
+        {
+            "tema": "Inversión en infraestructura habitacional y salud",
+            "gobernadores_involucrados": [
+                "@NachoTorresCH",
+                "@Weretilneck",
+                "@claudiojpoggi",
+                "@EliasSuarezSDE"
+            ]
+        },
+        {
+            "tema": "Conflictividad legislativa y seguridad provincial",
+            "gobernadores_involucrados": [
+                "@ClaudioVidalSer",
+                "@MartinLlaryora"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@OsvaldoJaldo",
+        "texto": "Una de ellas es que junto al ERSEPT, resolvimos multar a EDET por $5.000 millones por las deficiencias en la prestación del servicio eléctrico.",
+        "por_que_es_clave": "Muestra una reacción punitiva directa de un gobernador frente a las fallas en los servicios públicos esenciales tras un temporal.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Kicillofok",
+            "temas_mencionados": [
+                "Política internacional",
+                "Libertad de expresión"
+            ],
+            "postura_politica": "Adopta una postura de fuerte condena internacional a la política exterior de Estados Unidos y cuestiona al gobierno nacional por la situación de medios y periodistas.",
+            "frase_fuerte": "El Gobierno de la Provincia de Buenos Aires condena categóricamente el bombardeo a La Habana, un acto de agresión contra el pueblo cubano y contra la paz de toda la región."
+        },
+        {
+            "gobernador": "@LeandroZdero",
+            "temas_mencionados": [
+                "Emergencia hídrica",
+                "Articulación con fuerzas federales"
+            ],
+            "postura_politica": "Enfocado en la coordinación territorial junto a Nación y fuerzas de seguridad para mitigar los daños de la crecida y asistir a los afectados.",
+            "frase_fuerte": "Continúa la asistencia permanente y evacuación de familias y animales ante la emergencia hídrica."
+        },
+        {
+            "gobernador": "@NachoTorresCH",
+            "temas_mencionados": [
+                "Infraestructura",
+                "Créditos para servicios"
+            ],
+            "postura_politica": "Promueve el desarrollo de servicios públicos domiciliarios y la mejora de la infraestructura deportiva mediante articulación financiera regional.",
+            "frase_fuerte": "Con las obras del Plan Galina, más de 12.500 nuevos usuarios de la Cordillera ya pueden acceder al gas natural."
+        },
+        {
+            "gobernador": "@MartinLlaryora",
+            "temas_mencionados": [
+                "Seguridad",
+                "Narcotráfico",
+                "Educación superior"
+            ],
+            "postura_politica": "Destaca la autonomía provincial en materia de seguridad ante la falta de presencia federal y expande la red universitaria regional.",
+            "frase_fuerte": "Frente a la insuficiente presencia de fuerzas federales en distintos puntos del interior del país, nuestra provincia asume la responsabilidad de dar respuestas concretas y defender a sus ciudadanos."
+        },
+        {
+            "gobernador": "@gustavovaldesok",
+            "temas_mencionados": [
+                "Emergencia hídrica",
+                "Asistencia local"
+            ],
+            "postura_politica": "Mantiene presencia territorial supervisando zonas afectadas por inundaciones y coordinando ayuda comunal.",
+            "frase_fuerte": "En estos momentos difíciles para Paso de la Patria, junto al Intendente estuvimos en los sectores más afectados por la crecida, evaluando la situación y trabajando para brindar todo el apoyo necesario a las familias."
+        },
+        {
+            "gobernador": "@ZiliottoSergio",
+            "temas_mencionados": [
+                "Acuerdo fiscal",
+                "Caja previsional"
+            ],
+            "postura_politica": "Celebra un entendimiento financiero con la administración central para anticipar fondos coparticipables y previsionales.",
+            "frase_fuerte": "Con el Jefe de Gabinete, @diegosantilli acordamos anticipar el pago total del Convenio con ANSES por el déficit previsional."
+        },
+        {
+            "gobernador": "@QuintelaRicardo",
+            "temas_mencionados": [
+                "Política internacional",
+                "Juventudes"
+            ],
+            "postura_politica": "Alinea su discurso con posturas antiimperialistas en el plano geopolítico y destaca políticas de contención juvenil en el ámbito local.",
+            "frase_fuerte": "La sumisión frente a Estados Unidos no es el destino de América. Quienes pretenden que los pueblos vivan de rodillas y subordinados a intereses extranjeros ignoran nuestra historia."
+        },
+        {
+            "gobernador": "@passalacquaok",
+            "temas_mencionados": [
+                "Obra pública",
+                "Restablecimiento de servicios"
+            ],
+            "postura_politica": "Prioriza la comunicación de gestión orientada a mejoras viales, sanitarias y de infraestructura hídrica comunal.",
+            "frase_fuerte": "En Misiones esto se logra gracias al esfuerzo de los misioneros. Detrás de cada obra hay muchísima gente que trabaja para que podamos seguir creciendo."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa",
+            "temas_mencionados": [
+                "Salud",
+                "Infraestructura hidrocarburífera"
+            ],
+            "postura_politica": "Incentiva la articulación público-privada con sindicatos y empresas para potenciar servicios médicos e infraestructura en zonas petroleras.",
+            "frase_fuerte": "Este es el camino: trabajar en equipo, articulando los sistemas público y privado para que cada neuquino pueda acceder a una atención de calidad, sin importar dónde viva."
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Infraestructura energética",
+                "Salud",
+                "Deportes"
+            ],
+            "postura_politica": "Posiciona a su provincia como actor clave en la exportación energética nacional y refuerza la inversión hospitalaria con financiamiento internacional.",
+            "frase_fuerte": "Neuquén produce. Río Negro exporta."
+        },
+        {
+            "gobernador": "@claudiojpoggi",
+            "temas_mencionados": [
+                "Plan habitacional",
+                "Deportes"
+            ],
+            "postura_politica": "Centra su agenda en la firma masiva de contratos para la construcción de viviendas sociales y la regularización jurídica de clubes.",
+            "frase_fuerte": "La Vivienda volvió a San Luis y volvió para quedarse !!!"
+        },
+        {
+            "gobernador": "@ClaudioVidalSer",
+            "temas_mencionados": [
+                "Conflicto legislativo",
+                "Rendición de cuentas"
+            ],
+            "postura_politica": "Cuestiona duramente a sectores de la oposición legislativa por interrumpir informes de gestión y obstaculizar el debate institucional.",
+            "frase_fuerte": "Hay sectores de la oposición que exigen explicaciones desde su lugar de vacaciones y votan para interrumpir el informe."
+        },
+        {
+            "gobernador": "@EliasSuarezSDE",
+            "temas_mencionados": [
+                "Viviendas",
+                "Emergencia hídrica"
+            ],
+            "postura_politica": "Informa sobre planes masivos de construcción habitacional y el monitoreo preventivo de recursos hídricos en la provincia.",
+            "frase_fuerte": "Prevención y seguimiento de la situación hídrica en la provincia."
+        },
+        {
+            "gobernador": "@OsvaldoJaldo",
+            "temas_mencionados": [
+                "Sanciones a empresas",
+                "Infraestructura hídrica",
+                "Temporal"
+            ],
+            "postura_politica": "Ejercita un rol ejecutivo firme aplicando multas severas a prestadores privados de servicios y rindiendo cuentas sobre planes de prevención ante temporales.",
+            "frase_fuerte": "Una de ellas es que junto al ERSEPT, resolvimos multar a EDET por $5.000 millones por las deficiencias en la prestación del servicio eléctrico."
+        }
+    ]
+}
