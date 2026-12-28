@@ -15,8 +15,8 @@ GEMINI_KEY = os.environ.get("GEMINI_API_KEY")
 OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY")
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
 
-if not TWITTERAPI_KEY:
-    raise EnvironmentError("❌ Falta la variable de entorno: TWITTERAPI_KEY")
+if not SOCIALDATA_API_KEY:
+    raise EnvironmentError("❌ Falta la variable de entorno: SOCIALDATA_API_KEY")
 if not GEMINI_KEY:
     raise EnvironmentError("❌ Falta la variable de entorno: GEMINI_API_KEY")
 
@@ -193,60 +193,54 @@ def _openrouter_chat_completions(modelo: str, prompt: str, timeout: int = 90, ma
     usage = rj.get("usage") or {}
     return (content.strip() if isinstance(content, str) else ""), usage
 
-def obtener_tweets_twitterapi(handle):
-    url = "https://api.twitterapi.io/twitter/user/last_tweets"
-    querystring = {"userName": handle}
+def obtener_tweets_socialdata(handle):
+    url = "https://api.socialdata.tools/twitter/search"
 
-    headers = {"X-API-Key": TWITTERAPI_KEY}
+    # Trae solo tweets desde ayer para no gastar créditos en historial viejo
+    ayer_str = (ahora - timedelta(days=1)).strftime('%Y-%m-%d')
+    querystring = {
+        "query": f"from:{handle} since:{ayer_str}",
+        "type": "Latest"
+    }
+    headers = {
+        "Authorization": f"Bearer {SOCIALDATA_API_KEY}",
+        "Accept": "application/json"
+    }
 
     try:
         response = requests.get(url, headers=headers, params=querystring, timeout=30)
         response.raise_for_status()
         data = response.json()
 
-        tweets_texto = []
-
-        # Extraemos la lista de la "doble caja" específica de TwitterAPI.io
-        lista_tweets = []
-        if isinstance(data, dict):
-            if 'data' in data and isinstance(data['data'], dict) and 'tweets' in data['data']:
-                lista_tweets = data['data']['tweets']
-            elif 'tweets' in data:
-                lista_tweets = data['tweets']
-            elif 'data' in data and isinstance(data['data'], list):
-                lista_tweets = data['data']
-        else:
-            lista_tweets = data
-
+        lista_tweets = data.get("tweets", [])
         if not isinstance(lista_tweets, list):
             print(f"Formato inesperado devuelto para @{handle}. LOG: {str(data)[:200]}")
             return []
 
+        tweets_texto = []
         for t in lista_tweets:
-            texto_base = t.get('full_text') or t.get('text')
+            texto_base = t.get("full_text") or t.get("text")
+            rt_dict = t.get("retweeted_status") or t.get("retweeted_tweet")
+            tiene_rt_dict = isinstance(rt_dict, dict) and len(rt_dict) > 0
+            empieza_con_rt = bool(texto_base) and texto_base.startswith("RT @")
+            is_rt = tiene_rt_dict or empieza_con_rt
 
-            es_rt_flag = str(t.get('isRetweet')).lower() == 'true'
-            tiene_rt_dict = isinstance(t.get('retweeted_tweet'), dict) and len(t.get('retweeted_tweet')) > 0
-            empieza_con_rt = bool(texto_base) and texto_base.startswith('RT @')
-
-            is_rt = es_rt_flag or tiene_rt_dict or empieza_con_rt
-
-            # --- Búsqueda del autor original del RT ---
             autor_original = ""
             if tiene_rt_dict:
-                usuario_rt = t['retweeted_tweet'].get('user') or t['retweeted_tweet'].get('author') or {}
+                usuario_rt = rt_dict.get("user") or {}
                 if isinstance(usuario_rt, dict):
-                    autor_original = usuario_rt.get('screen_name') or usuario_rt.get('userName') or usuario_rt.get('username') or ""
+                    autor_original = usuario_rt.get("screen_name") or ""
 
-            if not autor_original and texto_base and texto_base.startswith('RT @'):
-                partes = texto_base.split(' ', 2)
+            if not autor_original and empieza_con_rt:
+                partes = texto_base.split(" ", 2)
                 if len(partes) > 1:
-                    autor_original = partes[1].replace(':', '').replace('@', '')
+                    autor_original = partes[1].replace(":", "").replace("@", "")
 
-            if tiene_rt_dict:
-                texto_final = t['retweeted_tweet'].get('full_text') or t['retweeted_tweet'].get('text') or texto_base
-            else:
-                texto_final = texto_base
+            texto_final = (
+                (rt_dict.get("full_text") or rt_dict.get("text") or texto_base)
+                if tiene_rt_dict
+                else texto_base
+            )
 
             if texto_final and isinstance(texto_final, str) and texto_final.strip():
                 if is_rt:
@@ -254,7 +248,7 @@ def obtener_tweets_twitterapi(handle):
                 else:
                     prefijo = ""
 
-                fecha = t.get('createdAt') or t.get('created_at', 'Fecha desconocida')
+                fecha = t.get("tweet_created_at") or t.get("created_at", "Fecha desconocida")
                 tweets_texto.append(f"(Publicado: {fecha}) {prefijo}{texto_final}")
 
             if len(tweets_texto) >= 40:
@@ -263,7 +257,7 @@ def obtener_tweets_twitterapi(handle):
         return tweets_texto
 
     except Exception as e:
-        print(f"Error buscando a @{handle}: {e}")
+        print(f"❌ Error buscando a @{handle} en SocialData: {e}")
         return []
 
 def ejecutar_monitoreo():
@@ -296,24 +290,26 @@ def ejecutar_monitoreo():
                 for t in tweets:
                     data_context += f"[@{handle}]: {t}\n---\n"
         else:
-            print(f"--- Iniciando extracción con TwitterAPI para {len(handles)} perfiles ---")
+            print(f"--- Iniciando extracción con SocialData para {len(handles)} perfiles ---")
             for handle in handles:
                 print(f"Buscando tweets de @{handle}...")
-                tweets = obtener_tweets_twitterapi(handle)
+                tweets = obtener_tweets_socialdata(handle)
                 diccionario_crudo[handle] = tweets
 
                 for t in tweets:
                     data_context += f"[@{handle}]: {t}\n---\n"
 
-                time.sleep(5)
+                time.sleep(1)
+
+            if not data_context:
+                raise RuntimeError("❌ No se encontraron tweets nuevos hoy (posible fallo de API o sin saldo).")
 
             with open(ruta_crudo, "w", encoding="utf-8") as f:
                 json.dump(diccionario_crudo, f, ensure_ascii=False, indent=4)
             print(f"✅ Archivo crudo guardado: {ruta_crudo}")
 
         if not data_context:
-            print("No se encontraron tweets nuevos hoy.")
-            return
+            raise RuntimeError("❌ El archivo reciclado estaba vacío. Abortando corrida.")
 
         # --- VERIFICACIÓN DE SEGURIDAD ---
         gobernadores_con_datos = [h for h, t in diccionario_crudo.items() if isinstance(t, list) and len(t) > 0]
@@ -321,6 +317,7 @@ def ejecutar_monitoreo():
             print(f"⚠️ Monitoreo insuficiente: Solo se hallaron datos de {len(gobernadores_con_datos)} gobernadores.")
             print("Abortando llamadas a IA para evitar análisis sesgado y ahorrar tokens.")
             return
+
 
         # =========================
         # CAMINO 1: INSTITUCIONAL
