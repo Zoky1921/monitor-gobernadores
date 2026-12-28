@@ -10,7 +10,7 @@ from google.genai import types
 from json_repair import repair_json
 
 # 1. Cargar llaves
-SOCIALDATA_API_KEY: ${{ secrets.SOCIALDATA_API_KEY }}
+SOCIALDATA_API_KEY = os.environ.get("SOCIALDATA_API_KEY")
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY")
 OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY")
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
