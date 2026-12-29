@@ -795,7 +795,7 @@ Acto 4 — Saldo Presidencial: balance final para el capital político de la Cas
                         modelo=MODELO_GROK_SUBTRAMA,
                         prompt=prompt_subtrama,
                         timeout=180,
-                        max_tokens=10000,
+                        max_tokens=20000,
                         temperature=0.2,
                     )
 
