@@ -1,0 +1,151 @@
+{
+    "clima_general": "TENSION",
+    "resumen_ejecutivo": "La jornada estuvo marcada por la reivindicación de la gestión provincial frente al ajuste nacional. Kicillof criticó el modelo de Milei, mientras Llaryora y Weretilneck exhibieron autonomía en seguridad e infraestructura. Macri contrastó su gestión en CABA con la provincia. El resto de los gobernadores se refugió en la agenda local, evitando posicionamientos federales.",
+    "analisis_profundo": "Acto 1 — El Conflicto Central: El día dejó en evidencia la fractura entre el relato de ajuste nacional y la necesidad de las provincias de mostrar gestión. El tuit de Kicillof, replicando a Katopodis, es una declaración de principios: la provincia de Buenos Aires se presenta como dique de contención frente al 'modelo de mucho ajuste'. Pero no es el único. Llaryora, al condecorar a los efectivos del operativo Puma Blanco, dejó una frase que resuena como crítica: 'Frente a la insuficiente presencia de fuerzas federales... nuestra provincia asume la responsabilidad'. Es la misma lógica de Weretilneck cuando anuncia que el nuevo Hospital Zatti se construirá 'con recursos de nuestra energía'. La subtexto es clara: la Nación se retira, las provincias se las arreglan solas.\n\nActo 2 — Los Alineamientos: En este escenario, se perfilan dos bloques. Por un lado, los gobernadores que explicitan la confrontación con Nación: Kicillof, y en menor medida Llaryora con su crítica a la falta de fuerzas federales. Por otro, los que optan por una gestión autónoma sin confrontación directa: Weretilneck, Zdero, Cornejo, Passalacqua, Figueroa, Poggi, Jaldo. Macri, desde CABA, aprovecha para marcar diferencias con la gestión kirchnerista en provincia, reforzando su perfil de 'ley y orden'. La ausencia de referencias a la Casa Rosada en la mayoría de los tuits es un silencio que habla: prefieren no dar batalla en el terreno nacional y concentrarse en el cabotaje.\n\nActo 3 — La Micro-política: Los gobernadores de provincias periféricas se refugian en la agenda local. Zdero muestra exportaciones y viviendas; Passalacqua inaugura un hospital; Poggi entrega computadoras y apoya clubes; Jaldo firma convenios viales. Son gestos de supervivencia política: mostrar gestión en un contexto de ajuste. Pero también son una forma de decir 'nosotros hacemos lo nuestro, sin esperar nada de Nación'. La excepción es Llaryora, que eleva la apuesta con un golpe al narcotráfico que busca posicionarlo como un líder provincial fuerte, con aspiraciones nacionales.\n\nActo 4 — Saldo Presidencial: Para la Casa Rosada, el balance es agridulce. No hubo una embestida coordinada contra el ajuste, pero sí una sorda competencia por mostrar autonomía. El riesgo es que cada gobernador que exhibe logros sin mencionar a Nación está, implícitamente, deslegitimando el relato de que el ajuste es necesario. La pregunta que queda flotando es: ¿cuánto puede durar esta paz armada, donde las provincias hacen su juego mientras la Nación mira desde lejos?",
+    "temas_calientes": [
+        {
+            "tema": "Crítica al ajuste nacional y defensa de la obra pública",
+            "gobernadores_involucrados": [
+                "@Kicillofok"
+            ]
+        },
+        {
+            "tema": "Autonomía provincial en seguridad y narcotráfico",
+            "gobernadores_involucrados": [
+                "@MartinLlaryora",
+                "@Weretilneck",
+                "@alfredocornejo"
+            ]
+        },
+        {
+            "tema": "Infraestructura y desarrollo con recursos propios",
+            "gobernadores_involucrados": [
+                "@Weretilneck",
+                "@MartinLlaryora",
+                "@LeandroZdero"
+            ]
+        },
+        {
+            "tema": "Exportaciones y proyección internacional",
+            "gobernadores_involucrados": [
+                "@LeandroZdero",
+                "@Weretilneck"
+            ]
+        },
+        {
+            "tema": "Contraste de modelos de gestión: CABA vs Provincia",
+            "gobernadores_involucrados": [
+                "@jorgemacri"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@Kicillofok (RT de @gkatopodis)",
+        "texto": "En #Dolores estamos pavimentando 15 cuadras de la ciudad, una intervención para mejorar la circulación y la conectividad en distintos barrios.\n\nEs parte de la tarea que lleva adelante @Kicillofok: enfrentar un modelo de mucho ajuste, sostener la obra pública y trabajar junto a los intendentes para dar respuestas concretas a las y los bonaerenses.\n\n@jpgarciaok",
+        "por_que_es_clave": "El tuit sintetiza la estrategia de Kicillof de posicionarse como el principal opositor al ajuste de Milei, reivindicando la obra pública como emblema de gestión. Es una declaración de guerra simbólica en pleno cierre de año.",
+        "pregunta_openarg": "¿Puede la provincia de Buenos Aires sostener el ritmo de obra pública sin el respaldo de la coparticipación o es una promesa insostenible?"
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Kicillofok (Buenos Aires)",
+            "temas_mencionados": [
+                "obra pública",
+                "ajuste nacional",
+                "gestión provincial"
+            ],
+            "postura_politica": "Crítica al ajuste de Milei, reivindica la obra pública como responsabilidad provincial. Se posiciona como defensor del estado de bienestar frente al ajuste.",
+            "frase_fuerte": "enfrentar un modelo de mucho ajuste, sostener la obra pública"
+        },
+        {
+            "gobernador": "@jorgemacri (CABA)",
+            "temas_mencionados": [
+                "seguridad",
+                "recuperación de propiedades",
+                "ley y orden"
+            ],
+            "postura_politica": "Exalta la gestión de CABA en contraste con la provincia de Buenos Aires, mostrando eficacia en desalojos y seguridad. Crítica implícita al gobierno provincial.",
+            "frase_fuerte": "La diferencia es ABISMAL. La gestión de CABA está a años luz de cualquier gestión kirchnerista"
+        },
+        {
+            "gobernador": "@LeandroZdero (Chaco)",
+            "temas_mencionados": [
+                "vivienda",
+                "emergencia hídrica",
+                "exportaciones",
+                "infraestructura"
+            ],
+            "postura_politica": "Gestión local enfocada en soluciones concretas, sin mencionar a Nación. Muestra capacidad de gestión autónoma.",
+            "frase_fuerte": "La producción chaqueña, después de muchos años, ya sale al mundo vía fluvial."
+        },
+        {
+            "gobernador": "@MartinLlaryora (Córdoba)",
+            "temas_mencionados": [
+                "infraestructura hídrica",
+                "educación universitaria",
+                "narcotráfico",
+                "gestión municipal"
+            ],
+            "postura_politica": "Fuerte perfil de gestión, destacando inversiones y lucha contra el narcotráfico. Crítica implícita a la falta de presencia federal en seguridad.",
+            "frase_fuerte": "Frente a la insuficiente presencia de fuerzas federales en distintos puntos del interior del país, nuestra provincia asume la responsabilidad de dar respuestas concretas"
+        },
+        {
+            "gobernador": "@alfredocornejo (Mendoza)",
+            "temas_mencionados": [
+                "seguridad",
+                "incorporación de policías"
+            ],
+            "postura_politica": "Gestión en seguridad, mostrando aumento de efectivos. Sin referencia nacional.",
+            "frase_fuerte": "497 nuevos policías se incorporan a la fuerza provincial y así Mendoza alcanza los 934 nuevos efectivos durante 2026"
+        },
+        {
+            "gobernador": "@passalacquaok (Misiones)",
+            "temas_mencionados": [
+                "salud pública",
+                "infraestructura hospitalaria"
+            ],
+            "postura_politica": "Gestión local en salud, destacando inversión. Sin mención nacional.",
+            "frase_fuerte": "Cerramos el año con una gran noticia para la salud pública de Misiones."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa (Neuquén)",
+            "temas_mencionados": [
+                "participación comunitaria",
+                "autonomía local"
+            ],
+            "postura_politica": "Promueve la autonomía de comunidades, con un discurso de gestión participativa. Sin referencia nacional.",
+            "frase_fuerte": "Cuando una comunidad puede planificar su destino, gana autonomía, fortalece su identidad"
+        },
+        {
+            "gobernador": "@Weretilneck (Río Negro)",
+            "temas_mencionados": [
+                "energía",
+                "salud",
+                "narcotráfico",
+                "femicidio",
+                "exportaciones",
+                "deporte"
+            ],
+            "postura_politica": "Fuerte perfil de gestión autónoma, usando recursos provinciales para financiar obras. Destaca capacidad exportadora y lucha contra el crimen.",
+            "frase_fuerte": "Neuquén produce. Río Negro exporta."
+        },
+        {
+            "gobernador": "@claudiojpoggi (San Luis)",
+            "temas_mencionados": [
+                "administración pública",
+                "deporte",
+                "viviendas"
+            ],
+            "postura_politica": "Gestión local con anuncios de computadoras y apoyo a clubes. Sin contenido político federal.",
+            "frase_fuerte": "La Vivienda volvió a San Luis y volvió para quedarse !!!"
+        },
+        {
+            "gobernador": "@OsvaldoJaldo (Tucumán)",
+            "temas_mencionados": [
+                "infraestructura vial",
+                "gestión municipal"
+            ],
+            "postura_politica": "Gestión local, coordinación con municipios. Sin mención nacional.",
+            "frase_fuerte": "Seguimos trabajando de manera articulada con los municipios y las comunas"
+        }
+    ]
+}

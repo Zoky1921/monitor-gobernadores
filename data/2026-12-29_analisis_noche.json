@@ -1,0 +1,125 @@
+{
+    "clima_general": "TENSO",
+    "resumen_ejecutivo": "La agenda federal muestra a los gobernadores enfocados en la gestión local, la seguridad y la obra pública, mientras persisten cruces con la administración central por fondos y asistencia. En paralelo, mandatarios opositores cuestionan con dureza el modelo económico nacional y la paralización de infraestructura hídrica, marcando una marcada asimetría en el vínculo con la Casa Rosada.",
+    "analisis_profundo": "El mapa político federal exhibe una dinámica dual en el cierre del año. Por un lado, gobernadores como Martín Llaryora (Córdoba), Alberto Weretilneck (Río Negeri), Claudio Poggi (San Luis) y Osvaldo Jaldo (Tucumán) concentran su comunicación en la inauguración de obras de infraestructura, refuerzos en seguridad y asistencia habitacional o sanitaria, blindando la gestión territorial. En la vereda opuesta, mandatarios como Ricardo Quintela (La Rioja) endurecen el tono contra el Gobierno nacional, denunciando el impacto del ajuste y la parálisis de fondos para obras hídricas. A esto se suman tensiones legislativas locales, como el conflicto en Santa Cruz reportado por Claudio Vidal (Santa Cruz) ante la interrupción de informes de gestión, y posicionamientos en política internacional por parte de Axel Kicillof (Buenos Aires) y Ricardo Quintela (La Rioja), evidenciando que las administraciones provinciales operan con agendas propias que oscilan entre el pragmatismo de la gestión cotidiana y la confrontación político-ideológica con el Ejecutivo nacional.",
+    "temas_calientes": [
+        {
+            "tema": "Inversión en seguridad y incorporación de efectivos policiales",
+            "gobernadores_involucrados": [
+                "@MartinLlaryora",
+                "@alfredocornejo",
+                "@Weretilneck"
+            ]
+        },
+        {
+            "tema": "Críticas al ajuste nacional y parálisis de obra pública e hídrica",
+            "gobernadores_involucrados": [
+                "@QuintelaRicardo"
+            ]
+        },
+        {
+            "tema": "Obras de infraestructura sanitaria, agua y gas",
+            "gobernadores_involucrados": [
+                "@MartinLlaryora",
+                "@Weretilneck",
+                "@passalacquaok",
+                "@NachoTorresCH"
+            ]
+        },
+        {
+            "tema": "Sanciones a empresas de servicios públicos por deficiencias",
+            "gobernadores_involucrados": [
+                "@OsvaldoJaldo"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@QuintelaRicardo",
+        "texto": "Es indignante que Milei siga haciendo del ajuste una bandera mientras abandona a las provincias y les da la espalda a millones de argentinos y argentinas.",
+        "por_que_es_clave": "Representa la crítica más frontal y directa de un gobernador hacia la política económica del Ejecutivo nacional en la jornada.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@MartinLlaryora",
+            "temas_mencionados": [
+                "Infraestructura",
+                "Seguridad",
+                "Educación superior",
+                "Narcotráfico"
+            ],
+            "postura_politica": "Enfatiza la autonomía provincial y la inversión en obra pública y seguridad ante la ausencia de fuerzas federales.",
+            "frase_fuerte": "NO VAMOS A DAR NI UN PASO ATRÁS EN ESTA BATALLA."
+        },
+        {
+            "gobernador": "@QuintelaRicardo",
+            "temas_mencionados": [
+                "Ajuste nacional",
+                "Obras hídricas",
+                "Política internacional"
+            ],
+            "postura_politica": "Sostiene una confrontación frontal con la política económica nacional y cuestiona la falta de fondos para prevención.",
+            "frase_fuerte": "Es indignante que Milei siga haciendo del ajuste una bandera mientras abandona a las provincias y les da la espalda a millones de argentinos y argentinas."
+        },
+        {
+            "gobernador": "@OsvaldoJaldo",
+            "temas_mencionados": [
+                "Infraestructura vial",
+                "Servicios públicos",
+                "Emergencia climática"
+            ],
+            "postura_politica": "Adopta un perfil de gestión firme, exigiendo cumplimiento a las empresas prestatarias de servicios y coordinando asistencia.",
+            "frase_fuerte": "Una de ellas es que junto al ERSEPT, resolvimos multar a EDET por $5.000 millones por las deficiencias en la prestación del servicio eléctrico."
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Salud pública",
+                "Infraestructura energética",
+                "Seguridad",
+                "Rutas"
+            ],
+            "postura_politica": "Destaca el uso de recursos provinciales y petroleros para apalancar grandes obras y la modernización sanitaria.",
+            "frase_fuerte": "Contra el narcotráfico, toda la fuerza del Estado. Sin excepciones ni contemplaciones."
+        },
+        {
+            "gobernador": "@claudiojpoggi",
+            "temas_mencionados": [
+                "Vivienda",
+                "Deporte",
+                "Administración pública"
+            ],
+            "postura_politica": "Centra su actividad en la entrega de viviendas, apoyo a clubes sociales y mejora del equipamiento estatal.",
+            "frase_fuerte": "La Vivienda volvió a San Luis y volvió para quedarse !!!"
+        },
+        {
+            "gobernador": "@alfredocornejo",
+            "temas_mencionados": [
+                "Seguridad",
+                "Incorporación policial"
+            ],
+            "postura_politica": "Prioriza la inversión en capital humano para la fuerza de seguridad provincial dentro del marco legal.",
+            "frase_fuerte": "497 nuevos policías se incorporan a la fuerza provincial y así Mendoza alcanza los 934 nuevos efectivos durante 2026..."
+        },
+        {
+            "gobernador": "@passalacquaok",
+            "temas_mencionados": [
+                "Salud pública",
+                "Infraestructura sanitaria"
+            ],
+            "postura_politica": "Enfocado en la inauguración de infraestructura sanitaria local para acercar prestaciones a los municipios.",
+            "frase_fuerte": "En Puerto Libertad inauguramos el nuevo edificio del hospital, una infraestructura sanitaria de gran importancia..."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa",
+            "temas_mencionados": [
+                "Comisiones de fomento",
+                "Salud",
+                "Servicios públicos"
+            ],
+            "postura_politica": "Promueve la descentralización, la autonomía local y la articulación público-privada en servicios esenciales.",
+            "frase_fuerte": "MELIQUINA EMPIEZA A ESCRIBIR SU PROPIO FUTURO"
+        }
+    ]
+}
