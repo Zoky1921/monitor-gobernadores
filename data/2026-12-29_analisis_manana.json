@@ -1,0 +1,183 @@
+{
+    "clima_general": "TENSO",
+    "resumen_ejecutivo": "La jornada federal muestra a los gobernadores enfocados en la gestión de emergencias hídricas y el anuncio de obras de infraestructura, mientras coexisten fuertes cruces políticos con la administración nacional por fondos y desfinanciamiento. Se destacan las duras críticas de Ricardo Quintela (La Rioja) al gobierno central por el parate en obras hídricas y la falta de envío de fondos, contraponiéndose con la tónica de gestión y anuncios locales que imprimen mandatarios como Martín Llaryora (Córdoba) y Alberto Weretilneck (Río Ne",
+    "analisis_profundo": "El mapa federal exhibe una marcada dualidad entre la gestión cotidiana de crisis climáticas y el posicionamiento político frente a las restricciones presupuestarias nacionales. Por un lado, gobernadores como Osvaldo Jaldo (Tucumán) y Leandro Zdero (Chaco) debieron administrar respuestas urgentes ante temporales y emergencias hídricas, combinando la asistencia social con medidas punitivas hacia empresas prestatarias de servicios públicos, tal es el caso de la millonaria multa aplicada a EDET en territorio tucumano. En paralelo, mandatarios provinciales con perfil hipergestión como Martín Llaryora (Córdoba) y Alberto Weretilneck (Río Negro) optaron por blindar su agenda mediática con anuncios de fuertes inversiones en infraestructura vial, energética y sanitaria, destacando la inminente puesta en marcha del oleoducto VMOS en suelo rionegrino y la inauguración de centros universitarios y obras de gas en Córdoba. Sin embargo, la tensión política estructural escala a través de figuras como Ricardo Quintela (La Rioja), quien endureció su discurso contra la Casa Rosada al denunciar el abandono de la obra pública y la paralización de fondos hídricos esenciales. A esto se suman conflictos institucionales internos en las legislaturas provinciales, como el vivido por Claudio Vidal (Santa Cruz) ante la abrupta interrupción del informe de gestión por parte de la oposición legislativa. En suma, el federalismo transita un fin de año atravesado por la urgencia climática, el músculo de la gestión local y un enfrentamiento latente por los recursos fiscales.",
+    "temas_calientes": [
+        {
+            "tema": "Emergencia climática, asistencia a inundados y multas a empresas de servicios",
+            "gobernadores_involucrados": [
+                "@OsvaldoJaldo",
+                "@LeandroZdero",
+                "@gustavovaldesok"
+            ]
+        },
+        {
+            "tema": "Ataques y cuestionamientos directos al gobierno nacional por ajuste y obra pública",
+            "gobernadores_involucrados": [
+                "@QuintelaRicardo"
+            ]
+        },
+        {
+            "tema": "Inversiones en infraestructura energética, vial y conectividad regional",
+            "gobernadores_involucrados": [
+                "@Weretilneck",
+                "@MartinLlaryora",
+                "@NachoTorresCH"
+            ]
+        },
+        {
+            "tema": "Conflictividad institucional y debate de gestión en poderes legislativos provinciales",
+            "gobernadores_involucrados": [
+                "@ClaudioVidalSer"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@QuintelaRicardo",
+        "texto": "Es indignante que Milei siga haciendo del ajuste una bandera mientras abandona a las provincias y les da la espalda a millones de argentinos y argentinas. Un ajuste cruel, sádico y salvaje que golpea directamente a las familias argentinas, que paraliza obras, recorta recursos y desfinancia políticas de prevención como si las necesidades de las provincias fueran un gasto innecesario.",
+        "por_que_es_clave": "Representa la postura más confrontativa y explícita del bloque de gobernadores opositores contra la política fiscal y de abandono de obra pública del Ejecutivo nacional.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@jorgemacri",
+            "temas_mencionados": [
+                "Seguridad",
+                "Desalojos",
+                "Gestión urbana"
+            ],
+            "postura_politica": "Enfatiza el orden público y la recuperación de propiedades usurpadas en la Ciudad, confrontando implícitamente con los modelos de seguridad de otras jurisdicciones.",
+            "frase_fuerte": "Hecho. Propiedad recuperada. Ley y orden."
+        },
+        {
+            "gobernador": "@LeandroZdero",
+            "temas_mencionados": [
+                "Emergencia hídrica",
+                "Producción",
+                "Infraestructura fluvial"
+            ],
+            "postura_politica": "Prioriza la asistencia a los afectados por inundaciones y destaca hitos de exportación y logística fluvial de la producción chaqueña.",
+            "frase_fuerte": "La producción chaqueña, después de muchos años, ya sale al mundo vía fluvial."
+        },
+        {
+            "gobernador": "@NachoTorresCH",
+            "temas_mencionados": [
+                "Infraestructura de gas",
+                "Créditos accesibles"
+            ],
+            "postura_politica": "Promueve soluciones habitacionales y de servicios básicos mediante financiamiento conjunto entre el Estado provincial y el sector privado.",
+            "frase_fuerte": "NUEVOS CRÉDITOS ACCESIBLES PARA CONECTAR TU CASA AL GAS NATURAL"
+        },
+        {
+            "gobernador": "@MartinLlaryora",
+            "temas_mencionados": [
+                "Obra pública",
+                "Educación",
+                "Seguridad",
+                "Narcotráfico"
+            ],
+            "postura_politica": "Exalta la gestión local, la cercanía con los intendentes y un rol activo de la provincia en la lucha contra el narcotráfico ante la falta de fuerzas federales.",
+            "frase_fuerte": "NO VAMOS A DAR NI UN PASO ATRÁS EN ESTA BATALLA."
+        },
+        {
+            "gobernador": "@gustavovaldesok",
+            "temas_mencionados": [
+                "Emergencia hídrica",
+                "Crecida de ríos"
+            ],
+            "postura_politica": "Se muestra en territorio coordinando la asistencia a los sectores vulnerables afectados por las inundaciones locales.",
+            "frase_fuerte": "En estos momentos difíciles para Paso de la Patria, junto al Intendente estuvimos en los sectores más afectados por la crecida..."
+        },
+        {
+            "gobernador": "@ZiliottoSergio",
+            "temas_mencionados": [
+                "Recursos provinciales",
+                "Sistema previsional",
+                "Acuerdos con Nación"
+            ],
+            "postura_politica": "Valora el diálogo institucional con la Jefatura de Gabinete nacional para adelantar fondos coparticipables destinados al sistema previsional.",
+            "frase_fuerte": "RECUPERAMOS MÁS RECURSOS PARA EL SISTEMA PREVISIONAL PROVINCIAL Y PARA NUESTROS MUNICIPIOS."
+        },
+        {
+            "gobernador": "@QuintelaRicardo",
+            "temas_mencionados": [
+                "Ajuste nacional",
+                "Obras hídricas",
+                "Política internacional"
+            ],
+            "postura_politica": "Sostiene una dura retórica contra el gobierno central por el recorte de fondos y la falta de ejecución en infraestructura preventiva.",
+            "frase_fuerte": "Es indignante que Milei siga haciendo del ajuste una bandera mientras abandona a las provincias y les da la espalda a millones de argentinos y argentinas."
+        },
+        {
+            "gobernador": "@passalacquaok",
+            "temas_mencionados": [
+                "Infraestructura hospitalaria",
+                "Producción",
+                "Comunidad"
+            ],
+            "postura_politica": "Mantiene una agenda enfocada en la mejora de la infraestructura local y el estímulo a la producción y el trabajo misionero.",
+            "frase_fuerte": "Para mí, el progreso también tiene que ver con eso: que la gente pueda ser un poquito más feliz cada día, produciendo, trabajando y viviendo mejor."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa",
+            "temas_mencionados": [
+                "Salud",
+                "Articulación público-privada",
+                "Servicios"
+            ],
+            "postura_politica": "Impulsa alianzas estratégicas con sindicatos e inversores para expandir la infraestructura sanitaria y de servicios en zonas hidrocarburíferas.",
+            "frase_fuerte": "Este es el camino: trabajar en equipo, articulando los sistemas público y privado para que cada neuquino pueda acceder a una atención de calidad..."
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Infraestructura vial",
+                "Salud",
+                "Energía",
+                "Vaca Muerta"
+            ],
+            "postura_politica": "Posiciona a su provincia como un actor clave en la exportación energética nacional y despliega una intensa agenda de obras sanitarias y viales.",
+            "frase_fuerte": "Neuquén produce. Río Negro exporta."
+        },
+        {
+            "gobernador": "@claudiojpoggi",
+            "temas_mencionados": [
+                "Deporte",
+                "Clubes sociales",
+                "Viviendas",
+                "Obra pública"
+            ],
+            "postura_politica": "Concentra su comunicación en la entrega de viviendas y el fortalecimiento de la infraestructura para clubes sociales y deportivos infantiles.",
+            "frase_fuerte": "La Vivienda volvió a San Luis y volvió para quedarse !!!"
+        },
+        {
+            "gobernador": "@ClaudioVidalSer",
+            "temas_mencionados": [
+                "Conflictividad legislativa",
+                "Informe de gestión"
+            ],
+            "postura_politica": "Cuestiona duramente a la oposición legislativa por interrumpir el debate institucional y eludir la rendición de cuentas.",
+            "frase_fuerte": "No necesitamos más palos en la rueda. Necesitamos que cada uno asuma la responsabilidad que le corresponde."
+        },
+        {
+            "gobernador": "@EliasSuarezSDE",
+            "temas_mencionados": [
+                "Viviendas",
+                "Emergencia hídrica"
+            ],
+            "postura_politica": "Informa de manera escueta sobre planes habitacionales masivos y el seguimiento de la situación hídrica en la provincia.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@OsvaldoJaldo",
+            "temas_mencionados": [
+                "Emergencia climática",
+                "Sanciones a empresas",
+                "Deportes"
+            ],
+            "postura_politica": "Ejerce un fuerte control sobre las empresas concesionadas de servicios públicos aplicando multas severas y rindiendo cuentas sobre la crisis climática local.",
+            "frase_fuerte": "Sabemos lo que significa para una familia estar sin luz y sin agua potable en medio de temperaturas extremas."
+        }
+    ]
+}

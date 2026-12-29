@@ -1,0 +1,91 @@
+{
+    "clima_general": "TENSION",
+    "resumen_ejecutivo": "La jornada estuvo marcada por la gestión local de los gobernadores, con un claro mensaje de autonomía frente a la Nación. Weretilneck (Río Negro) se hizo cargo de rutas nacionales, evidenciando el repliegue federal. Jorge Macri (CABA) reforzó su perfil de 'Ley y orden' contrastando con la provincia de Buenos Aires. Llaryora (Córdoba) y Poggi (San Luis) se enfocaron en obras provinciales, mientras Zdero (Chaco) destacó la salida exportadora fluvial. La ausencia de pronunciamientos sobre la macroeconomía sugiere un cálculo de supervivencia.",
+    "analisis_profundo": "Acto 1 — El Conflicto Central: La tensión dominante de la jornada es la disputa soterrada entre las provincias y la Nación por la provisión de infraestructura y seguridad. El tuit de Alberto Weretilneck (Río Negro) al anunciar que la provincia se hace cargo de las rutas nacionales 22 y 151 es una declaración de autonomía forzada por la ausencia del Estado nacional. No menciona a la Casa Rosada, pero la omisión es elocuente: la provincia repara lo que Nación abandonó. En paralelo, Jorge Macri (CABA) despliega una batería de tuits sobre recuperación de propiedades tomadas, construyendo un relato de eficiencia y orden que contrasta implícitamente con la gestión de Axel Kicillof en la provincia de Buenos Aires, gobernador que no tuiteó en la ventana analizada. Este contraste es una jugada de posicionamiento simbólico en la disputa por la seguridad, uno de los ejes centrales de la agenda nacional.\n\nActo 2 — Los Alineamientos: Los alineamientos se dibujan con claridad. Por un lado, los gobernadores que asumen un rol de gestores autónomos frente a un Estado nacional que perciben como ausente: Weretilneck y Macri. Por otro, los que se refugian en la agenda local sin confrontar: Martín Llaryora (Córdoba) y Claudio Poggi (San Luis) despliegan un festival de obras y programas deportivos que refuerzan su imagen de eficiencia provincial, pero evitan cualquier roce con Nación. Leandro Zdero (Chaco) se suma a este grupo con un anuncio de exportaciones fluviales que muestra capacidad de gestión sin necesidad de la Nación. No hay coordinación explícita, pero el patrón de 'nado sincronizado' es evidente: todos ignoran a la Casa Rosada, lo que constituye un mensaje en sí mismo.\n\nActo 3 — La Micro-política: La micro-política de las provincias periféricas se manifiesta en la elección de temas de bajo riesgo político. Poggi inaugura vestuarios de clubes y firma comodatos; Zdero celebra el trigo chaqueño; Llaryora recorre Punilla con anuncios de gas y educación. Son gestos de supervivencia política: en un contexto de ajuste fiscal, mostrar gestión es la mejor defensa. Pero también son una forma de marcar territorio: 'nosotros gobernamos, aunque Nación no acompañe'. La ausencia de menciones a la coparticipación o a la deuda provincial es significativa: los gobernadores evitan abrir frentes de conflicto que no pueden ganar.\n\nActo 4 — Saldo Presidencial: El saldo presidencial es de desgaste silencioso. La Casa Rosada no recibe ataques directos, pero tampoco defensas. Los gobernadores que podrían ser aliados (Llaryora, Zdero) no mencionan al presidente. Los que son opositores (Macri, Weretilneck) marcan diferencias sin nombrarlo. El silencio de los gobernadores peronistas (Kicillof, Quintela, Jaldo) en la ventana analizada es una omisión estratégica: no quieren desgastarse en una discusión que no les suma. En conjunto, la jornada deja la sensación de un federalismo que se reacomoda por goteo, con cada provincia buscando su propio rumbo mientras la Nación mira desde lejos.",
+    "temas_calientes": [
+        {
+            "tema": "Reclamo implícito por abandono nacional en rutas",
+            "gobernadores_involucrados": [
+                "@Weretilneck"
+            ]
+        },
+        {
+            "tema": "Contraste de gestión en seguridad entre CABA y PBA",
+            "gobernadores_involucrados": [
+                "@jorgemacri"
+            ]
+        },
+        {
+            "tema": "Inversión provincial como marca de autonomía",
+            "gobernadores_involucrados": [
+                "@MartinLlaryora",
+                "@claudiojpoggi"
+            ]
+        },
+        {
+            "tema": "Salida exportadora como gestión exitosa",
+            "gobernadores_involucrados": [
+                "@LeandroZdero"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@Weretilneck",
+        "texto": "NOS HICIMOS CARGO DE LAS RUTAS 22 Y 151\n\nEstamos realizando obras de reparación en los tramos más deteriorados para mejorar las condiciones de circulación y brindar mayor seguridad a las y los rionegrinos que transitan diariamente por estas rutas.\n\nRío Negro tiene rumbo, Río Negro tiene futuro.",
+        "por_que_es_clave": "Es la declaración más explícita de autonomía provincial frente al repliegue del Estado nacional. Al hacerse cargo de rutas que son jurisdicción federal, Weretilneck expone la ausencia de inversión de Nación y se posiciona como gestor eficiente, enviando un mensaje directo a la Casa Rosada sin mencionarla.",
+        "pregunta_openarg": "¿Hasta qué punto la decisión de Weretilneck de hacerse cargo de rutas nacionales es un acto de gestión o una declaración de guerra política contra el ajuste de Milei?"
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@jorgemacri (CABA)",
+            "temas_mencionados": [
+                "seguridad",
+                "recuperación de propiedades",
+                "orden urbano"
+            ],
+            "postura_politica": "Refuerza su perfil de gestión eficiente en seguridad, contrastando implícitamente con la provincia de Buenos Aires y el gobierno nacional. Cada tuit es una marca de territorio: en CABA funciona el 'Ley y orden', mientras en el conurbano reina el caos. Es una jugada de posicionamiento simbólico en la disputa por la seguridad, uno de los ejes centrales de la agenda nacional.",
+            "frase_fuerte": "Hecho. Propiedad recuperada. Ley y orden."
+        },
+        {
+            "gobernador": "@LeandroZdero (Chaco)",
+            "temas_mencionados": [
+                "exportaciones",
+                "producción",
+                "infraestructura fluvial"
+            ],
+            "postura_politica": "Muestra capacidad de gestión provincial en el plano económico, destacando la salida de trigo por vía fluvial. Es un mensaje de eficiencia y desarrollo sin necesidad de la Nación. Agenda local sin impacto federal directo, pero con un subtexto de autonomía económica.",
+            "frase_fuerte": "La producción chaqueña, después de muchos años, ya sale al mundo vía fluvial."
+        },
+        {
+            "gobernador": "@MartinLlaryora (Córdoba)",
+            "temas_mencionados": [
+                "obras públicas",
+                "educación",
+                "gas natural",
+                "desarrollo local"
+            ],
+            "postura_politica": "Despliega una intensa agenda de obras e inversiones provinciales, reforzando la imagen de Córdoba como un polo de desarrollo autónomo. No menciona a la Nación, lo que en el contexto de ajuste fiscal es una forma de decir 'nosotros solos podemos'. Es un refugio en la agenda de cabotaje para evitar conflictos con la Casa Rosada.",
+            "frase_fuerte": "Es una enorme alegría que en #Córdoba estemos terminando el año de esta manera: invirtiendo en el desarrollo y el #progreso de nuestra querida provincia."
+        },
+        {
+            "gobernador": "@Weretilneck (Río Negro)",
+            "temas_mencionados": [
+                "rutas nacionales",
+                "infraestructura vial",
+                "autonomía provincial"
+            ],
+            "postura_politica": "Asume competencias nacionales al hacerse cargo de las rutas 22 y 151, evidenciando el abandono del gobierno nacional. Es un acto de autonomía forzada y una crítica implícita al ajuste de Milei. La omisión de mencionar a Nación es estratégica: no necesita nombrarla para que se entienda el mensaje.",
+            "frase_fuerte": "NOS HICIMOS CARGO DE LAS RUTAS 22 Y 151"
+        },
+        {
+            "gobernador": "@claudiojpoggi (San Luis)",
+            "temas_mencionados": [
+                "deporte",
+                "clubes",
+                "juventud"
+            ],
+            "postura_politica": "Agenda local sin impacto federal. Se enfoca en programas deportivos provinciales, evitando cualquier posicionamiento nacional. Es un refugio en la gestión de cabotaje, típico de provincias periféricas en tiempos de tensión fiscal.",
+            "frase_fuerte": "Creciendo con tu Club"
+        }
+    ]
+}
