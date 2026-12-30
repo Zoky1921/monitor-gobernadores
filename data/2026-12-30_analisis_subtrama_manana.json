@@ -1,0 +1,94 @@
+{
+    "clima_general": "TENSION",
+    "resumen_ejecutivo": "La jornada deja dos señales fuertes: Quintela judicializa el reclamo por el fideicomiso vial, escalando la pelea fiscal con Nación; Figueroa celebra la exportación de gas de Vaca Muerta como muestra de autonomía energética. Macri refuerza su perfil de ley y orden en CABA, mientras Zdero y Poggi se refugian en gestión local sin impacto federal.",
+    "analisis_profundo": "Acto 1 — El Conflicto Central: La tensión fiscal domina la agenda con la jugada de Ricardo Quintela (La Rioja). Al obtener la concesión del recurso de casación en la Cámara Federal, el gobernador riojano transforma un reclamo administrativo en una batalla judicial de alto voltaje. No es solo por el fideicomiso vial: es un desafío directo a la discrecionalidad del Ejecutivo Nacional en la asignación de fondos. La pregunta que flota es si otros gobernadores replicarán esta estrategia.\n\nActo 2 — Los Alineamientos: Rolando Figueroa (Neuquén) se posiciona como el gran beneficiario del nuevo corredor exportador de gas. Su mensaje 'Si le va bien a Neuquén, le va bien a la Argentina' es una declaración de independencia energética y un recordatorio de que Vaca Muerta es el motor que el resto del país necesita. No hay mención a Nación; la autonomía es total. Jorge Macri (CABA), por su lado, capitaliza la recuperación de propiedades usurpadas, marcando territorio en seguridad y diferenciándose del relato nacional de descontrol. Ambos, desde distintos flancos, consolidan poder local sin pedir permiso.\n\nActo 3 — La Micro-política: Leandro Zdero (Chaco) y Claudio Poggi (San Luis) eligen el repliegue territorial. Zdero se enfoca en la emergencia hídrica, mostrando gestión en la periferia chaqueña. Poggi inaugura pavimento y diplomaturas, una apuesta por la administración de cabotaje. Sus silencios sobre la macroeconomía o los roces con Nación son elocuentes: prefieren no exponerse en un tablero que no controlan.\n\nActo 4 — Saldo Presidencial: Para la Casa Rosada, el día deja dos frentes abiertos. La vía judicial de Quintela puede contagiar a otras provincias. La autonomía energética de Figueroa refuerza la idea de que Nación ya no es el centro distribuidor. Macri, desde CABA, le disputa el monopolio de la seguridad. El capital político del presidente se erosiona en la periferia, mientras los gobernadores construyen sus propios relatos de eficacia.",
+    "temas_calientes": [
+        {
+            "tema": "Judicialización del reclamo fiscal por fideicomiso vial",
+            "gobernadores_involucrados": [
+                "@QuintelaRicardo"
+            ]
+        },
+        {
+            "tema": "Exportación de gas de Vaca Muerta como señal de autonomía energética provincial",
+            "gobernadores_involucrados": [
+                "@Rolo_Figueroa"
+            ]
+        },
+        {
+            "tema": "Discurso de ley y orden en CABA con foco en recuperación de propiedades",
+            "gobernadores_involucrados": [
+                "@jorgemacri"
+            ]
+        },
+        {
+            "tema": "Gestión de emergencia hídrica en provincias del NEA",
+            "gobernadores_involucrados": [
+                "@LeandroZdero"
+            ]
+        },
+        {
+            "tema": "Agenda de gestión local sin vinculación federal en provincias periféricas",
+            "gobernadores_involucrados": [
+                "@claudiojpoggi"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@jorgemacri",
+        "texto": "Nunca más vamos a permitir que los porteños tengan que convivir con la barbarie.\n\nPropiedad recuperada.\n\nLey y orden.",
+        "por_que_es_clave": "Macri sintetiza su eje de campaña permanente: eficacia policial contra la usurpación. Es un guiño a su base electoral y una presión indirecta sobre Nación para que adopte su mismo tono duro. La frase 'nunca más' busca instalar un quiebre con gestiones anteriores.",
+        "pregunta_openarg": "¿La estrategia de 'ley y orden' de Macri en CABA es exportable a otras provincias sin generar conflictos de derechos, o es una excepción metropolitana?"
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@jorgemacri (CABA)",
+            "temas_mencionados": [
+                "seguridad",
+                "recuperación de propiedades",
+                "obra pública (puente ferroviario)"
+            ],
+            "postura_politica": "Refuerza su perfil de mano dura contra la usurpación, mostrando resultados concretos (propiedades recuperadas) y celebrando la obra pública como gestión propia. Omite cualquier referencia a Nación, consolidando su autonomía política en materia de seguridad.",
+            "frase_fuerte": "Nunca más vamos a permitir que los porteños tengan que convivir con la barbarie."
+        },
+        {
+            "gobernador": "@LeandroZdero (Chaco)",
+            "temas_mencionados": [
+                "emergencia hídrica",
+                "gestión municipal"
+            ],
+            "postura_politica": "Se muestra como gestor eficiente en la emergencia, articulando con municipios. No menciona a Nación, lo que sugiere que la provincia resuelve sola los problemas locales. Agenda de bajo impacto federal.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@QuintelaRicardo (La Rioja)",
+            "temas_mencionados": [
+                "fideicomiso vial",
+                "justicia federal",
+                "recursos provinciales"
+            ],
+            "postura_politica": "Escala el conflicto con Nación por la vía judicial. Al obtener el recurso de casación, transforma un reclamo administrativo en una causa judicial que obliga al Gobierno nacional a rendir cuentas. Es una jugada para posicionarse como defensor de los intereses provinciales frente al ajuste.",
+            "frase_fuerte": "La defensa de los intereses de La Rioja y de los recursos que les corresponden a las provincias no se negocia."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa (Neuquén)",
+            "temas_mencionados": [
+                "exportación de gas",
+                "Vaca Muerta",
+                "política local (Senillosa)"
+            ],
+            "postura_politica": "Celebra la exportación de gas a Brasil como un hito de autonomía energética y desarrollo provincial. Con el eslogan 'Si le va bien a Neuquén, le va bien a la Argentina', marca distancia del centro nacional y se posiciona como locomotora económica. En lo local, fortalece su armado político 'Comunidad'.",
+            "frase_fuerte": "Primero abastecemos a los neuquinos y al país, y ahora estamos abriendo nuevos mercados para generar divisas, inversión y trabajo."
+        },
+        {
+            "gobernador": "@claudiojpoggi (San Luis)",
+            "temas_mencionados": [
+                "obra pública (pavimento)",
+                "educación (diplomatura en IA)",
+                "gestión administrativa"
+            ],
+            "postura_politica": "Apuesta a la gestión local de bajo perfil, sin referencias a la macroeconomía ni a Nación. Inaugura cuadras y entrega diplomas, mostrando una provincia que funciona por inercia propia. Agenda de cabotaje sin conflicto.",
+            "frase_fuerte": null
+        }
+    ]
+}

@@ -1,0 +1,165 @@
+{
+    "clima_general": "ESTABLE",
+    "resumen_ejecutivo": "Los gobernadores provinciales concentraron su agenda pública en la gestión local, la inauguración de infraestructura vial y sanitaria, y los operativos de seguridad. Destacan las inversiones en obra pública municipal, los avances en materia energética y la asistencia ante emergencias hídricas, priorizando la administración territorial por encima de las disputas partidarias nacionales.",
+    "analisis_profundo": "La jornada refleja un marcado repliegue de los mandatarios provinciales hacia la gestión territorial y la ejecución de recursos propios o articulados con municipios. Se observa un denominador común vinculado a la obra pública urbana, la conectividad vial y la mejora de servicios esenciales como agua y gas, a pesar del contexto de restricción financiera general. En paralelo, mandatarios de distintas regiones reportan avances significativos en materia de seguridad, lucha contra el narcotráfico y resolución de conflictos habitacionales. Por otro lado, persiste la tensión institucional en torno a los recursos federales y la ejecución de fondos para infraestructura interjurisdiccional, evidenciando que la relación con Nación sigue siendo un foco latente de conflicto legal y político. La actividad digital de los gobernadores funciona principalmente como una vidriera de gestión y proximidad con los intendentes y vecinos.",
+    "temas_calientes": [
+        {
+            "tema": "Obras de infraestructura y conectividad vial",
+            "gobernadores_involucrados": [
+                "@jorgemacri",
+                "@LeandroZdero",
+                "@MartinLlaryora",
+                "@JPValdesok",
+                "@OsvaldoJaldo"
+            ]
+        },
+        {
+            "tema": "Inversión en seguridad y lucha contra el delito",
+            "gobernadores_involucrados": [
+                "@jorgemacri",
+                "@alfredocornejo",
+                "@Weretilneck"
+            ]
+        },
+        {
+            "tema": "Desarrollo energético y exportación de hidrocarburos",
+            "gobernadores_involucrados": [
+                "@Rolo_Figueroa",
+                "@Weretilneck"
+            ]
+        },
+        {
+            "tema": "Reclamos por fondos nacionales y judiciales",
+            "gobernadores_involucrados": [
+                "@QuintelaRicardo"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@QuintelaRicardo",
+        "texto": "La defensa de los intereses de La Rioja y de los recursos que les corresponden a los estados provinciales no se negocia. Por eso, junto a @vtolosapaz, seguimos adelante con nuestro planteo judicial para que se investigue qué pasó con los fondos del fideicomiso vial y cuál fue el destino de los recursos que debían financiar las obras en las rutas nacionales.",
+        "por_que_es_clave": "Mantiene vigente la confrontación judicial y política con la administración central por la administración de recursos específicos.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@jorgemacri",
+            "temas_mencionados": [
+                "Seguridad",
+                "Desalojos",
+                "Obra vial"
+            ],
+            "postura_politica": "Enfatiza el principio de autoridad mediante el desalojo de propiedades usurpadas y la ejecución de infraestructura urbana.",
+            "frase_fuerte": "Nunca más vamos a permitir que los porteños tengan que convivir con la barbarie."
+        },
+        {
+            "gobernador": "@LeandroZdero",
+            "temas_mencionados": [
+                "Emergencia hídrica",
+                "Infraestructura vial",
+                "Viviendas"
+            ],
+            "postura_politica": "Mantiene el foco en la asistencia a zonas afectadas por inundaciones y la ejecución de obras viales articuladas con municipios.",
+            "frase_fuerte": "Continúan los trabajos articulados con los municipios ante la emergencia hídrica."
+        },
+        {
+            "gobernador": "@MartinLlaryora",
+            "temas_mencionados": [
+                "Turismo",
+                "Infraestructura",
+                "Educación superior",
+                "Energía"
+            ],
+            "postura_politica": "Promueve un modelo de desarrollo provincial basado en la obra pública descentralizada y la provisión de servicios sin dependencia nacional.",
+            "frase_fuerte": "En un momento donde en Argentina no se construye ni un cordón cuneta, nosotros estamos haciendo aquí la mayor inversión histórica desde el regreso de la democracia."
+        },
+        {
+            "gobernador": "@JPValdesok",
+            "temas_mencionados": [
+                "Emergencia hídrica",
+                "Asistencia social",
+                "Conectividad"
+            ],
+            "postura_politica": "Muestra despliegue territorial para contener los efectos de la crecida de los ríos en las localidades afectadas.",
+            "frase_fuerte": "Estamos cerca de cada correntino que atraviesa las consecuencias de las inundaciones por la creciente de los ríos."
+        },
+        {
+            "gobernador": "@QuintelaRicardo",
+            "temas_mencionados": [
+                "Reclamos judiciales",
+                "Fondos federales",
+                "Infraestructura vial"
+            ],
+            "postura_politica": "Sostiene una postura confrontativa contra la Casa Rosada exigiendo transparencia y rendición de cuentas sobre fondos viales.",
+            "frase_fuerte": "La defensa de los intereses de La Rioja y de los recursos que les corresponden a las provincias no se negocia."
+        },
+        {
+            "gobernador": "@alfredocornejo",
+            "temas_mencionados": [
+                "Seguridad",
+                "Incorporación policial"
+            ],
+            "postura_politica": "Destaca el fortalecimiento de la fuerza policial provincial como eje central de la gestión en materia de seguridad.",
+            "frase_fuerte": "Ser policía exige coraje, preparación, compromiso y vocación de servicio."
+        },
+        {
+            "gobernador": "@passalacquaok",
+            "temas_mencionados": [
+                "Salud pública",
+                "Regularización dominial"
+            ],
+            "postura_politica": "Prioriza la inversión en infraestructura sanitaria local y la entrega de títulos de propiedad para garantizar seguridad jurídica familiar.",
+            "frase_fuerte": "Una sociedad progresa cuando somos solidarios, cuando nos damos una mano y entendemos que nadie se salva solo."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa",
+            "temas_mencionados": [
+                "Hidrocarburos",
+                "Exportación de gas",
+                "Gestión municipal"
+            ],
+            "postura_politica": "Apunta a consolidar el rol de la provincia como abastecedor energético nacional e internacional a través de Vaca Muerta.",
+            "frase_fuerte": "Primero abastecemos a los neuquinos y al país, y ahora estamos abriendo nuevos mercados para generar divisas, inversión y trabajo."
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Seguridad",
+                "Salud",
+                "Infraestructura petrolera",
+                "Comercio exterior"
+            ],
+            "postura_politica": "Combina acciones firmes contra el narcotráfico con una estrategia orientada a la autonomía financiera mediante recursos hidrocarburíferos.",
+            "frase_fuerte": "Contra el narcotráfico, toda la fuerza del Estado. Sin excepciones ni contemplaciones."
+        },
+        {
+            "gobernador": "@claudiojpoggi",
+            "temas_mencionados": [
+                "Infraestructura municipal",
+                "Educación",
+                "Equipamiento tecnológico"
+            ],
+            "postura_politica": "Enfoca su comunicación en la entrega de mejoras edilicias, tecnología y capacitación docente mediante programas provinciales.",
+            "frase_fuerte": "El Municipio además sumó un nuevo CAMIÓN RECOLECTOR. Muy bien."
+        },
+        {
+            "gobernador": "@maxipullaro",
+            "temas_mencionados": [
+                "Viviendas",
+                "Gestión social"
+            ],
+            "postura_politica": "Destaca la reconversión de espacios deportivos temporales en soluciones habitacionales definitivas para familias locales.",
+            "frase_fuerte": "Hace unos meses, en estas viviendas se alojaban deportistas de toda Sudamérica. Fue un orgullo enorme recibirlos, y también saber que después de los Juegos estas casas iban a ser para familias santafesinas."
+        },
+        {
+            "gobernador": "@OsvaldoJaldo",
+            "temas_mencionados": [
+                "Infraestructura vial",
+                "Conectividad urbana"
+            ],
+            "postura_politica": "Apoya la articulación intermunicipal para resolver cuellos de botella en el tránsito y mejorar la seguridad vial.",
+            "frase_fuerte": "Seguimos trabajando de manera articulada con los municipios y las comunas, porque entendemos que las obras de infraestructura deben responder a las necesidades concretas de los vecinos."
+        }
+    ]
+}
