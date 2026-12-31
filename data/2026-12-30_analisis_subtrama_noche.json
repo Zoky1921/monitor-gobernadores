@@ -1,0 +1,217 @@
+{
+    "clima_general": "TENSION",
+    "resumen_ejecutivo": "La jornada exhibe un tablero fragmentado: Axel Kicillof convierte cada inauguración en una acusación directa al ajuste de Milei, mientras Jorge Macri redobla su perfil de orden y baja impositiva como antítesis del kirchnerismo. El resto de los gobernadores se repliega en agendas locales o de emergencia, evitando posicionarse sobre el conflicto fiscal. El silencio de la mayoría es un gesto de supervivencia política.",
+    "analisis_profundo": "Acto 1 — El Conflicto Central: La disputa por la obra pública domina la escena. Kicillof, con la precisión de un cirujano, utiliza el retweet de Katopodis para marcar territorio: mientras Nación ajusta, la provincia termina lo que el Gobierno nacional abandonó. La mención al 'año parado' y las 'changas' no es retórica; es un inventario de daños políticos. Enfrente, Jorge Macri construye su relato sobre dos ejes: la recuperación de propiedades usurpadas como símbolo de autoridad y la baja de impuestos como motor de inversión. Su mensaje es para la audiencia nacional: él es el gestor eficiente que contrasta con el 'todo gratis' kirchnerista.\n\nActo 2 — Los Alineamientos: Los gobernadores periféricos optan por el refugio en la gestión local. Leandro Zdero (Chaco) y Juan Pablo Valdés (Corrientes) concentran su comunicación en la emergencia hídrica, mostrando capacidad de respuesta sin mencionar a Nación. Es un repliegue estratégico: no hay capital político en criticar al Gobierno cuando se depende de fondos discrecionales. En contraste, Hugo Passalacqua (Misiones) eleva el tono al solicitar intervención nacional por el colapso fronterizo, pero lo hace con un dejo de queja contenida ('tal vez desde Buenos Aires no se vea'). Raúl Jalil (Catamarca) apuesta a la minería y la integración con Chile, un gesto de autonomía productiva. Ricardo Quintela (La Rioja) mantiene viva la judicialización del conflicto por fondos viales, recordando que su batalla es contra el Estado central, no contra el oficialismo.\n\nActo 3 — La Micro-política: Martín Llaryora (Córdoba) despliega una batería de inauguraciones educativas y viales sin mencionar a la Casa Rosada. Su silencio es elocuente: en Córdoba se construye, mientras el resto del país se paraliza. Claudio Poggi (San Luis) hace lo propio con viviendas y gas, pero sin el empaque de confrontación. Rolando Figueroa (Neuquén) presume datos de consumo y exportación de gas, un mensaje de fortaleza económica que refuerza su posición como provincia clave en la transición energética. Alberto Weretilneck (Río Negro) combina obras, seguridad y lucha contra el narcotráfico, mostrando un Estado provincial activo en todas las áreas. Son los que entienden que gobernar es administrar la ausencia nacional.\n\nActo 4 — Saldo Presidencial: Para la Casa Rosada, el balance es mixto. La oposición directa de Kicillof y Macri no es nueva, pero el silencio de los gobernadores periféricos no debe leerse como apoyo. Es una tregua frágil, sostenida por la necesidad de fondos. El riesgo es que, si el ajuste se profundiza, el apagón político actual se convierta en una tormenta fiscal. Milei no pierde hoy, pero tampoco gana. El tablero sigue en tensión.",
+    "temas_calientes": [
+        {
+            "tema": "Obra pública como campo de batalla entre Nación y provincia",
+            "gobernadores_involucrados": [
+                "@Kicillofok",
+                "@jorgemacri"
+            ]
+        },
+        {
+            "tema": "Seguridad y recuperación de propiedades como eje de gestión",
+            "gobernadores_involucrados": [
+                "@jorgemacri",
+                "@Weretilneck"
+            ]
+        },
+        {
+            "tema": "Emergencia hídrica y gestión de crisis en provincias del norte",
+            "gobernadores_involucrados": [
+                "@LeandroZdero",
+                "@JPValdesok",
+                "@gildoinsfran"
+            ]
+        },
+        {
+            "tema": "Desarrollo productivo y energético como bandera de autonomía",
+            "gobernadores_involucrados": [
+                "@RaulJalil_ok",
+                "@Rolo_Figueroa",
+                "@passalacquaok"
+            ]
+        },
+        {
+            "tema": "Educación e infraestructura social como refugio político",
+            "gobernadores_involucrados": [
+                "@MartinLlaryora",
+                "@claudiojpoggi",
+                "@maxipullaro"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@Kicillofok (RT de @gkatopodis)",
+        "texto": "En #SanMartín avanzamos con el paso bajo nivel Pedriel, otra obra que Milei frenó y estamos terminando desde la Provincia y junto al Municipio. Los trabajadores saben lo que cuesta estar un año parado, sobreviviendo a changas. Hoy, las obras de la provincia generan laburo. Un paso bajo nivel le devuelve tiempo y alivio a todo el barrio, evita demoras eternas en las barreras. Vamos a seguir trabajando para que la Argentina vuelva a salir adelante.",
+        "por_que_es_clave": "Kicillof utiliza la obra pública como ariete político, explicitando el freno de Milei y presentándose como el único garante del empleo y la infraestructura. Es una declaración de guerra simbólica que busca capitalizar el descontento social en la provincia más populosa.",
+        "pregunta_openarg": "¿Puede el kirchnerismo convertir la obra pública provincial en el caballo de Troya electoral para 2027, mientras Milei ajusta el gasto nacional?"
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Kicillofok (Buenos Aires)",
+            "temas_mencionados": [
+                "obra pública",
+                "conflicto con Nación",
+                "empleo"
+            ],
+            "postura_politica": "Oposición directa: convierte cada obra en un acto de resistencia contra Milei. Marca la cancha para la campaña 2027.",
+            "frase_fuerte": "Los trabajadores saben lo que cuesta estar un año parado, sobreviviendo a changas."
+        },
+        {
+            "gobernador": "@jorgemacri (CABA)",
+            "temas_mencionados": [
+                "seguridad",
+                "recuperación de propiedades",
+                "inversión",
+                "baja de impuestos"
+            ],
+            "postura_politica": "Posicionamiento como antítesis del kirchnerismo: orden, ley y estímulo privado. Apunta a la audiencia nacional y a los votantes de centroderecha.",
+            "frase_fuerte": "Nunca más vamos a permitir que los porteños tengan que convivir con la barbarie."
+        },
+        {
+            "gobernador": "@RaulJalil_ok (Catamarca)",
+            "temas_mencionados": [
+                "minería",
+                "integración regional",
+                "empleo privado"
+            ],
+            "postura_politica": "Gestión autónoma con perfil productivo. Sin menciones a Nación, refuerza la idea de que Catamarca se desarrolla sola.",
+            "frase_fuerte": "Queremos una Catamarca con un sector privado más fuerte, que genere empleo y amplíe las oportunidades de desarrollo."
+        },
+        {
+            "gobernador": "@LeandroZdero (Chaco)",
+            "temas_mencionados": [
+                "emergencia hídrica",
+                "vivienda",
+                "obra pública local"
+            ],
+            "postura_politica": "Refugio en gestión de crisis y promesas de obra. Evita cualquier confrontación con Nación.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@NachoTorresCH (Chubut)",
+            "temas_mencionados": [
+                "turismo",
+                "automovilismo",
+                "deporte"
+            ],
+            "postura_politica": "Agenda local sin impacto federal. Promoción de eventos como herramienta de gestión.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@MartinLlaryora (Córdoba)",
+            "temas_mencionados": [
+                "educación",
+                "infraestructura",
+                "universidad",
+                "obra pública"
+            ],
+            "postura_politica": "Despliegue de gestión sin referencia a Nación. El silencio sugiere que Córdoba no necesita pedir permiso para hacer obras.",
+            "frase_fuerte": "En un momento donde en Argentina no se construye ni un cordón cuneta, nosotros estamos haciendo aquí la mayor inversión histórica desde el regreso de la democracia."
+        },
+        {
+            "gobernador": "@JPValdesok (Corrientes)",
+            "temas_mencionados": [
+                "emergencia hídrica",
+                "asistencia social"
+            ],
+            "postura_politica": "Gestión de crisis focalizada. No hay mención a Nación, lo que indica una estrategia de no confrontación.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@gildoinsfran (Formosa)",
+            "temas_mencionados": [
+                "emergencia hídrica",
+                "solidaridad"
+            ],
+            "postura_politica": "Presencia territorial en emergencia. Discurso de unidad comunitaria, sin componente nacional.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@QuintelaRicardo (La Rioja)",
+            "temas_mencionados": [
+                "memoria",
+                "justicia",
+                "fideicomiso vial"
+            ],
+            "postura_politica": "Mantiene viva la disputa judicial contra Nación por fondos. Combina perfil de resistencia con homenaje a la memoria de Angelelli.",
+            "frase_fuerte": "La defensa de los intereses de La Rioja y de los recursos que les corresponden a las provincias no se negocia."
+        },
+        {
+            "gobernador": "@passalacquaok (Misiones)",
+            "temas_mencionados": [
+                "integración regional",
+                "comercio",
+                "salud",
+                "vivienda",
+                "emergencia fronteriza"
+            ],
+            "postura_politica": "Reclamo velado a Nación por el colapso fronterizo. Muestra gestión activa pero señala la falta de respuesta nacional.",
+            "frase_fuerte": "Tal vez desde Buenos Aires no se vea, pero también estamos en Argentina."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa (Neuquén)",
+            "temas_mencionados": [
+                "economía",
+                "turismo",
+                "gas",
+                "consumo"
+            ],
+            "postura_politica": "Exhibe fortaleza económica provincial como modelo de gestión. Destaca la exportación de gas como logro propio.",
+            "frase_fuerte": "Si le va bien a Neuquén, le va bien a la Argentina."
+        },
+        {
+            "gobernador": "@Weretilneck (Río Negro)",
+            "temas_mencionados": [
+                "obra pública",
+                "seguridad",
+                "narcotráfico",
+                "salud",
+                "turismo"
+            ],
+            "postura_politica": "Gobierno integral y activo en todos los frentes. No menciona a Nación, lo que refuerza la autonomía provincial.",
+            "frase_fuerte": "El orden fiscal nos permite hacer más obras."
+        },
+        {
+            "gobernador": "@GustavoSaenzOK (Salta)",
+            "temas_mencionados": [
+                "turismo",
+                "obra pública"
+            ],
+            "postura_politica": "Promoción turística con inversión provincial. Sin referencia nacional.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@claudiojpoggi (San Luis)",
+            "temas_mencionados": [
+                "vivienda",
+                "gas",
+                "obra vial",
+                "deporte",
+                "educación"
+            ],
+            "postura_politica": "Macrogestión local con énfasis en infraestructura básica. No hay mención a Nación.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@maxipullaro (Santa Fe)",
+            "temas_mencionados": [
+                "educación",
+                "vivienda"
+            ],
+            "postura_politica": "Un tweet de fin de año mostrando obra educativa. Perfil bajo, sin conflicto.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@OsvaldoJaldo (Tucumán)",
+            "temas_mencionados": [
+                "relaciones laborales",
+                "gestión pública"
+            ],
+            "postura_politica": "Balance de gestión y acuerdos con sindicatos. Sin posicionamiento nacional.",
+            "frase_fuerte": null
+        }
+    ]
+}
