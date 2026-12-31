@@ -1,0 +1,114 @@
+{
+    "clima_general": "TENSION",
+    "resumen_ejecutivo": "Jorge Macri (CABA) irrumpe con una narrativa de 'ley y orden' contra usurpaciones y kirchnerismo, mientras el resto de gobernadores se repliega en gestiones locales sin mención a Nación. La jornada revela una fragmentación: un discurso de guerra cultural porteño frente a un silencio federal calculado.",
+    "analisis_profundo": "Acto 1 — El Conflicto Central: Jorge Macri (CABA) no tuitea para informar; tuitea para marcar territorio. Su andanada de posteos sobre recuperación de propiedades usurpadas —con el latiguillo 'nunca más barbarie'— es un misil directo a la gestión de seguridad nacional y, por extensión, al kirchnerismo al que identifica con el caos. Mientras la Casa Rosada cierra el año sin grandes anuncios, Macri construye su plataforma para 2027: impuestos bajos, inversión privada y mano dura. Es un posicionamiento simbólico que busca capturar la agenda de seguridad y economía en un solo bloque.\n\nActo 2 — Los Alineamientos: El resto de los gobernadores con posteos válidos —Martín Llaryora (Córdoba), Leandro Zdero (Chaco), Alberto Weretilneck (Río Negro), Claudio Poggi (San Luis) y Elías Suárez (Santiago del Estero)— eligen el silencio sobre los temas nacionales. Llaryora, desde una provincia central, despliega un torrente de obras y bomberos, una demostración de autonomía que omite cualquier referencia a la coparticipación o al ajuste. El cálculo es claro: mostrar gestión propia para desmentir la narrativa de abandono nacional, pero sin confrontar abiertamente. Los periféricos (Zdero, Poggi, Suárez) se limitan a efemérides y obras menores, un refugio en la agenda de cabotaje que revela apatía federal o temor a represalias.\n\nActo 3 — La Micro-política: En Chaco, Zdero muestra equipamiento hospitalario; en San Luis, Poggi inaugura viviendas y gas; en Río Negro, Weretilneck presume 633 obras; en Santiago, Suárez se despide con un vago resumen. No hay reclamos fiscales ni embates contra Nación. Es una estrategia de supervivencia: mostrar que la provincia funciona pese al contexto, pero sin levantar la voz. El silencio sugiere que los gobernadores prefieren no disputar la escasez de recursos en público, al menos hoy.\n\nActo 4 — Saldo Presidencial: La Casa Rosada cierra el año sin que ningún gobernador la ataque directamente, pero con Macri (CABA) erigiéndose como la alternativa de orden. El resto opta por la omisión, lo que puede leerse como una tregua táctica o una rendición fiscal. Para Nación, el saldo es agridulce: controló el fuego político, pero permitió que Macri capitalizara el relato de la inseguridad y la gestión eficiente.",
+    "temas_calientes": [
+        {
+            "tema": "Ley y orden en CABA: recuperación de propiedades usurpadas",
+            "gobernadores_involucrados": [
+                "@jorgemacri"
+            ]
+        },
+        {
+            "tema": "Inversión privada y baja de impuestos en CABA",
+            "gobernadores_involucrados": [
+                "@jorgemacri"
+            ]
+        },
+        {
+            "tema": "Obra pública provincial como señal de autonomía",
+            "gobernadores_involucrados": [
+                "@MartinLlaryora",
+                "@Weretilneck",
+                "@claudiojpoggi",
+                "@LeandroZdero"
+            ]
+        },
+        {
+            "tema": "Salud y equipamiento en provincias periféricas",
+            "gobernadores_involucrados": [
+                "@LeandroZdero"
+            ]
+        },
+        {
+            "tema": "Fin de año sin reclamos fiscales hacia Nación",
+            "gobernadores_involucrados": [
+                "@jorgemacri",
+                "@MartinLlaryora",
+                "@Weretilneck",
+                "@claudiojpoggi",
+                "@LeandroZdero",
+                "@EliasSuarezSDE"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@jorgemacri",
+        "texto": "Nunca más vamos a permitir que los porteños tengan que convivir con la barbarie.\n\nPropiedad recuperada.\n\nLey y orden.",
+        "por_que_es_clave": "Es el único posteo del día con contenido político federal explícito. Macri no solo marca gestión, sino que define el marco simbólico de su campaña: orden contra caos, con el kirchnerismo como antagonista implícito.",
+        "pregunta_openarg": "¿La 'barbarie' que denuncia Macri es un problema de seguridad o una metáfora para deslegitimar a la oposición nacional?"
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@jorgemacri (CABA)",
+            "temas_mencionados": [
+                "recuperación de propiedades usurpadas",
+                "inversión privada",
+                "baja de impuestos",
+                "ley y orden"
+            ],
+            "postura_politica": "Macri tuitea como candidato. Su agenda es doble: mostrar eficiencia en seguridad y economía, y contrastar con el relato nacional. Omite mencionar a Nación, pero la referencia al kirchnerismo en un RT ('manual del kirchnerismo') es un dardo directo. Busca posicionar a CABA como la excepción virtuosa en un país caótico.",
+            "frase_fuerte": "Nunca más vamos a permitir que los porteños tengan que convivir con la barbarie."
+        },
+        {
+            "gobernador": "@MartinLlaryora (Córdoba)",
+            "temas_mencionados": [
+                "viviendas",
+                "bomberos",
+                "infraestructura",
+                "educación"
+            ],
+            "postura_politica": "Llaryora se refugia en la gestión local pura. Sus tres posteos sobre viviendas, bomberos y universidad en Cruz del Eje son un catálogo de obras sin una sola mención a Nación. El mensaje implícito: 'Córdoba se maneja sola'. No hay conflicto, pero tampoco alianza. Es una declaración de autonomía silenciosa.",
+            "frase_fuerte": "Federalizar la educación universitaria es generar arraigo, abrir oportunidades laborales y hacer del conocimiento una herramienta de crecimiento para las familias cordobesas."
+        },
+        {
+            "gobernador": "@Weretilneck (Río Negro)",
+            "temas_mencionados": [
+                "obras públicas",
+                "gas",
+                "seguridad",
+                "salud"
+            ],
+            "postura_politica": "Weretilneck presenta un resumen de gestión con 633 obras. No hay confrontación ni reclamo. Es un balance de año que busca transmitir normalidad y eficacia provincial. La ausencia de Nación es el dato: Río Negro funciona sin depender del discurso nacional.",
+            "frase_fuerte": "El verdadero valor de una obra está en lo que cambia para cada familia."
+        },
+        {
+            "gobernador": "@claudiojpoggi (San Luis)",
+            "temas_mencionados": [
+                "viviendas",
+                "escrituras",
+                "gas natural",
+                "infraestructura vial"
+            ],
+            "postura_politica": "Poggi muestra un despliegue de obras en múltiples localidades: viviendas, gas, pavimento, cajeros. Es la imagen de una provincia que avanza sin pausa. No hay mención a Nación ni a tensiones fiscales. Es pura gestión de cabotaje, sin peso federal.",
+            "frase_fuerte": "La Vivienda volvió a San Luis y volvió para quedarse … Año nuevo en la casa propia."
+        },
+        {
+            "gobernador": "@LeandroZdero (Chaco)",
+            "temas_mencionados": [
+                "salud",
+                "equipamiento hospitalario"
+            ],
+            "postura_politica": "Zdero destaca nuevos equipos de salud en Quitilipi y Sáenz Peña. Es un posteo de gestión local sin aristas políticas. En el contexto de fin de año, busca mostrar que su gobierno está presente en la periferia. Sin embargo, el silencio sobre la emergencia hídrica (que mencionó en días anteriores) sugiere que quiere cerrar el año con una imagen positiva.",
+            "frase_fuerte": "Seguimos recuperando el sistema sanitario."
+        },
+        {
+            "gobernador": "@EliasSuarezSDE (Santiago del Estero)",
+            "temas_mencionados": [
+                "balance de gestión"
+            ],
+            "postura_politica": "Un tuit genérico: '12 meses de gestión, hechos concretados.' No hay detalles ni posicionamiento. Es un saludo protocolar de fin de año sin contenido político. Refleja una agenda de bajo perfil, posiblemente por ser una provincia periférica con poca exposición.",
+            "frase_fuerte": null
+        }
+    ]
+}

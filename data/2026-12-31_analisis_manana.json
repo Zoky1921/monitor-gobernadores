@@ -1,0 +1,202 @@
+{
+    "clima_general": "ESTABLE",
+    "resumen_ejecutivo": "Los gobernadores concentran su agenda en la culminación del año mediante la entrega de viviendas, inauguración de obras sanitarias y viales, y la firma de convenios de financiamiento local. En un cierre de año enfocado estrictamente en la gestión territorial y el equilibrio fiscal, destacan las medidas de estímulo económico regional y el refuerzo de operativos de seguridad y prevención ante la temporada turística de verano, evitando confrontaciones directas con la administración central.",
+    "analisis_profundo": "El cierre de la agenda federal del 30 y 31 de diciembre de 2026 muestra un repliegue táctico de los mandatarios provinciales hacia la gestión pura y dura, priorizando la inauguración de infraestructura básica, planes de vivienda y la asistencia ante emergencias climáticas e hídricas. Gobernadores como Alberto Weretilneck (Río Negro), Claudio Poggi (San Luis), Martín Llaryora (Córdoba) y Hugo Passalacqua (Misiones) detallan la ejecución de presupuestos propios, la prórroga de programas de consumo y la firma de acuerdos con organismos internacionales como la CAF para sostener el ritmo de obra pública frente a un escenario nacional contractivo. La tensión se reduce a focos operativos muy específicos, como el colapso logístico en el paso fronterizo de Misiones o las alertas hídricas en el Litoral, mientras que distritos como la Ciudad de Buenos Aires (Jorge Macri) y Chaco (Leandro Zdero) enfatizan la baja de impuestos, la recuperación de espacios públicos y la optimización del sistema de salud. En resumen, la dirigencia provincial opta por blindar sus administraciones con balances de gestión positivos y anuncios de cara al 2027.",
+    "temas_calientes": [
+        {
+            "tema": "Inversión en infraestructura y entrega de viviendas de cierre de año",
+            "gobernadores_involucrados": [
+                "@MartinLlaryora",
+                "@claudiojpoggi",
+                "@LeandroZdero",
+                "@Weretilneck"
+            ]
+        },
+        {
+            "tema": "Refuerzo de operativos de seguridad y salud para la temporada turística de verano",
+            "gobernadores_involucrados": [
+                "@Weretilneck",
+                "@NachoTorresCH",
+                "@JPValdesok",
+                "@gildoinsfran"
+            ]
+        },
+        {
+            "tema": "Estímulo al consumo local, prórroga de beneficios fiscales e incentivos productivos",
+            "gobernadores_involucrados": [
+                "@jorgemacri",
+                "@RaulJalil_ok",
+                "@passalacquaok",
+                "@Rolo_Figueroa"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@passalacquaok",
+        "texto": "Acabo de enviar notas a la ministra de Seguridad Nacional, Alejandra Monteoliva, y al vicejefe de Gabinete del Interior, Gustavo Coria, solicitando la intervención urgente con medidas concretas ante el grave colapso en el Centro de Frontera Posadas–Encarnación.",
+        "por_que_es_clave": "Es el único reclamo formal e institucional de peso dirigido a la administración nacional en la jornada, evidenciando una situación crítica de seguridad y logística.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@Kicillofok",
+            "temas_mencionados": [
+                "Obra pública",
+                "Infraestructura municipal"
+            ],
+            "postura_politica": "Crtica la paralización de la obra pública nacional y destaca la ejecución conjunta con municipios para generar empleo.",
+            "frase_fuerte": "En #SanMartín avanzamos con el paso bajo nivel Pedriel, otra obra que Milei frenó y estamos terminando desde la Provincia y junto al Municipio."
+        },
+        {
+            "gobernador": "@jorgemacri",
+            "temas_mencionados": [
+                "Baja de impuestos",
+                "Inversión privada",
+                "Seguridad y orden público"
+            ],
+            "postura_politica": "Enfatiza la baja de presión fiscal, el orden urbano mediante la recuperación de propiedades usurpadas y la gestión de financiamiento internacional para el transporte.",
+            "frase_fuerte": "Nunca más vamos a permitir que los porteños tengan que convivir con la barbarie. Propiedad recuperada. Ley y orden."
+        },
+        {
+            "gobernador": "@RaulJalil_ok",
+            "temas_mencionados": [
+                "Política económica 2027",
+                "Minería",
+                "Integración regional"
+            ],
+            "postura_politica": "Promociona incentivos al empleo privado, reducción de Ingresos Brutos y la integración turística y minera con Chile.",
+            "frase_fuerte": "Queremos una Catamarca con un sector privado más fuerte, que genere empleo y amplíe las oportunidades de desarrollo."
+        },
+        {
+            "gobernador": "@LeandroZdero",
+            "temas_mencionados": [
+                "Salud pública",
+                "Viviendas",
+                "Emergencia hídrica"
+            ],
+            "postura_politica": "Destaca la descentralización de la salud, la entrega de viviendas y las tareas preventivas frente a la crecida de ríos.",
+            "frase_fuerte": "¡Más equipamiento de última tecnología para la salud!"
+        },
+        {
+            "gobernador": "@NachoTorresCH",
+            "temas_mencionados": [
+                "Turismo",
+                "Deportes"
+            ],
+            "postura_politica": "impulsa la agenda turística y deportiva regional con el regreso de categorías nacionales del automovilismo.",
+            "frase_fuerte": "VUELVE EL TURISMO NACIONAL A TRELEW Y AHORA VAMOS POR EL TC"
+        },
+        {
+            "gobernador": "@MartinLlaryora",
+            "temas_mencionados": [
+                "Obra pública",
+                "Educación universitaria",
+                "Economía social"
+            ],
+            "postura_politica": "Mantiene una agenda hiperactiva de municipalismo activo, federalización educativa universitaria y asistencia a economías regionales.",
+            "frase_fuerte": "Federalizar la educación universitaria es generar arraigo, abrir oportunidades laborales y hacer del conocimiento una herramienta de crecimiento."
+        },
+        {
+            "gobernador": "@JPValdesok",
+            "temas_mencionados": [
+                "Emergencia hídrica",
+                "Asistencia social"
+            ],
+            "postura_politica": "Monitoreo constante de la crecida del río Paraná y despliegue de asistencia directa a familias evacuadas.",
+            "frase_fuerte": "#SiempreCerca de cada familia correntina."
+        },
+        {
+            "gobernador": "@gildoinsfran",
+            "temas_mencionados": [
+                "Emergencia hídrica"
+            ],
+            "postura_politica": "Supervisa defensas y despliega operativos territoriales de asistencia en zonas afectadas por el sistema hídrico.",
+            "frase_fuerte": "Frente a esta situación de emergencia, nuestra prioridad es estar cerca de cada formoseño y formoseña."
+        },
+        {
+            "gobernador": "@QuintelaRicardo",
+            "temas_mencionados": [
+                "Memoria histórica",
+                "Gestión provincial"
+            ],
+            "postura_politica": "Reivindica el legado político y social local bajo premisas de justicia social y cercanía con la comunidad.",
+            "frase_fuerte": "\"Con el oído en el pueblo\" no es solo una frase grabada en el bastón de mando, es el legado de Monseñor Enrique Angelelli."
+        },
+        {
+            "gobernador": "@passalacquaok",
+            "temas_mencionados": [
+                "Reclamo nacional",
+                "Programas económicos regionales"
+            ],
+            "postura_politica": "Combina la gestión de estímulos al consumo local con un fuerte reclamo formal a ministros nacionales por el colapso fronterizo.",
+            "frase_fuerte": "Tal vez desde Buenos Aires no se vea, pero también estamos en Argentina."
+        },
+        {
+            "gobernador": "@Rolo_Figueroa",
+            "temas_mencionados": [
+                "Turismo",
+                "Consumo",
+                "Desarrollo productivo"
+            ],
+            "postura_politica": "Destaca indicadores económicos provinciales favorables, liderazgo en consumo y crecimiento exponencial del turismo.",
+            "frase_fuerte": "En Neuquén demostramos con hechos que se puede crecer y generar desarrollo."
+        },
+        {
+            "gobernador": "@Weretilneck",
+            "temas_mencionados": [
+                "Obra pública",
+                "Seguridad turística",
+                "Salud"
+            ],
+            "postura_politica": "Exhibe un voluminoso plan de infraestructura apalancado en orden fiscal y refuerza operativos de seguridad y salud para la temporada estival.",
+            "frase_fuerte": "El orden de las cuentas públicas tiene un propósito: hacer las obras que los rionegrinos necesitan."
+        },
+        {
+            "gobernador": "@GustavoSaenzOK",
+            "temas_mencionados": [
+                "Turismo",
+                "Infraestructura recreativa"
+            ],
+            "postura_politica": "Pone en valor infraestructura turística regional para dinamizar las economías municipales.",
+            "frase_fuerte": "Los compromisos se honran con hechos."
+        },
+        {
+            "gobernador": "@claudiojpoggi",
+            "temas_mencionados": [
+                "Vivienda",
+                "Seguridad jurídica",
+                "Infraestructura local"
+            ],
+            "postura_politica": "Centra su gestión en la entrega masiva de viviendas, escrituras dominiales y firma de inicios de obra en servicios públicos.",
+            "frase_fuerte": "La Vivienda volvió a San Luis y volvió para quedarse … Año nuevo en la casa propia."
+        },
+        {
+            "gobernador": "@maxipullaro",
+            "temas_mencionados": [
+                "Educación",
+                "Infraestructura escolar"
+            ],
+            "postura_politica": "Mantiene el foco en la inversión educativa de largo plazo con la ejecución de edificios de formación docente.",
+            "frase_fuerte": "Seguimos invirtiendo en educación y en el futuro de Santa Fe."
+        },
+        {
+            "gobernador": "@EliasSuarezSDE",
+            "temas_mencionados": [
+                "Balance de gestión"
+            ],
+            "postura_politica": "Sintetiza el balance anual de la administración provincial bajo estricta línea institucional.",
+            "frase_fuerte": "12 meses de gestión, hechos concretados."
+        },
+        {
+            "gobernador": "@OsvaldoJaldo",
+            "temas_mencionados": [
+                "Paz social",
+                "Vivienda sindical",
+                "Salud"
+            ],
+            "postura_politica": "Destaca el orden institucional, la paz social y acuerdos con gremios de la sanidad para futuras soluciones habitacionales.",
+            "frase_fuerte": "Cerramos 2026 con objetivos cumplidos y la convicción de que todavía tenemos mucho por hacer."
+        }
+    ]
+}
