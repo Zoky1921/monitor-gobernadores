@@ -1,0 +1,59 @@
+{
+    "clima_general": "TRANQUILO",
+    "resumen_ejecutivo": "Los gobernadores provinciales concentraron su actividad digital en balances de gestión anual y mensajes de salutación por el año nuevo, priorizando la ejecución de obra pública local, la entrega de viviendas y el fortalecimiento de la infraestructura sanitaria y de seguridad sin cruces directos con la administración central.",
+    "analisis_profundo": "El arco de mandatarios provinciales optó por una tregua discursiva durante el cambio de año, replegándose sobre los logros de gestión doméstica y la cercanía territorial. En lugar de confrontación política o tensiones con el poder central, la agenda estuvo marcada por la inauguración de obras hídricas, habitacionales y de seguridad. Gobernadores como Claudio Poggi (San Luis), Leandro Zdero (Chaco) y Martín Llaryora (Córdoba) destacaron la entrega de viviendas, la provisión de agua y el equipamiento para fuerzas de seguridad y bomberos, consolidando un mensaje de 'hacer' frente a la crisis macroeconómica. Por su parte, perfiles como Axel Kicillof (Buenos Aires) y Gildo Insfrán (Formosa) enfatizaron el rol contenedor del Estado y la unidad comunitaria frente a emergencias. La jornada funcionó como un paréntesis institucional donde primó la cohesión interna de cada distrito por sobre la disputa federal.",
+    "temas_calientes": [
+        {
+            "tema": "Balance de gestión anual y entrega de viviendas",
+            "gobernadores_involucrados": [
+                "@claudiojpoggi",
+                "@ZiliottoSergio",
+                "@passalacquaok"
+            ]
+        },
+        {
+            "tema": "Infraestructura en seguridad y salud pública",
+            "gobernadores_involucrados": [
+                "@LeandroZdero",
+                "@MartinLlaryora"
+            ]
+        },
+        {
+            "tema": "Mensajes institucionales de fin de año y cohesión territorial",
+            "gobernadores_involucrados": [
+                "@ClaudioVidalSer",
+                "@EliasSuarezSDE",
+                "@RaulJalil_ok"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@ClaudioVidalSer (Santa Cruz)",
+        "texto": "En 2027 nos van a encontrar acá, como siempre, trabajando. Porque el compromiso que asumimos con nuestra Provincia no se toma vacaciones.",
+        "por_que_es_clave": "Marca una impronta de continuidad de gestión y trabajo continuo frente al receso estival, posicionando la labor provincial por encima del descanso.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@ClaudioVidalSer",
+            "temas_mencionados": [
+                "Gestión provincial",
+                "Producción",
+                "Trabajo"
+            ],
+            "postura_politica": "Enfatiza el ordenamiento de la provincia y ratifica el compromiso de trabajo continuo sin descanso para el año entrante.",
+            "frase_fuerte": "En 2027 nos van a encontrar acá, como siempre, trabajando. Porque el compromiso que asumimos con nuestra Provincia no se toma vacaciones."
+        },
+        {
+            "gobernador": "@EliasSuarezSDE",
+            "temas_mencionados": [
+                "Esfuerzo comunitario",
+                "Salud",
+                "Paz social"
+            ],
+            "postura_politica": "Agradece el trabajo diario de los ciudadanos y destaca especialmente la labor del personal de guardia durante las fiestas.",
+            "frase_fuerte": "Comenzamos 2027 con el compromiso de seguir trabajando en unidad y en paz, para que Santiago del Estero siga creciendo en cada rincón de su territorio."
+        }
+    ]
+}

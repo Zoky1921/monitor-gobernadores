@@ -1,0 +1,78 @@
+{
+    "clima_general": "SILENCIO",
+    "resumen_ejecutivo": "La jornada de Año Nuevo mostró un repliegue general de los gobernadores en saludos protocolares, con la excepción de Gildo Insfran (Formosa), quien alertó sobre una emergencia sin especificar. No hubo disputas fiscales ni menciones a Nación.",
+    "analisis_profundo": "Acto 1 — El Conflicto Central: La ausencia de menciones a la coparticipación o a la relación con Nación en una fecha simbólica como el cierre de año es en sí misma un dato. Los gobernadores optaron por refugiarse en la agenda local, evitando confrontar con la Casa Rosada en un momento de alta sensibilidad social. La única señal disruptiva provino de Formosa, con un tuit que sugiere una crisis no detallada, quizás para preparar el terreno para demandas de asistencia federal.\n\nActo 2 — Los Alineamientos: Raúl Jalil (Catamarca) mostró un gesto de alineamiento interprovincial al retuitear el mensaje de año nuevo de Rolando Figueroa (Neuquén) y también al embajador francés, marcando una doble estrategia de cohesión federal y apertura internacional. Jorge Macri (CABA) limitó su presencia a un saludo genérico, sin posicionamiento político.\n\nActo 3 — La Micro-política: Claudio Vidal (Santa Cruz) y Elías Suárez (Santiago del Estero) se mantuvieron en un tono de gestión optimista pero sin confrontación, destacando avances propios. La emergencia de Insfran, sin embargo, introduce un elemento de tensión que podría escalar si se confirma que requiere apoyo nacional.\n\nActo 4 — Saldo Presidencial: El Gobierno nacional puede leer esta jornada como una tregua táctica: ningún gobernador de peso (Buenos Aires, Córdoba, Santa Fe) emitió mensajes con carga política. El silencio de los grandes distritos sugiere que prefieren no desgastarse en un día festivo. La advertencia de Insfran, no obstante, es una ficha que queda sobre la mesa para futuras negociaciones.",
+    "temas_calientes": [
+        {
+            "tema": "Emergencia en Formosa sin especificar",
+            "gobernadores_involucrados": [
+                "@gildoinsfran"
+            ]
+        },
+        {
+            "tema": "Saludos protocolares de Año Nuevo sin posicionamiento federal",
+            "gobernadores_involucrados": [
+                "@jorgemacri",
+                "@RaulJalil_ok",
+                "@ClaudioVidalSer",
+                "@EliasSuarezSDE"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@gildoinsfran (Formosa)",
+        "texto": "Iniciamos este 2027 atravesando una situación de emergencia que nos convoca a estar más unidos que nunca, trabajando por el bienestar de la comunidad y tendiendo una mano solidaria a quienes más lo necesitan. Los formoseños sabemos afrontar las adversidades. Siempre las hemos vencido, y lo haremos nuevamente actuando con unidad, organización y solidaridad. Este 2027 nos encuentra fortalecidos en la fe, la esperanza y el compromiso de seguir construyendo juntos un futuro con más oportunidades y justicia social en Formosa y en nuestra querida Patria. ¡Feliz Año Nuevo, querido pueblo formoseño!",
+        "por_que_es_clave": "Es el único mensaje que se sale del libreto festivo para instalar una emergencia, posiblemente buscando visibilidad y eventual asistencia nacional. La omisión de detalles sugiere un cálculo táctico: mantener la atención sin comprometerse con datos concretos.",
+        "pregunta_openarg": "¿Qué emergencia enfrenta Formosa y por qué el gobernador Insfran eligió el Año Nuevo para anunciarla sin dar precisiones?"
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@jorgemacri (CABA)",
+            "temas_mencionados": [
+                "Año Nuevo",
+                "Ciudad"
+            ],
+            "postura_politica": "Agenda local sin impacto federal. El retuit genérico evita cualquier posicionamiento.",
+            "frase_fuerte": "¡2026, qué año! ¡Qué Ciudad!"
+        },
+        {
+            "gobernador": "@RaulJalil_ok (Catamarca)",
+            "temas_mencionados": [
+                "Año Nuevo",
+                "Alianza interprovincial",
+                "Diplomacia internacional"
+            ],
+            "postura_politica": "Posicionamiento simbólico de alianza: retuitea a Figueroa (Neuquén) y al embajador francés, mostrando red de contactos.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@gildoinsfran (Formosa)",
+            "temas_mencionados": [
+                "Emergencia",
+                "Unidad",
+                "Justicia social"
+            ],
+            "postura_politica": "Gestión de crisis. Marca territorio con un alerta sin detalles, posible preludio a demandas hacia Nación.",
+            "frase_fuerte": "Iniciamos este 2027 atravesando una situación de emergencia"
+        },
+        {
+            "gobernador": "@ClaudioVidalSer (Santa Cruz)",
+            "temas_mencionados": [
+                "Balance anual",
+                "Gestión provincial"
+            ],
+            "postura_politica": "Gestión protocolar aislada. Destaca avances sin mencionar a Nación, en sintonía con el repliegue general.",
+            "frase_fuerte": "Tenemos mucho por hacer y la voluntad de hacerlo"
+        },
+        {
+            "gobernador": "@EliasSuarezSDE (Santiago del Estero)",
+            "temas_mencionados": [
+                "Año Nuevo",
+                "Unidad",
+                "Trabajo"
+            ],
+            "postura_politica": "Agenda local sin impacto federal. Saludo genérico sin confrontación.",
+            "frase_fuerte": "Comenzamos 2027 con el compromiso de seguir trabajando en unidad y en paz"
+        }
+    ]
+}
