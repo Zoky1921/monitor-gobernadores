@@ -1,0 +1,81 @@
+{
+    "clima_general": "TRANQUILO",
+    "resumen_ejecutivo": "La agenda federal de los gobernadores durante la transición de año estuvo dominada casi en su totalidad por mensajes institucionales de balance de gestión, saludos de año nuevo y la puesta en valor de la obra pública local, con especial foco en planes de vivienda y seguridad. La jornada del primero de enero muestra un nivel de actividad muy bajo, destacándose intervenciones puntuales sobre emergencias hídricas y hechos de inseguridad.",
+    "analisis_profundo": "El análisis de las publicaciones de los mandatarios provinciales refleja un repliegue estratégico hacia la gestión territorial y los balances anuales de gobierno, evitando la confrontación directa con la administración nacional en el cambio de año. La agenda se estructuró en torno a tres ejes principales: la inversión en infraestructura habitacional, el fortalecimiento de las fuerzas de seguridad y el sistema sanitario, y la atención de contingencias climáticas. En el plano de la seguridad, resalta la fuerte reacción institucional ante hechos de violencia urbana que afectan a los efectivos policiales. Por otro lado, la gestión de emergencias naturales marca la agenda del inicio del año en las provincias litoraleñas, evidenciando la centralidad de la obra pública y la asistencia estatal directa. En síntesis, el ecosistema político provincial optó por un perfil de gestión y cercanía con la ciudadanía, priorizando los logros locales y la cohesión social por sobre la disputa partidaria nacional en este período festivo.",
+    "temas_calientes": [
+        {
+            "tema": "Gestión de emergencias hídricas y continuidad de obras públicas provinciales",
+            "gobernadores_involucrados": [
+                "@gildoinsfran"
+            ]
+        },
+        {
+            "tema": "Seguridad ciudadana y respuesta institucional ante delitos contra fuerzas policiales",
+            "gobernadores_involucrados": [
+                "@jorgemacri"
+            ]
+        },
+        {
+            "tema": "Balances de gestión anual y compromisos de continuidad en infraestructura y vivienda",
+            "gobernadores_involucrados": [
+                "@RaulJalil_ok",
+                "@ClaudioVidalSer",
+                "@EliasSuarezSDE"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@gildoinsfran",
+        "texto": "EMERGENCIA HÍDRICA\n\nEn este primer día del año continuamos recorriendo las obras, barreras y estaciones de bombeo de Vialidad Provincial, acompañando las tareas que se llevan adelante en el marco de la histórica crecida del río Paraguay.\n\nConversamos con los trabajadores, reconociendo su compromiso y el incansable esfuerzo que realizan para proteger a nuestra comunidad.\n\nSeguimos trabajando unidos, pueblo y gobierno, para superar esta adversidad que se nos presenta.\n\n#TodosUnidos #Formosa",
+        "por_que_es_clave": "Es el único mandatario que interrumpe el tono festivo de la jornada para reportar una acción de gobierno urgente ante una crisis climática en curso.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@jorgemacri",
+            "temas_mencionados": [
+                "Seguridad",
+                "Inversión privada"
+            ],
+            "postura_politica": "Enfoque punitivo y firme contra la delincuencia tras un homicidio, combinándolo con la promoción de radicación de capitales privados en la Ciudad.",
+            "frase_fuerte": "No vamos a parar hasta ver a los asesinos pudriéndose en la cárcel."
+        },
+        {
+            "gobernador": "@RaulJalil_ok",
+            "temas_mencionados": [
+                "Educación",
+                "Desarrollo humano"
+            ],
+            "postura_politica": "Apuesta por la articulación público-privada en educación superior y becas como eje estratégico para el desarrollo provincial.",
+            "frase_fuerte": "Catamarca está creciendo y necesita profesionales preparados para los desafíos de los próximos años."
+        },
+        {
+            "gobernador": "@gildoinsfran",
+            "temas_mencionados": [
+                "Emergencia hídrica",
+                "Obras públicas"
+            ],
+            "postura_politica": "Priorización absoluta de la presencia estatal territorial y el respaldo a los trabajadores públicos frente a desastres naturales.",
+            "frase_fuerte": "Seguimos trabajando unidos, pueblo y gobierno, para superar esta adversidad que se nos presenta."
+        },
+        {
+            "gobernador": "@ClaudioVidalSer",
+            "temas_mencionados": [
+                "Gestión",
+                "Trabajo"
+            ],
+            "postura_politica": "Pragmatismo en la gestión provincial y ratificación del ritmo de trabajo continuo sin importar el calendario festivo.",
+            "frase_fuerte": "En 2027 nos van a encontrar acá, como siempre, trabajando. Porque el compromiso que asumimos con nuestra Provincia no se toma vacaciones."
+        },
+        {
+            "gobernador": "@EliasSuarezSDE",
+            "temas_mencionados": [
+                "Reconocimiento laboral",
+                "Paz social"
+            ],
+            "postura_politica": "Mensaje institucional de agradecimiento a los trabajadores esenciales y llamado a la cohesión social territorial.",
+            "frase_fuerte": "Comenzamos 2027 con el compromiso de seguir trabajando en unidad y en paz, para que Santiago del Estero siga creciendo en cada rincón de su territorio."
+        }
+    ]
+}

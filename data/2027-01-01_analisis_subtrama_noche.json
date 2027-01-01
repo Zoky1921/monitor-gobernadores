@@ -1,0 +1,86 @@
+{
+    "clima_general": "TENSION",
+    "resumen_ejecutivo": "Jorge Macri (CABA) rompe el protocolo de Año Nuevo con un tweet sobre el asesinato de un policía en La Matanza, un guiño crítico a la gestión de Kicillof en seguridad. El resto de los gobernadores se refugian en saludos genéricos o emergencias locales, sin mención a Nación. La jornada deja un solo gesto político de alto voltaje.",
+    "analisis_profundo": "Acto 1 — El Conflicto Central: La jornada de Año Nuevo estuvo marcada por un único destello de tensión política, y vino de la Ciudad de Buenos Aires. Jorge Macri no se limitó al saludo institucional: eligió recordar el asesinato de un policía porteño en La Matanza, a horas de la medianoche. El mensaje es quirúrgico: la inseguridad no respeta el calendario y, sobre todo, no se detiene en los límites administrativos. Al mencionar el lugar del crimen —territorio gobernado por Axel Kicillof—, Macri traza una línea divisoria entre la seguridad en CABA y el descontrol en la provincia. Es un reproche en clave electoral, que resuena en un año de renovación legislativa y presidencial.\n\nActo 2 — Los Alineamientos: El resto de los gobernadores optó por el repliegue protocolario. Raúl Jalil (Catamarca) retuiteó al embajador francés, quien mencionó las elecciones de 2027, y al neuquino Rolando Figueroa, en un gesto de cortesía regional. Gildo Insfran (Formosa) puso el foco en la emergencia hídrica del río Paraguay, mostrando gestión sin demandas explícitas a Nación. Claudio Vidal (Santa Cruz) y Elías Suárez (Santiago del Estero) se limitaron a deseos de año nuevo, sin mención a la macroeconomía. La ausencia de referencias a la Casa Rosada es elocuente: los gobernadores periféricos evitan posicionarse, mientras el único que marca territorio es el jefe de Gobierno porteño.\n\nActo 3 — La Micro-política: Insfran convierte la crecida del río en un escenario de unidad provincial, pero sin pedir auxilio federal. Es una declaración de autonomía en la adversidad. Vidal, en Santa Cruz, habla de 'ordenar las cosas' y 'sentar bases', un eco de la narrativa de ajuste que evita confrontar con Nación. Suárez y Jalil se refugian en la fe y la esperanza. Todos ellos evitan cualquier roce con el gobierno nacional, revelando una estrategia de supervivencia: callar para no perder recursos.\n\nActo 4 — Saldo Presidencial: Para la Casa Rosada, el balance es agridulce. Ningún gobernador reclamó fondos ni criticó abiertamente al Ejecutivo, pero el silencio mismo es una forma de desgaste. Macri, en cambio, aprovechó el feriado para instalar la inseguridad como tema, apuntando a la gestión bonaerense y, por extensión, al peronismo. La presidenta (o el presidente, según el año ficticio) enfrenta un 2027 donde los gobernadores periféricos eligen el bajo perfil, mientras los centrales afilan las espadas.",
+    "temas_calientes": [
+        {
+            "tema": "Seguridad y crítica a la gestión bonaerense",
+            "gobernadores_involucrados": [
+                "@jorgemacri"
+            ]
+        },
+        {
+            "tema": "Emergencia hídrica en Formosa",
+            "gobernadores_involucrados": [
+                "@gildoinsfran"
+            ]
+        },
+        {
+            "tema": "Saludos institucionales de Año Nuevo",
+            "gobernadores_involucrados": [
+                "@RaulJalil_ok",
+                "@ClaudioVidalSer",
+                "@EliasSuarezSDE",
+                "@gildoinsfran"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@jorgemacri",
+        "texto": "Federico Agustín Salazar tenía 27 años y era policía de la Ciudad. Anoche, a pocas horas de terminar el año, lo mataron a tiros en la puerta de su casa en La Matanza.\n\nNo vamos a parar hasta ver a los asesinos pudriéndose en la cárcel.\n\nMis condolencias a su familia, amigos y compañeros.",
+        "por_que_es_clave": "Es el único mensaje del día que trasciende el protocolo y establece una disputa política directa: Macri usa un crimen para marcar diferencias de gestión en seguridad con la provincia de Buenos Aires, gobernada por Kicillof, en un año electoral.",
+        "pregunta_openarg": "¿Hasta qué punto la inseguridad en el conurbano es un problema de gestión provincial y no un fenómeno nacional que requiere coordinación federal?"
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@jorgemacri (CABA)",
+            "temas_mencionados": [
+                "seguridad",
+                "crítica a gestión provincial",
+                "homenaje policial"
+            ],
+            "postura_politica": "Macri no solo expresa condolencias; instala la inseguridad como un problema que cruza fronteras y apunta a la gestión de Kicillof. Es un dardo político en un día festivo, buscando capitalizar el dolor para marcar diferencias de cara a 2027.",
+            "frase_fuerte": "No vamos a parar hasta ver a los asesinos pudriéndose en la cárcel."
+        },
+        {
+            "gobernador": "@RaulJalil_ok (Catamarca)",
+            "temas_mencionados": [
+                "saludo de Año Nuevo",
+                "relaciones internacionales (RT embajador)",
+                "vínculo con Neuquén (RT Figueroa)"
+            ],
+            "postura_politica": "Agenda local sin impacto federal. Jalil se refugia en el protocolo y los retuits, evitando cualquier posicionamiento sobre la macroeconomía o la relación con Nación. Su retuit del embajador francés sugiere una apertura diplomática, pero sin carga política directa.",
+            "frase_fuerte": null
+        },
+        {
+            "gobernador": "@gildoinsfran (Formosa)",
+            "temas_mencionados": [
+                "emergencia hídrica",
+                "gestión de crisis",
+                "saludo de Año Nuevo"
+            ],
+            "postura_politica": "Insfran transforma la emergencia en un acto de gestión provincial, mostrando al gobierno presente sin pedir auxilio federal. Es un mensaje de autonomía y capacidad local, aunque la crisis podría requerir apoyo nacional. Omite cualquier mención a Nación.",
+            "frase_fuerte": "Seguimos trabajando unidos, pueblo y gobierno, para superar esta adversidad que se nos presenta."
+        },
+        {
+            "gobernador": "@ClaudioVidalSer (Santa Cruz)",
+            "temas_mencionados": [
+                "balance de año",
+                "gestión provincial",
+                "saludo de Año Nuevo"
+            ],
+            "postura_politica": "Vidal evita críticas y se limita a un mensaje optimista de ordenamiento y trabajo. No menciona a Nación ni reclama recursos. Es un repliegue estratégico: mostrar gestión sin confrontar.",
+            "frase_fuerte": "Estamos ordenando las cosas y sentando las bases para una Provincia con más trabajo, producción y oportunidades."
+        },
+        {
+            "gobernador": "@EliasSuarezSDE (Santiago del Estero)",
+            "temas_mencionados": [
+                "agradecimiento",
+                "compromiso de gestión",
+                "saludo de Año Nuevo"
+            ],
+            "postura_politica": "Agenda local sin impacto federal. Suarez se limita a un saludo genérico, sin referencias a la situación nacional o fiscal. Es un gesto de continuidad y protocolo.",
+            "frase_fuerte": null
+        }
+    ]
+}
