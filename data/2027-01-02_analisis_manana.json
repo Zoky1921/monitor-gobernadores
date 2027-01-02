@@ -1,0 +1,64 @@
+{
+    "clima_general": "TRANQUILO",
+    "resumen_ejecutivo": "La jornada federal muestra un escenario de baja intensidad política, condicionado por el receso de año nuevo. La atención de los mandatarios provinciales se concentra en la gestión local, la asistencia por emergencias climáticas y mensajes protocolares de inicio de año, sin cruces directos con la administración central ni tensiones interprovinciales significativas.",
+    "analisis_profundo": "El mapa político federal transcurre las primeras horas del año bajo una dinámica de estricta gestión y bajo perfil discursivo. Las pocas intervenciones públicas de los gobernadores reflejan una agenda subordinada a las urgencias territoriales y a los rituales institucionales de fin de año. Por un lado, se destaca la gestión operativa frente a contingencias puntuales, como el monitoreo de defensas hídricas ante la crecida del río Paraguay en el litoral, y respuestas inmediatas ante hechos de inseguridad urbana en los grandes centros urbanos. Por el otro, predomina el registro testimonial y de balance anual, donde los mandatarios optan por consolidar mensajes de cohesión social y continuidad administrativa sin emitir señales de confrontación hacia el Ejecutivo nacional. Esta tregua operativa anticipa un mes de enero enfocado en el turismo, la administración de recursos locales y la contención social, postergando la disputa político-partidaria para el posterior inicio del ciclo parlamentario.",
+    "temas_calientes": [
+        {
+            "tema": "Gestión de emergencias hídricas y obras provinciales",
+            "gobernadores_involucrados": [
+                "@gildoinsfran"
+            ]
+        },
+        {
+            "tema": "Seguridad ciudadana y repudio a la violencia urbana",
+            "gobernadores_involucrados": [
+                "@jorgemacri"
+            ]
+        },
+        {
+            "tema": "Balances de gestión y proyecciones provinciales para el nuevo año",
+            "gobernadores_involucrados": [
+                "@ClaudioVidalSer",
+                "@Rolo_Figueroa"
+            ]
+        }
+    ],
+    "tweet_destacado": {
+        "usuario": "@gildoinsfran",
+        "texto": "EMERGENCIA HÍDRICA\n\nEn este primer día del año continuamos recorriendo las obras, barreras y estaciones de bombeo de Vialidad Provincial, acompañando las tareas que se llevan adelante en el marco de la histórica crecida del río Paraguay.\n\nConversamos con los trabajadores, reconociendo su compromiso y el incansable esfuerzo que realizan para proteger a nuestra comunidad.\n\nSeguimos trabajando unidos, pueblo y gobierno, para superar esta adversidad que se nos presenta.\n\n#TodosUnidos #Formosa",
+        "por_que_es_clave": "Es el único mandatario que pone el foco en una crisis estructural de infraestructura y clima en el primer día hábil del año.",
+        "pregunta_openarg": null,
+        "verificacion_openarg": null
+    },
+    "analisis_por_gobernador": [
+        {
+            "gobernador": "@gildoinsfran",
+            "temas_mencionados": [
+                "Emergencia hídrica",
+                "Obras públicas",
+                "Formosa"
+            ],
+            "postura_politica": "Enfocado en la administración de la crisis por la crecida del río Paraguay y la valorización del rol estatal.",
+            "frase_fuerte": "Seguimos trabajando unidos, pueblo y gobierno, para superar esta adversidad que se nos presenta."
+        },
+        {
+            "gobernador": "@passalacquaok",
+            "temas_mencionados": [
+                "Turismo",
+                "Misiones"
+            ],
+            "postura_politica": "Perfil blando y promocional enfocado en potenciar el turismo provincial durante la temporada de verano.",
+            "frase_fuerte": "Por eso, no es casualidad que tanto verde te haga sentir tan a gusto cuando cuando venis a Misiones."
+        },
+        {
+            "gobernador": "@ClaudioVidalSer",
+            "temas_mencionados": [
+                "Gestión provincial",
+                "Santa Cruz",
+                "Producción"
+            ],
+            "postura_politica": "Sostiene un discurso de ordenamiento administrativo y continuidad de la gestión sin pausas vacacionales.",
+            "frase_fuerte": "En 2027 nos van a encontrar acá, como siempre, trabajando."
+        }
+    ]
+}
